@@ -19,7 +19,7 @@
 :root{
   --primary:#7A2232;--on-primary:#F6EFDF;--primary-container:#EED5D1;--on-primary-container:#4A1220;
   --bg:#E8DCC2;--surface:#F6EFDF;--sunken:#DFD1B3;--ink:#1E1912;--muted:#5A4E3C;--outline:#857455;--border:#C9B994;
-  --techelet:#2C5577;--techelet-c:#D9E3EC;--olive:#2D6236;--olive-c:#D6E5D2;--ochre:#7A4F00;--ochre-c:#F1E0B8;
+  --techelet:#2C5577;--techelet-c:#D9E3EC;--olive:#2D6236;--olive-c:#D6E5D2;--ochre:#7A4F00;--ochre-c:#F1E0B8;--error:#9A3412;
   --bezel:#1E1912;
   --fd:'Frank Ruhl Libre',Georgia,'Times New Roman',serif;--fb:Assistant,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
   --r:6px;--gut:clamp(16px,5vw,48px);
@@ -28,11 +28,11 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --primary:#E7A3A6;--on-primary:#3A0E17;--primary-container:#5E1826;--on-primary-container:#F6D9DA;
   --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;
-  --techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;--bezel:#0E0B08;color-scheme:dark}}
+  --techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;--error:#F0A27A;--bezel:#0E0B08;color-scheme:dark}}
 :root[data-theme="dark"]{
   --primary:#E7A3A6;--on-primary:#3A0E17;--primary-container:#5E1826;--on-primary-container:#F6D9DA;
   --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;
-  --techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;--bezel:#0E0B08;color-scheme:dark}
+  --techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;--error:#F0A27A;--bezel:#0E0B08;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -211,6 +211,25 @@ details p{color:var(--muted);padding-bottom:18px;max-width:70ch}
 footer{border-top:1px solid var(--border);padding-block:32px calc(32px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
 
+/* lista de espera */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.wl{display:flex;flex-wrap:wrap;gap:10px;width:100%;max-width:540px;position:relative}
+.wl input[type=email]{flex:1 1 240px;min-height:56px;padding-inline:16px;border:1px solid var(--outline);border-radius:var(--r);background:var(--surface);color:var(--ink);font:400 18px var(--fb)}
+.wl input[type=email]:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
+.wl input[aria-invalid=true]{border-color:var(--error);border-width:2px}
+.wl .btn{flex:0 0 auto}
+@media (max-width:560px){.wl .btn{flex:1 1 100%}}
+.wl .btn[disabled]{opacity:.7;cursor:progress}
+.wl-msg{flex-basis:100%;display:flex;gap:8px;align-items:flex-start;font-size:16px;min-height:0}
+.wl-msg:empty{display:none}
+.wl-msg.err{color:var(--error)}
+.wl-msg .ico{width:18px;height:18px;margin-top:3px}
+.wl-ok{display:flex;gap:12px;align-items:center;background:var(--olive-c);color:var(--olive);border-radius:8px;padding:14px 18px;font-weight:600;max-width:540px}
+.wl-ok .ico{width:22px;height:22px}
+.final .wl{margin-inline:auto}.final .wl-ok{margin-inline:auto;text-align:start}
+[hidden]{display:none!important}
+
 /* sticky mobile CTA */
 .dock{position:fixed;inset:auto 0 0;z-index:30;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--border);display:none;transform:translateY(110%);transition:transform .22s cubic-bezier(.33,1,.68,1)}
 .dock .btn{width:100%;min-height:52px}
@@ -238,7 +257,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       <span class="kicker"><svg class="ico" aria-hidden="true"><use href="#i-gift"/></svg><span data-i="hero.kicker"></span></span>
       <h1 data-i="hero.title"></h1>
       <p class="sub" data-i="hero.sub"></p>
-      <div class="ctas"><a class="btn btn-primary" data-cta="main" id="heroCta"></a></div>
+      <div class="ctas" id="heroCta"><a class="btn btn-primary" data-cta="main" data-live-only></a>
+      <form class="wl" data-wl data-source="landing-hero" novalidate>
+        <label class="sr" for="wl-1" data-i="wl.label"></label>
+        <input id="wl-1" type="email" name="email" autocomplete="email" inputmode="email" required data-i-ph="wl.ph">
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary" type="submit" data-i="cta.wait"></button>
+        <p class="wl-msg" role="status" aria-live="polite"></p>
+      </form></div>
       <p class="cta-note"><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i="risk.1"></span></span><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i="risk.2"></span></span><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i="risk.3"></span></span></p>
       <div class="stores" data-stores></div>
     </div>
@@ -360,7 +386,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <p class="verse" lang="he" dir="rtl">לא עליך המלאכה לגמור ולא אתה בן חורין להבטל ממנה</p>
     <p class="tr" data-i="final.tr"></p>
     <h2 data-i="final.title"></h2>
-    <div class="ctas"><a class="btn btn-primary" data-cta="main"></a></div>
+    <div class="ctas"><a class="btn btn-primary" data-cta="main" data-live-only></a>
+      <form class="wl" data-wl data-source="landing-final" novalidate>
+        <label class="sr" for="wl-2" data-i="wl.label"></label>
+        <input id="wl-2" type="email" name="email" autocomplete="email" inputmode="email" required data-i-ph="wl.ph">
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn btn-primary" type="submit" data-i="cta.wait"></button>
+        <p class="wl-msg" role="status" aria-live="polite"></p>
+      </form></div>
     <p class="cta-note"><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i="risk.1"></span></span><span><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-i="risk.2"></span></span></p>
     <div class="stores" data-stores></div>
   </div></section>
@@ -390,24 +423,25 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
   <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></symbol>
 </svg>
 
 <script>
 /*
  * Tiendas: cuando la app esté publicada, pegá acá las URLs y todos los CTA pasan a "Probá 7 días gratis"
- * con descarga directa (iPhone → App Store, Android → Google Play). Mientras estén vacías, los CTA llevan
- * a la lista de espera por email: no prometemos una descarga que todavía no existe.
+ * con descarga directa (iPhone → App Store, Android → Google Play). Mientras estén vacías, se muestra la
+ * lista de espera (POST /v1/waitlist de la API): no prometemos una descarga que todavía no existe.
  */
 const STORE = { ios: '', android: '' };
-const WAITLIST = 'mailto:alanbenju@gmail.com';
+const WAITLIST_API = 'https://mgqqrqhilcrwusjayhmq.supabase.co/functions/v1/api/v1/waitlist';
 
 const T = {
  es:{ 'nav.how':'Cómo funciona','nav.plans':'Precio','nav.faq':'Preguntas',
   'cta.short':'Probar gratis','cta.main':'Probá 7 días gratis','cta.wait':'Avisame cuando salga','cta.waitShort':'Avisame',
   'risk.1':'Hoy no se cobra nada','risk.2':'Te avisamos antes del cobro','risk.3':'Cancelás en dos toques',
   'store.ios':'Descargala en','store.android':'Disponible en','store.soon':'Pronto',
-  'wait.subject':'Quiero probar TorahTime','wait.body':'Avisame cuando TorahTime esté en las tiendas. Mi teléfono es (iPhone o Android): ',
+  'wl.label':'Tu email','wl.ph':'tu@email.com','wl.sending':'Anotando…','wl.ok':'Listo, estás en la lista. Te avisamos el día que salga.','wl.err':'Revisá el email.','wl.fail':'No pudimos anotarte. Probá de nuevo en un rato.','wl.slow':'Demasiados intentos. Probá de nuevo en un minuto.',
   'hero.kicker':'7 días gratis, con todo incluido','hero.title':'Menos scroll. Más Torá.',
   'hero.sub':'Cuando pasás tu límite en Instagram, TikTok o X, TorahTime te frena con dos minutos de Torá. Sin culpa: siempre podés seguir igual.',
   'hero.float':'Break guardado. Racha: 1 día.',
@@ -459,7 +493,7 @@ const T = {
   'cta.short':'Try free','cta.main':'Try 7 days free','cta.wait':'Notify me at launch','cta.waitShort':'Notify me',
   'risk.1':'Nothing charged today','risk.2':'We remind you before billing','risk.3':'Cancel in two taps',
   'store.ios':'Download on the','store.android':'Get it on','store.soon':'Soon',
-  'wait.subject':'I want to try TorahTime','wait.body':'Let me know when TorahTime is in the stores. My phone is (iPhone or Android): ',
+  'wl.label':'Your email','wl.ph':'you@email.com','wl.sending':'Signing you up…','wl.ok':'You\u2019re on the list. We\u2019ll let you know the day it launches.','wl.err':'Check the email.','wl.fail':'We couldn\u2019t sign you up. Try again in a bit.','wl.slow':'Too many tries. Try again in a minute.',
   'hero.kicker':'7 days free, everything included','hero.title':'Less scrolling. More Torah.',
   'hero.sub':'When you go past your limit on Instagram, TikTok or X, TorahTime stops you with two minutes of Torah. No guilt: you can always continue anyway.',
   'hero.float':'Break saved. Streak: 1 day.',
@@ -511,7 +545,7 @@ const T = {
   'cta.short':'לנסות בחינם','cta.main':'לנסות 7 ימים בחינם','cta.wait':'עדכנו אותי בהשקה','cta.waitShort':'עדכנו אותי',
   'risk.1':'היום לא מחויבים בכלום','risk.2':'נזכיר לכם לפני החיוב','risk.3':'מבטלים בשתי נגיעות',
   'store.ios':'הורידו מ־','store.android':'זמין ב־','store.soon':'בקרוב',
-  'wait.subject':'אני רוצה לנסות את TorahTime','wait.body':'עדכנו אותי כש־TorahTime יהיה בחנויות. הטלפון שלי (אייפון או אנדרואיד): ',
+  'wl.label':'האימייל שלכם','wl.ph':'האימייל שלכם','wl.sending':'נרשמים…','wl.ok':'נרשמתם לרשימה. נעדכן אתכם ביום ההשקה.','wl.err':'בדקו את האימייל.','wl.fail':'לא הצלחנו לרשום אתכם. נסו שוב בעוד רגע.','wl.slow':'יותר מדי ניסיונות. נסו שוב בעוד דקה.',
   'hero.kicker':'7 ימים בחינם, הכול כלול','hero.title':'פחות גלילה. יותר תורה.',
   'hero.sub':'כשעוברים את המגבלה באינסטגרם, טיקטוק או X, ‏TorahTime עוצר אתכם עם שתי דקות של תורה. בלי אשמה: תמיד אפשר להמשיך.',
   'hero.float':'ההפסקה נשמרה. רצף: יום אחד.',
@@ -566,18 +600,20 @@ const CHECK = '<svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>'
 const isApple = /iPhone|iPad|iPod/.test(navigator.userAgent);
 const isAndroid = /Android/.test(navigator.userAgent);
 const live = Boolean(STORE.ios || STORE.android);
+let joined = false;
+try { joined = localStorage.getItem('tt-waitlist') === '1'; } catch (e) {}
+const ICON = (id) => `<svg class="ico" aria-hidden="true"><use href="#${id}"/></svg>`;
+function okBox(d) { const el = document.createElement('p'); el.className = 'wl-ok'; el.setAttribute('role', 'status'); el.innerHTML = ICON('i-check'); const s = document.createElement('span'); s.textContent = d['wl.ok']; el.appendChild(s); return el; }
 
-function waitHref(d) { return `${WAITLIST}?subject=${encodeURIComponent(d['wait.subject'])}&body=${encodeURIComponent(d['wait.body'])}`; }
-function ctaHref(d) {
+function ctaHref() {
   if (isAndroid && STORE.android) return STORE.android;
   if (isApple && STORE.ios) return STORE.ios;
-  if (live) return '#final';
-  return waitHref(d);
+  return live ? '#final' : '#top';
 }
 function storeButtons(d) {
   const item = (k, icon, name) => {
     const url = STORE[k]; const a = document.createElement('a');
-    a.className = 'store'; a.href = url || waitHref(d); if (url) { a.target = '_blank'; a.rel = 'noopener'; }
+    a.className = 'store'; a.href = url || '#top'; if (!url) a.dataset.toForm = ''; if (url) { a.target = '_blank'; a.rel = 'noopener'; }
     a.innerHTML = `<svg class="ico" aria-hidden="true"><use href="#${icon}"/></svg><span>${d['store.' + k]}<b>${name}</b></span>` + (url ? '' : `<span class="soon">${d['store.soon']}</span>`);
     return a;
   };
@@ -587,23 +623,57 @@ function render(){
   const d = T[lang];
   document.documentElement.lang = lang; document.documentElement.dir = lang === 'he' ? 'rtl' : 'ltr';
   document.querySelectorAll('[data-i]').forEach(el => { el.textContent = d[el.dataset.i] ?? ''; });
+  document.querySelectorAll('[data-i-ph]').forEach(el => el.setAttribute('placeholder', d[el.dataset.iPh]));
   document.querySelectorAll('[data-i-alt]').forEach(el => el.setAttribute('alt', d[el.dataset.iAlt]));
   document.querySelectorAll('[data-shot]').forEach(el => { el.src = `./img/${el.dataset.shot}-${lang}.webp`; });
   document.querySelectorAll('[data-list]').forEach(ul => { ul.innerHTML = ''; d[ul.dataset.list].forEach(t => { const li = document.createElement('li'); li.innerHTML = CHECK; const s = document.createElement('span'); s.textContent = t; li.appendChild(s); ul.appendChild(li); }); });
   const fl = document.getElementById('faqList'); fl.innerHTML = '';
   d.faq.forEach(([q,a]) => { const det = document.createElement('details'); const sm = document.createElement('summary'); sm.textContent = q; const p = document.createElement('p'); p.textContent = a; det.append(sm, p); fl.appendChild(det); });
   document.querySelectorAll('[data-cta]').forEach(a => {
-    a.href = ctaHref(d);
+    a.href = ctaHref(); a.hidden = !live && a.hasAttribute('data-live-only');
+    if (!live) a.dataset.toForm = '';
     const short = a.dataset.cta === 'short';
     a.textContent = live ? d[short ? 'cta.short' : 'cta.main'] : d[short ? 'cta.waitShort' : 'cta.wait'];
   });
   document.querySelectorAll('[data-stores]').forEach(box => { box.innerHTML = ''; storeButtons(d).forEach(b => box.appendChild(b)); });
+  document.querySelectorAll('[data-wl]').forEach(f => { f.hidden = live || joined; f.querySelector('.wl-msg').textContent = ''; });
+  document.querySelectorAll('.wl-ok').forEach(el => el.remove());
+  if (!live && joined) document.querySelectorAll('[data-wl]').forEach(f => f.after(okBox(d)));
   document.querySelector('.final .tr').hidden = !d['final.tr'];
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   document.title = `TorahTime · ${d['hero.title']}`;
 }
 document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => { lang = b.dataset.lang; try { localStorage.setItem('tt-lang', lang); } catch (e) {} render(); }));
 render();
+
+/* Lista de espera: alta en la API. Mismo mensaje para email nuevo o repetido (la API no revela quién está). */
+function showError(form, key) {
+  const msg = form.querySelector('.wl-msg'); msg.className = 'wl-msg err'; msg.innerHTML = ICON('i-alert');
+  const s = document.createElement('span'); s.textContent = T[lang][key]; msg.appendChild(s);
+}
+document.querySelectorAll('[data-wl]').forEach(form => form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const input = form.querySelector('input[type=email]'); const btn = form.querySelector('button');
+  const email = input.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { input.setAttribute('aria-invalid', 'true'); showError(form, 'wl.err'); input.focus(); return; }
+  input.removeAttribute('aria-invalid'); form.querySelector('.wl-msg').textContent = '';
+  btn.disabled = true; btn.textContent = T[lang]['wl.sending'];
+  try {
+    const res = await fetch(WAITLIST_API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
+      email, lang, platform: isApple ? 'ios' : isAndroid ? 'android' : 'other', source: form.dataset.source, website: form.website.value || undefined }) });
+    if (res.status === 202 || res.ok) { joined = true; try { localStorage.setItem('tt-waitlist', '1'); } catch (err) {} render(); return; }
+    showError(form, res.status === 422 ? 'wl.err' : res.status === 429 ? 'wl.slow' : 'wl.fail');
+  } catch (err) { showError(form, 'wl.fail'); }
+  btn.disabled = false; btn.textContent = T[lang]['cta.wait'];
+}));
+/* Antes del lanzamiento, los CTA de arriba, de precio y del dock llevan al formulario y le dan foco. */
+document.addEventListener('click', (e) => {
+  const a = e.target.closest('[data-to-form]'); if (!a || live) return;
+  const input = document.getElementById('wl-1');
+  if (!input || input.closest('[hidden]')) return;
+  e.preventDefault(); input.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  input.focus({ preventScroll: true });
+});
 
 // CTA fijo en celular: aparece cuando el CTA del hero sale de pantalla y se esconde en el cierre.
 const dock = document.getElementById('dock');
