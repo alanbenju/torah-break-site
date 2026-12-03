@@ -1,7 +1,22 @@
 # TorahTime · sitio
 
-Landing (`/`), privacidad, términos y borrado de cuenta. Se publica en Vercel desde `main` en https://torahtime.app (DNS en Cloudflare). GitHub Pages (`alanbenju.github.io/torah-break-site`) solo redirige al dominio. Código de la app: repo privado `alanbenju/torah-break`.
+Landing (`/`, `/en/`, `/he/`), privacidad, términos y borrado de cuenta. Se publica en Vercel desde `main` en https://torahtime.app (DNS en Cloudflare). GitHub Pages (`alanbenju.github.io/torah-break-site`) solo redirige al dominio. Código de la app: repo privado `alanbenju/torah-break`.
 
 - Capturas de la app en `img/` (`<pantalla>-<es|en|he>.webp`), sacadas de la build web real.
 - Lista de espera: el formulario hace `POST /v1/waitlist` a la API (tabla `app.waitlist` en Supabase).
 - Al publicar la app, completar `STORE` en `index.html` con las URLs de App Store y Google Play: el formulario se esconde y los CTA pasan a "Probá 7 días gratis".
+
+## Cómo editar la landing
+- La fuente es `src/landing.html` (textos en `T`, en los 3 idiomas). **No** edites `index.html`, `en/` ni `he/`: se generan.
+- Después de cada cambio: `node scripts/build.mjs`. Hornea los textos en el HTML (SEO y motores de IA que no ejecutan JS) y arma por idioma title, description, canonical, hreflang, Open Graph y JSON-LD (Organization, MobileApplication, FAQPage).
+- Imágenes para compartir (`og/*.png`) e íconos PNG: `node scripts/og.mjs` (Playwright).
+
+## Analytics
+- **PostHog** (proyecto "TorahTime landing", US Cloud): visitas, fuentes, embudo, mapas de calor y grabaciones. Sin cookies (`persistence: memory`), así que no hay banner. Eventos propios: `cta_click`, `section_view`, `faq_open`, `waitlist_focus`, `waitlist_submit`, `waitlist_joined`, `waitlist_error`, `lang_switch`. Cada evento lleva `lang` y la atribución de la sesión (`tt_utmSource`, `tt_referrer`, `tt_landing`…).
+- **Vercel Web Analytics y Speed Insights**: se activan en el panel de Vercel (proyecto `torahtime`).
+- **Lista de espera**: cada alta guarda UTM, dominio de origen, página de entrada y el id anónimo de PostHog (`visitor_id`). Conversión por canal: `select coalesce(utm_source, referrer, 'directo') canal, count(*) from app.waitlist group by 1 order by 2 desc;`
+- Campañas: usar `?utm_source=instagram&utm_medium=social&utm_campaign=<nombre>` en cada link que se publique.
+
+## SEO y GEO
+- Google Search Console y Bing Webmaster Tools: propiedad de dominio `torahtime.app` (cuenta de Alan).
+- `sitemap.xml`, `robots.txt` (bots de IA permitidos), `llms.txt` (resumen para motores de IA) y clave IndexNow (`<clave>.txt` en la raíz).
