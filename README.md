@@ -20,3 +20,4 @@ Landing (`/`, `/en/`, `/he/`), privacidad, términos y borrado de cuenta. Se pub
 ## SEO y GEO
 - Google Search Console y Bing Webmaster Tools: propiedad de dominio `torahtime.app` (cuenta de Alan).
 - `sitemap.xml`, `robots.txt` (bots de IA permitidos), `llms.txt` (resumen para motores de IA) y clave IndexNow (`<clave>.txt` en la raíz).
+- **Anti-pausa de Supabase** (plan gratis): `api/keepalive.js` + `crons` en `vercel.json`. Vercel Cron (Hobby, 1/día a las 12 UTC) lee un segmento de Torá por la API → actividad real en la base. Ver resultados en Vercel › proyecto `torahtime` › Logs (mensaje `keepalive`).
