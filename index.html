@@ -6,21 +6,25 @@
 <meta name="color-scheme" content="light dark">
 <title>TorahTime · Menos scroll. Más Torá.</title>
 <meta name="description" content="TorahTime detecta cuando pasás demasiado tiempo en redes y te propone una pausa de dos minutos con la Torá. iOS y Android. Español, English, עברית.">
+<link rel="icon" type="image/svg+xml" href="./icon.svg">
+<link rel="apple-touch-icon" href="./icon.svg">
+<meta name="theme-color" content="#7A2232">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --primary:#7A2232;--on-primary:#F6EFDF;--primary-container:#EED5D1;--on-primary-container:#4A1220;
   --bg:#E8DCC2;--surface:#F6EFDF;--sunken:#DFD1B3;--ink:#1E1912;--muted:#5A4E3C;--outline:#857455;--border:#C9B994;
+  --techelet:#2C5577;--techelet-c:#D9E3EC;--olive:#2D6236;--olive-c:#D6E5D2;--ochre:#7A4F00;--ochre-c:#F1E0B8;
   --fd:'Frank Ruhl Libre',Georgia,'Times New Roman',serif;--fb:Assistant,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
   --r:6px;--gut:clamp(20px,5vw,48px);
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
   --primary:#E7A3A6;--on-primary:#3A0E17;--primary-container:#5E1826;--on-primary-container:#F6D9DA;
-  --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;color-scheme:dark}}
+  --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;--techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;color-scheme:dark}}
 :root[data-theme="dark"]{--primary:#E7A3A6;--on-primary:#3A0E17;--primary-container:#5E1826;--on-primary-container:#F6D9DA;
-  --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;color-scheme:dark}
+  --bg:#1E1912;--surface:#2A231A;--sunken:#231D15;--ink:#F2E8D3;--muted:#C9B99A;--outline:#8E7E62;--border:#4A3F30;--techelet:#9CC0E0;--techelet-c:#1F3446;--olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -35,7 +39,8 @@ p{margin:0}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--border)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:11;background:var(--bg)}
 .nav{display:flex;align-items:center;gap:20px;min-height:68px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:900 22px var(--fd);margin-inline-end:auto}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font:900 24px var(--fd);letter-spacing:-.01em;margin-inline-end:auto;direction:ltr}
+.mark{flex:none;border-radius:8px}
 .nav a.l{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px}
 .nav a.l:hover{color:var(--primary)}
 .lang{display:flex;border:1px solid var(--outline);border-radius:var(--r);overflow:hidden}
@@ -55,10 +60,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .sub{font-size:clamp(19px,2.2vw,22px);color:var(--muted);max-width:34ch;margin-top:20px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;color:var(--muted);font-size:15px}
-.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust>span{display:inline-flex;align-items:center;gap:10px}
+.trust .tile{width:32px;height:32px}
+.trust .tile .ico{width:18px;height:18px}
 .ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
 /* the signature: the shield as a page from a sefer */
-.sheet{background:var(--surface);border-radius:8px;padding:28px;box-shadow:0 0 0 1px rgb(30 25 18 / .12);max-width:380px;justify-self:center;width:100%}
+.stage{position:relative;justify-self:stretch;display:grid;place-items:center;padding:clamp(28px,5vw,56px) clamp(16px,4vw,40px);border-radius:8px;background:var(--primary-container);overflow:hidden;isolation:isolate}
+.stage .rings{position:absolute;inset:0;width:100%;height:100%;z-index:-1;color:var(--on-primary-container)}
+.sheet{position:relative;background:var(--surface);border-radius:8px;padding:28px;box-shadow:0 0 0 1px rgb(30 25 18 / .10),0 12px 32px -12px rgb(30 25 18 / .35);max-width:380px;width:100%;margin:0}
+.sheet .top{display:flex;justify-content:center;margin-bottom:12px}
+@media (prefers-reduced-motion:no-preference){.sheet{animation:rise .3s cubic-bezier(.33,1,.68,1) both .1s}@keyframes rise{from{opacity:0;transform:translateY(8px) scale(.96)}}}
 .sheet .app{color:var(--muted);font-weight:600;font-size:15px;text-align:center}
 .sheet .q{font:700 32px/1.15 var(--fd);text-align:center;margin-top:8px}
 .verse{border-block:1px solid var(--border);padding-block:22px;margin-block:22px;display:grid;gap:12px}
@@ -76,29 +87,50 @@ h2{font-size:clamp(32px,4.5vw,48px);max-width:22ch}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px;counter-reset:s}
 @media (max-width:800px){.steps{grid-template-columns:1fr}}
 .steps li{list-style:none;border-top:2px solid var(--primary);padding-top:20px}
+.steps li:nth-child(2){border-color:var(--ochre)}.steps li:nth-child(2)::before{color:var(--ochre)}
+.steps li:nth-child(3){border-color:var(--olive)}.steps li:nth-child(3)::before{color:var(--olive)}
 .steps li::before{counter-increment:s;content:counter(s);font:700 44px/1 var(--fd);color:var(--primary);display:block;margin-bottom:12px}
 .steps h3,.feat h3{font:700 22px/1.3 var(--fb)}
 .steps p,.feat p{color:var(--muted);margin-top:8px}
 .steps,.feats{padding:0}
 .feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:40px;border-top:1px solid var(--border)}
 @media (max-width:720px){.feats{grid-template-columns:1fr}}
-.feat{list-style:none;padding:28px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:auto 1fr;gap:16px}
+.feat{list-style:none;padding:28px 0;border-bottom:1px solid var(--border);display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
 .feats .feat:nth-child(odd){padding-inline-end:32px}
-.feat .ico{width:28px;height:28px;color:var(--primary);margin-top:2px}
+.tile{width:48px;height:48px;border-radius:8px;display:grid;place-items:center;flex:none}
+.tile .ico{width:24px;height:24px}
+.t-mantel{background:var(--primary-container);color:var(--on-primary-container)}
+.t-techelet{background:var(--techelet-c);color:var(--techelet)}
+.t-olive{background:var(--olive-c);color:var(--olive)}
+.t-ochre{background:var(--ochre-c);color:var(--ochre)}
 .evidence{display:grid;grid-template-columns:auto 1fr;gap:12px 32px;align-items:baseline;margin-top:40px}
 .evidence .n{font:900 clamp(64px,10vw,120px)/1 var(--fd);color:var(--primary)}
 .evidence p{max-width:46ch;font-size:19px}
 .evidence small{grid-column:1/-1;color:var(--muted);font-size:14px}
 @media (max-width:600px){.evidence{grid-template-columns:1fr}}
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:40px;max-width:880px}
-@media (max-width:720px){.plans{grid-template-columns:1fr}}
-.plan{background:var(--surface);border-radius:8px;padding:28px;display:grid;gap:14px;align-content:start}
-.plan.pro{background:var(--primary-container);color:var(--on-primary-container)}
-.plan .price{font:700 40px/1 var(--fd)}
-.plan .per{font-size:16px;color:inherit;opacity:.85}
-.plan ul{margin:0;padding:0;display:grid;gap:10px}
+.plans{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:40px;max-width:960px}
+@media (max-width:760px){.plans{grid-template-columns:1fr}}
+.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.plan{border-radius:8px;padding:28px;display:grid;gap:16px;align-content:start;background:var(--primary-container);color:var(--on-primary-container)}
+.plan h3{font:700 30px/1.1 var(--fd)}
+.plan ul{margin:0;padding:0;display:grid;gap:12px}
 .plan li{list-style:none;display:flex;gap:10px;align-items:flex-start}
 .plan li .ico{margin-top:4px}
+.opts{display:grid;gap:12px;align-content:start}
+.opt{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:20px 22px;display:grid;gap:6px}
+.opt.best{border:2px solid var(--primary);padding:19px 21px}
+.opt h3{font:700 19px/1.3 var(--fb)}
+.opt .row{justify-content:space-between}
+.badge{background:var(--olive-c);color:var(--olive);font-weight:700;font-size:14px;padding:2px 10px;border-radius:999px}
+.price{font:700 34px/1.1 var(--fd)}
+.per{font:400 16px var(--fb);color:var(--muted)}
+.note{color:var(--muted);font-size:16px}
+.timeline{margin:12px 0 0;padding:0;display:grid;gap:14px}
+.timeline li{list-style:none;display:grid;grid-template-columns:20px 1fr;gap:12px;position:relative}
+.timeline li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:9px;top:22px;bottom:-14px;width:2px;background:var(--border)}
+.timeline .dot{width:20px;height:20px;border-radius:999px;margin-top:3px;box-shadow:inset 0 0 0 5px currentColor}
+.timeline strong{font-weight:700}
+.timeline p{color:var(--muted);font-size:16px}
 details{border-bottom:1px solid var(--border);padding-block:6px}
 details:first-of-type{border-top:1px solid var(--border);margin-top:32px}
 summary{cursor:pointer;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:16px;font:600 19px var(--fb);list-style:none}
@@ -120,7 +152,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <body>
 <header><div class="wrap nav">
   <a class="brand" href="#top" aria-label="TorahTime">
-    <svg width="26" height="36" viewBox="0 0 84 120" aria-hidden="true"><rect x="28" y="22" width="28" height="76" fill="var(--surface)" stroke="var(--ink)" stroke-width="3"/><rect x="14" y="14" width="16" height="92" rx="8" fill="var(--primary)"/><rect x="54" y="14" width="16" height="92" rx="8" fill="var(--primary)"/><circle cx="22" cy="8" r="6" fill="var(--ink)"/><circle cx="62" cy="8" r="6" fill="var(--ink)"/><circle cx="22" cy="112" r="6" fill="var(--ink)"/><circle cx="62" cy="112" r="6" fill="var(--ink)"/></svg>
+    <svg class="mark" width="34" height="34" aria-hidden="true"><use href="#logo"/></svg>
     TorahTime</a>
   <a class="l" href="#como" data-i="nav.how"></a>
   <a class="l" href="#planes" data-i="nav.plans"></a>
@@ -140,11 +172,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
         <a class="btn btn-outline" href="#como" data-i="cta.how"></a>
       </div>
       <div class="trust">
-        <span><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span data-i="trust.private"></span></span>
-        <span><svg class="ico" aria-hidden="true"><use href="#i-candle"/></svg><span data-i="trust.shabbat"></span></span>
+        <span><span class="tile t-olive"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg></span><span data-i="trust.private"></span></span>
+        <span><span class="tile t-ochre"><svg class="ico" aria-hidden="true"><use href="#i-candle"/></svg></span><span data-i="trust.shabbat"></span></span>
       </div>
     </div>
+    <div class="stage">
+    <svg class="rings" viewBox="-200 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.25"><circle cx="0" cy="200" r="84" stroke-opacity=".22"/><circle cx="0" cy="200" r="124" stroke-opacity=".18"/><circle cx="0" cy="200" r="168" stroke-opacity=".14"/><circle cx="0" cy="200" r="220" stroke-opacity=".10"/></g><g fill="currentColor"><circle cx="150" cy="22" r="3" fill-opacity=".3"/><circle cx="-160" cy="370" r="4" fill-opacity=".25"/><circle cx="-120" cy="30" r="2" fill-opacity=".35"/></g></svg>
     <figure class="sheet" aria-label="" data-i-aria="hero.shieldLabel">
+      <div class="top"><svg class="mark" width="40" height="40" aria-hidden="true"><use href="#logo"/></svg></div>
       <p class="app" data-i="shield.app"></p>
       <p class="q" data-i="shield.q"></p>
       <div class="verse">
@@ -155,6 +190,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
       <span class="btn btn-primary" aria-hidden="true" data-i="shield.read"></span>
       <span class="skip" aria-hidden="true" data-i="shield.skip"></span>
     </figure>
+    </div>
   </div>
 
   <section><div class="wrap">
@@ -182,10 +218,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <p class="eyebrow" data-i="feat.eyebrow"></p>
     <h2 data-i="feat.title"></h2>
     <ul class="feats">
-      <li class="feat"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg><div><h3 data-i="feat.f1t"></h3><p data-i="feat.f1b"></p></div></li>
-      <li class="feat"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg><div><h3 data-i="feat.f2t"></h3><p data-i="feat.f2b"></p></div></li>
-      <li class="feat"><svg class="ico" aria-hidden="true"><use href="#i-candle"/></svg><div><h3 data-i="feat.f3t"></h3><p data-i="feat.f3b"></p></div></li>
-      <li class="feat"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg><div><h3 data-i="feat.f4t"></h3><p data-i="feat.f4b"></p></div></li>
+      <li class="feat"><span class="tile t-ochre"><svg class="ico" aria-hidden="true"><use href="#i-moon"/></svg></span><div><h3 data-i="feat.f1t"></h3><p data-i="feat.f1b"></p></div></li>
+      <li class="feat"><span class="tile t-techelet"><svg class="ico" aria-hidden="true"><use href="#i-calendar"/></svg></span><div><h3 data-i="feat.f2t"></h3><p data-i="feat.f2b"></p></div></li>
+      <li class="feat"><span class="tile t-olive"><svg class="ico" aria-hidden="true"><use href="#i-candle"/></svg></span><div><h3 data-i="feat.f3t"></h3><p data-i="feat.f3b"></p></div></li>
+      <li class="feat"><span class="tile t-mantel"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span><div><h3 data-i="feat.f4t"></h3><p data-i="feat.f4b"></p></div></li>
     </ul>
   </div></section>
 
@@ -193,8 +229,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <p class="eyebrow" data-i="plans.eyebrow"></p>
     <h2 data-i="plans.title"></h2>
     <div class="plans">
-      <div class="plan"><h3 data-i="plans.free"></h3><p class="price" data-i="plans.freePrice"></p><ul data-list="plans.freeItems"></ul></div>
-      <div class="plan pro"><h3 data-i="plans.pro"></h3><p class="price"><span data-i="plans.proPrice"></span> <span class="per" data-i="plans.per"></span></p><p data-i="plans.year"></p><ul data-list="plans.proItems"></ul></div>
+      <div class="plan pro">
+        <div class="row"><svg class="mark" width="40" height="40" aria-hidden="true"><use href="#logo"/></svg><h3 data-i="plans.pro"></h3></div>
+        <p data-i="plans.included"></p>
+        <ul data-list="plans.proItems"></ul>
+      </div>
+      <div class="opts">
+        <div class="opt best">
+          <div class="row"><h3 data-i="plans.annual"></h3><span class="badge" data-i="plans.save"></span></div>
+          <p class="price"><span data-i="plans.annualPrice"></span> <span class="per" data-i="plans.perYear"></span></p>
+          <p class="note" data-i="plans.annualNote"></p>
+        </div>
+        <div class="opt">
+          <h3 data-i="plans.monthly"></h3>
+          <p class="price"><span data-i="plans.monthlyPrice"></span> <span class="per" data-i="plans.perMonth"></span></p>
+          <p class="note" data-i="plans.monthlyNote"></p>
+        </div>
+        <ol class="timeline">
+          <li><span class="dot t-olive"></span><div><strong data-i="tl.today"></strong><p data-i="tl.todayBody"></p></div></li>
+          <li><span class="dot t-ochre"></span><div><strong data-i="tl.reminder"></strong><p data-i="tl.reminderBody"></p></div></li>
+          <li><span class="dot t-mantel"></span><div><strong data-i="tl.charge"></strong><p data-i="tl.chargeBody"></p></div></li>
+        </ol>
+      </div>
     </div>
   </div></section>
 
@@ -224,6 +280,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </div></footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Isotipo Mantel (ícono de la app): dos atzei jaim que forman la pausa ‖. Fuente: torah-break/apps/mobile/assets/brand/isotipo-mantel.svg -->
+  <symbol id="logo" viewBox="0 0 1024 1024"><rect width="1024" height="1024" rx="224" fill="#7A2232"/><rect x="412" y="326" width="200" height="372" fill="#8E3444"/><g fill="#E8DCC2"><rect x="304" y="182" width="52" height="96" rx="26"/><rect x="304" y="746" width="52" height="96" rx="26"/><rect x="226" y="262" width="208" height="34" rx="17"/><rect x="226" y="728" width="208" height="34" rx="17"/><rect x="248" y="296" width="164" height="432" rx="40"/><rect x="668" y="182" width="52" height="96" rx="26"/><rect x="668" y="746" width="52" height="96" rx="26"/><rect x="590" y="262" width="208" height="34" rx="17"/><rect x="590" y="728" width="208" height="34" rx="17"/><rect x="612" y="296" width="164" height="432" rx="40"/></g></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
   <symbol id="i-candle" viewBox="0 0 24 24"><path d="M9 22V11h6v11"/><path d="M12 8.5c1.3-1 1.3-2.7 0-4.5-1.3 1.8-1.3 3.5 0 4.5z"/><path d="M6 22h12"/></symbol>
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
@@ -244,9 +302,11 @@ const T = {
   'evidence.body':'menos aperturas de las apps elegidas logró una pausa breve antes de abrirlas, después de seis semanas de uso.','evidence.source':'Estudio sobre la app one sec (no es TorahTime):',
   'how.eyebrow':'Cómo funciona','how.title':'Tres pasos, dos minutos.','how.s1t':'Elegí tus apps','how.s1b':'Marcá las redes que querés cuidar y tu límite diario.','how.s2t':'Pausa inteligente','how.s2b':'Al pasar el límite aparece un pasuk. Leé dos minutos o seguí igual: vos decidís.','how.s3t':'Sumá tiempo con sentido','how.s3b':'Avanzás en la parashá de la semana, sumás racha y minutos de Torá.',
   'feat.eyebrow':'Pensado para la vida judía','feat.title':'Respeta tu ritmo, no solo tu tiempo.','feat.f1t':'Modo Shabat automático','feat.f1b':'Sin alertas desde el encendido de velas hasta la havdalá. Shabat nunca rompe tu racha.','feat.f2t':'“Se viene Janucá”','feat.f2b':'Calendario con horarios, recordatorios de cada fiesta y opción Diáspora o Israel.','feat.f3t':'Iortzait','feat.f3b':'Calculamos la fecha hebrea cada año y te avisamos para encender la vela y estudiar en su memoria.','feat.f4t':'Español, English, עברית','feat.f4b':'Texto original en hebreo con traducción, con fuentes de licencia abierta.',
-  'plans.eyebrow':'Planes','plans.title':'Simple y accesible.','plans.free':'Gratis','plans.freePrice':'USD 0','plans.pro':'Premium','plans.proPrice':'USD 29,99','plans.per':'por año','plans.year':'7 días gratis · o USD 4,99 por mes',
-  'plans.freeItems':['1 app controlada','Parashá de la semana','Modo Shabat','1 iortzait'],'plans.proItems':['Apps ilimitadas','Iortzait ilimitadas con estudio en memoria','Estadísticas de tiempo recuperado','Audio de las lecturas (pronto)'],
-  'faq.title':'Preguntas frecuentes','faq':[['¿TorahTime lee mis mensajes o lo que veo?','No. Solo mide cuánto tiempo pasás en las apps que elegís, y esa medición se hace en tu teléfono. En iPhone usamos Tiempo en pantalla de Apple: ni siquiera nosotros podemos ver qué apps usás.'],['¿Qué pasa en Shabat y en las fiestas?','Nada: no aparecen breaks ni notificaciones desde el encendido de velas hasta la havdalá, según tu ubicación. Y Shabat no rompe tu racha.'],['¿Me obliga a leer?','Nunca. Siempre podés tocar “Seguir igual”. Es una invitación, no un castigo.'],['¿De dónde salen los textos?','De Sefaria, la biblioteca abierta de textos judíos. Usamos solo versiones con licencias que permiten su uso, y cada pasuk muestra su fuente.'],['¿Cuándo sale?','Estamos preparando el lanzamiento en iPhone y Android. Mientras tanto, podés probar la demo web.']],
+  'plans.eyebrow':'Planes','plans.title':'Siete días gratis, con todo incluido.','plans.pro':'Premium','plans.included':'Todo TorahTime, sin límites:',
+  'plans.proItems':['Breaks con la Torá en todas las apps que elijas','Lectura libre: Torá, Tehilim y Pirkei Avot','Iortzait con recordatorios y estudio en memoria','Estadísticas de tiempo recuperado'],
+  'plans.annual':'Anual','plans.save':'Ahorrás 49 %','plans.annualPrice':'USD 29,99','plans.perYear':'por año','plans.annualNote':'USD 2,49 por mes · 7 días gratis','plans.monthly':'Mensual','plans.monthlyPrice':'USD 4,99','plans.perMonth':'por mes','plans.monthlyNote':'7 días gratis · cancelás cuando quieras',
+  'tl.today':'Hoy','tl.todayBody':'Acceso completo: breaks, lectura libre e iortzait.','tl.reminder':'Día 5','tl.reminderBody':'Te avisamos que la prueba termina en 2 días.','tl.charge':'Día 7','tl.chargeBody':'Empieza la suscripción. Si cancelás antes, no pagás nada.',
+  'faq.title':'Preguntas frecuentes','faq':[['¿TorahTime lee mis mensajes o lo que veo?','No. Solo mide cuánto tiempo pasás en las apps que elegís, y esa medición se hace en tu teléfono. En iPhone usamos Tiempo en pantalla de Apple: ni siquiera nosotros podemos ver qué apps usás.'],['¿Qué pasa en Shabat y en las fiestas?','Nada: no aparecen breaks ni notificaciones desde el encendido de velas hasta la havdalá, según tu ubicación. Y Shabat no rompe tu racha.'],['¿Hay plan gratis?','No, pero lo probás 7 días gratis con todo incluido. Te avisamos 2 días antes del cobro y cancelás desde la tienda en dos toques.'],['¿Me obliga a leer?','Nunca. Siempre podés tocar “Seguir igual”. Es una invitación, no un castigo.'],['¿De dónde salen los textos?','De Sefaria, la biblioteca abierta de textos judíos. Usamos solo versiones con licencias que permiten su uso, y cada pasuk muestra su fuente.'],['¿Cuándo sale?','Estamos preparando el lanzamiento en iPhone y Android. Mientras tanto, podés probar la demo web.']],
   'final.title':'Tu próximo scroll puede ser un pasuk.','wait.label':'Tu email','wait.ph':'tu@email.com','wait.cta':'Avisarme del lanzamiento','wait.ok':'¡Listo! Te avisamos cuando lancemos.','wait.err':'Revisá el email.','wait.fail':'No pudimos guardarlo. Probá de nuevo.',
   'foot.texts':'Textos: Sefaria, licencias abiertas','foot.privacy':'Tus datos de uso nunca salen del teléfono' },
  en:{ 'nav.how':'How it works','nav.plans':'Pricing','nav.faq':'FAQ',
@@ -258,9 +318,11 @@ const T = {
   'evidence.body':'fewer opens of chosen apps after six weeks, from a short pause before opening them.','evidence.source':'Study on the one sec app (not TorahTime):',
   'how.eyebrow':'How it works','how.title':'Three steps, two minutes.','how.s1t':'Pick your apps','how.s1b':'Choose the apps to watch and your daily limit.','how.s2t':'Smart pause','how.s2b':'Hit your limit and a verse appears. Read for two minutes or continue: your call.','how.s3t':'Build meaningful time','how.s3b':'Move through the weekly parasha, grow your streak and your Torah minutes.',
   'feat.eyebrow':'Built for Jewish life','feat.title':'Respects your rhythm, not just your time.','feat.f1t':'Automatic Shabbat mode','feat.f1b':'No alerts from candle lighting to havdalah. Shabbat never breaks your streak.','feat.f2t':'“Hanukkah is coming”','feat.f2b':'Calendar with times, holiday reminders and a Diaspora or Israel option.','feat.f3t':'Yahrzeit','feat.f3b':'We calculate the Hebrew date every year and remind you to light the candle and learn in their memory.','feat.f4t':'Español, English, עברית','feat.f4b':'Original Hebrew with translation, from openly licensed sources.',
-  'plans.eyebrow':'Pricing','plans.title':'Simple and affordable.','plans.free':'Free','plans.freePrice':'$0','plans.pro':'Premium','plans.proPrice':'$29.99','plans.per':'per year','plans.year':'7-day free trial · or $4.99 per month',
-  'plans.freeItems':['1 monitored app','Weekly parasha','Shabbat mode','1 yahrzeit'],'plans.proItems':['Unlimited apps','Unlimited yahrzeits with memorial study','Time reclaimed stats','Audio readings (soon)'],
-  'faq.title':'Questions','faq':[['Does TorahTime read my messages or what I see?',"No. It only measures time in the apps you choose, on your phone. On iPhone we use Apple's Screen Time: not even we can see which apps you use."],['What happens on Shabbat and holidays?','Nothing: no breaks or notifications from candle lighting to havdalah, based on your location. And Shabbat never breaks your streak.'],['Does it force me to read?','Never. You can always tap “Continue anyway”. It is an invitation, not a punishment.'],['Where do the texts come from?','From Sefaria, the open library of Jewish texts. We only use versions whose licenses allow it, and every verse shows its source.'],['When does it launch?','We are preparing the iPhone and Android launch. Meanwhile, try the web demo.']],
+  'plans.eyebrow':'Pricing','plans.title':'Seven days free, everything included.','plans.pro':'Premium','plans.included':'All of TorahTime, no limits:',
+  'plans.proItems':['Torah breaks on every app you choose','Free reading: Torah, Tehillim and Pirkei Avot','Yahrzeits with reminders and memorial study','Time reclaimed stats'],
+  'plans.annual':'Yearly','plans.save':'Save 49%','plans.annualPrice':'$29.99','plans.perYear':'per year','plans.annualNote':'$2.49 per month · 7 days free','plans.monthly':'Monthly','plans.monthlyPrice':'$4.99','plans.perMonth':'per month','plans.monthlyNote':'7 days free · cancel anytime',
+  'tl.today':'Today','tl.todayBody':'Full access: breaks, free reading and yahrzeits.','tl.reminder':'Day 5','tl.reminderBody':'We remind you the trial ends in 2 days.','tl.charge':'Day 7','tl.chargeBody':'Your subscription starts. Cancel before and you pay nothing.',
+  'faq.title':'Questions','faq':[['Does TorahTime read my messages or what I see?',"No. It only measures time in the apps you choose, on your phone. On iPhone we use Apple's Screen Time: not even we can see which apps you use."],['What happens on Shabbat and holidays?','Nothing: no breaks or notifications from candle lighting to havdalah, based on your location. And Shabbat never breaks your streak.'],['Is there a free plan?','No, but you can try it free for 7 days with everything included. We remind you 2 days before you are charged, and you cancel from the store in two taps.'],['Does it force me to read?','Never. You can always tap “Continue anyway”. It is an invitation, not a punishment.'],['Where do the texts come from?','From Sefaria, the open library of Jewish texts. We only use versions whose licenses allow it, and every verse shows its source.'],['When does it launch?','We are preparing the iPhone and Android launch. Meanwhile, try the web demo.']],
   'final.title':'Your next scroll could be a verse.','wait.label':'Your email','wait.ph':'you@email.com','wait.cta':'Notify me at launch','wait.ok':"You're in! We'll let you know at launch.",'wait.err':'Check the email.','wait.fail':"We couldn't save it. Try again.",
   'foot.texts':'Texts: Sefaria, open licenses','foot.privacy':'Your usage data never leaves your phone' },
  he:{ 'nav.how':'איך זה עובד','nav.plans':'מסלולים','nav.faq':'שאלות',
@@ -272,9 +334,11 @@ const T = {
   'evidence.body':'פחות פתיחות של האפליקציות שנבחרו אחרי שישה שבועות, בזכות הפסקה קצרה לפני הפתיחה.','evidence.source':'מחקר על האפליקציה one sec (לא TorahTime):',
   'how.eyebrow':'איך זה עובד','how.title':'שלושה צעדים, שתי דקות.','how.s1t':'בחרו אפליקציות','how.s1b':'סמנו את הרשתות ואת המגבלה היומית.','how.s2t':'הפסקה חכמה','how.s2b':'כשעוברים את המגבלה מופיע פסוק. לקרוא שתי דקות או להמשיך: אתם מחליטים.','how.s3t':'צברו זמן משמעותי','how.s3b':'מתקדמים בפרשת השבוע, צוברים רצף ודקות תורה.',
   'feat.eyebrow':'בנוי לחיים יהודיים','feat.title':'מכבד את הקצב שלכם, לא רק את הזמן.','feat.f1t':'מצב שבת אוטומטי','feat.f1b':'בלי התראות מהדלקת נרות ועד ההבדלה. שבת לא שוברת את הרצף.','feat.f2t':'"חנוכה מתקרב"','feat.f2b':'לוח שנה עם זמנים, תזכורות לכל חג ובחירה בין חוץ לארץ וישראל.','feat.f3t':'יארצייט','feat.f3b':'מחשבים את התאריך העברי כל שנה ומזכירים להדליק נר וללמוד לעילוי נשמה.','feat.f4t':'עברית, English, Español','feat.f4b':'המקור בעברית עם תרגום, ממקורות ברישיון פתוח.',
-  'plans.eyebrow':'מסלולים','plans.title':'פשוט ומשתלם.','plans.free':'חינם','plans.freePrice':'0$','plans.pro':'פרימיום','plans.proPrice':'29.99$','plans.per':'לשנה','plans.year':'7 ימים בחינם · או 4.99$ לחודש',
-  'plans.freeItems':['אפליקציה אחת במעקב','פרשת השבוע','מצב שבת','יארצייט אחד'],'plans.proItems':['אפליקציות ללא הגבלה','יארצייט ללא הגבלה עם לימוד לעילוי נשמה','סטטיסטיקת זמן שנחסך','הקלטות שמע (בקרוב)'],
-  'faq.title':'שאלות נפוצות','faq':[['האם TorahTime קורא את ההודעות שלי?','לא. הוא מודד רק את הזמן באפליקציות שבחרתם, בתוך הטלפון. באייפון אנחנו משתמשים בזמן מסך של Apple: גם אנחנו לא יכולים לראות באילו אפליקציות אתם משתמשים.'],['מה קורה בשבת ובחגים?','כלום: אין הפסקות ואין התראות מהדלקת נרות ועד ההבדלה, לפי המיקום. ושבת לא שוברת את הרצף.'],['זה מכריח אותי לקרוא?','אף פעם. תמיד אפשר ללחוץ "להמשיך בכל זאת". זו הזמנה, לא עונש.'],['מאיפה הטקסטים?','מספריא, הספרייה הפתוחה של טקסטים יהודיים. אנחנו משתמשים רק בגרסאות שהרישיון שלהן מאפשר זאת, וכל פסוק מציג את המקור.'],['מתי ההשקה?','אנחנו מכינים את ההשקה לאייפון ולאנדרואיד. בינתיים אפשר לנסות את ההדגמה.']],
+  'plans.eyebrow':'מסלולים','plans.title':'שבעה ימים בחינם, הכול כלול.','plans.pro':'פרימיום','plans.included':'כל TorahTime, בלי הגבלות:',
+  'plans.proItems':['הפסקות תורה בכל האפליקציות שתבחרו','קריאה חופשית: תורה, תהילים ופרקי אבות','יארצייט עם תזכורות ולימוד לעילוי נשמה','סטטיסטיקת זמן שנחסך'],
+  'plans.annual':'שנתי','plans.save':'חיסכון של 49%','plans.annualPrice':'29.99$','plans.perYear':'לשנה','plans.annualNote':'2.49$ לחודש · 7 ימים בחינם','plans.monthly':'חודשי','plans.monthlyPrice':'4.99$','plans.perMonth':'לחודש','plans.monthlyNote':'7 ימים בחינם · אפשר לבטל בכל עת',
+  'tl.today':'היום','tl.todayBody':'גישה מלאה: הפסקות, קריאה חופשית ויארצייט.','tl.reminder':'יום 5','tl.reminderBody':'נזכיר לכם שהניסיון מסתיים בעוד יומיים.','tl.charge':'יום 7','tl.chargeBody':'המנוי מתחיל. ביטול לפני כן ולא משלמים כלום.',
+  'faq.title':'שאלות נפוצות','faq':[['האם TorahTime קורא את ההודעות שלי?','לא. הוא מודד רק את הזמן באפליקציות שבחרתם, בתוך הטלפון. באייפון אנחנו משתמשים בזמן מסך של Apple: גם אנחנו לא יכולים לראות באילו אפליקציות אתם משתמשים.'],['מה קורה בשבת ובחגים?','כלום: אין הפסקות ואין התראות מהדלקת נרות ועד ההבדלה, לפי המיקום. ושבת לא שוברת את הרצף.'],['יש מסלול חינמי?','לא, אבל אפשר לנסות 7 ימים בחינם עם הכול כלול. נזכיר לכם יומיים לפני החיוב, ומבטלים מהחנות בשתי נגיעות.'],['זה מכריח אותי לקרוא?','אף פעם. תמיד אפשר ללחוץ "להמשיך בכל זאת". זו הזמנה, לא עונש.'],['מאיפה הטקסטים?','מספריא, הספרייה הפתוחה של טקסטים יהודיים. אנחנו משתמשים רק בגרסאות שהרישיון שלהן מאפשר זאת, וכל פסוק מציג את המקור.'],['מתי ההשקה?','אנחנו מכינים את ההשקה לאייפון ולאנדרואיד. בינתיים אפשר לנסות את ההדגמה.']],
   'final.title':'הגלילה הבאה שלכם יכולה להיות פסוק.','wait.label':'האימייל שלכם','wait.ph':'האימייל שלכם','wait.cta':'עדכנו אותי בהשקה','wait.ok':'נרשמתם! נעדכן אתכם בהשקה.','wait.err':'בדקו את האימייל.','wait.fail':'לא הצלחנו לשמור. נסו שוב.',
   'foot.texts':'טקסטים: ספריא, רישיונות פתוחים','foot.privacy':'נתוני השימוש לא יוצאים מהטלפון' }
 };
