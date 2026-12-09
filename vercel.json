@@ -57,6 +57,19 @@
           "value": "public, max-age=604800"
         }
       ]
+    },
+    {
+      "source": "/store-assets/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "crons": [
