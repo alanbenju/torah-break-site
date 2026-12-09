@@ -3,12 +3,12 @@
 > TorahTime is an iPhone and Android app for Jewish users that notices when you spend too long on social media (Instagram, TikTok, X, or any app you pick) and offers a two-minute Torah break instead: a few verses in Hebrew with translation and source. It does not block: you can always continue anyway. Available in Spanish, English and Hebrew. Launching soon; join the waitlist at https://torahtime.app/en/.
 
 ## Key facts
-- What it does: you choose apps and a daily limit once; when you pass it, TorahTime shows a short Torah break (Hebrew text, translation, source). After a break, your apps stay free for 15 minutes.
+- What it does: you choose apps and a daily limit once; when you pass it, TorahTime shows a short Torah break: the next 5 verses of today's aliyah (Hebrew text, translation, source). After a break, your apps stay free for 15 minutes.
 - Privacy: app-usage data never leaves the phone. On iPhone it uses Apple Screen Time (Family Controls), so not even TorahTime can see which apps you use. No ads, no data sales.
 - Jewish life: automatic Shabbat and Yom Tov mode (fully silent from candle lighting to havdalah, based on location), Diaspora or Israel calendar, weekly parasha progress, streaks that never break on Shabbat, yahrzeit reminders with memorial study.
 - Reading: Torah, Tehillim and Pirkei Avot in Hebrew with translation, with free reading outside breaks.
 - Texts: only commercially licensed or public-domain versions (Sefaria sources with open licenses and TorahTime's own Spanish translation); every verse shows its reference.
-- The math: 3 verses × 3 breaks a day × 365 days = 3,285 verses a year, about 56% of the Torah (5,846 verses).
+- The daily reading: the weekly parasha split into its 7 aliyot, one aliyah a day (about 15 verses). Each break is 5 verses of today's aliyah, so 3 or 4 breaks complete the day and you read the whole Torah (5,845 verses) in a year.
 - Pricing: 7-day free trial through the App Store or Google Play, then Premium at USD 29.99 per year or USD 4.99 per month. No free tier. You are reminded before the first charge.
 - Languages: Español (Rioplatense), English, עברית (right-to-left).
 - Status (December 2026): pre-launch, waitlist open.
