@@ -15,11 +15,11 @@ const COPY = {
 };
 const page = (lang) => `<!doctype html><html lang="${lang}" dir="${lang === 'he' ? 'rtl' : 'ltr'}"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700;900&display=block" rel="stylesheet">
-<style>*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:#E8DCC2;color:#1E1912;font-family:Assistant,system-ui,sans-serif;display:flex;align-items:center;gap:56px;padding:0 72px;overflow:hidden}
+<style>*{margin:0;box-sizing:border-box}body{width:1200px;height:630px;background:#F7F6F2;color:#161A2E;font-family:Assistant,system-ui,sans-serif;display:flex;align-items:center;gap:56px;padding:0 72px;overflow:hidden}
 .t{flex:1}.brand{display:flex;align-items:center;gap:16px;font:900 40px 'Frank Ruhl Libre',Georgia,serif}.brand svg{width:72px;height:72px}
-h1{font:900 84px/1.02 'Frank Ruhl Libre',Georgia,serif;margin:36px 0 22px;color:#7A2232}p{font-size:32px;line-height:1.3;color:#5A4E3C;max-width:600px}
-.tag{display:inline-block;margin-top:30px;background:#7A2232;color:#F6EFDF;font-weight:700;font-size:28px;padding:12px 22px;border-radius:6px}
-.ph{width:300px;height:520px;border-radius:40px;background:#1E1912;padding:12px;margin-top:150px;align-self:flex-start;box-shadow:0 24px 60px rgba(30,25,18,.25)}.ph img{width:100%;border-radius:30px;display:block}</style></head>
+h1{font:900 84px/1.02 'Frank Ruhl Libre',Georgia,serif;margin:36px 0 22px;color:#2A3F8F}p{font-size:32px;line-height:1.3;color:#555A70;max-width:600px}
+.tag{display:inline-block;margin-top:30px;background:#2A3F8F;color:#FFFFFF;font-weight:700;font-size:28px;padding:12px 22px;border-radius:6px}
+.ph{width:300px;height:520px;border-radius:40px;background:#161A2E;padding:12px;margin-top:150px;align-self:flex-start;box-shadow:0 24px 60px rgba(22,26,46,.25)}.ph img{width:100%;border-radius:30px;display:block}</style></head>
 <body><div class="t"><div class="brand">${icon}TorahTime</div><h1>${COPY[lang].title}</h1><p>${COPY[lang].sub}</p><span class="tag">${COPY[lang].tag}</span></div>
 <div class="ph"><img src="${shot(lang)}"></div></body></html>`;
 
