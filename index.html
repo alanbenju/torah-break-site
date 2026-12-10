@@ -4,7 +4,7 @@
 <head>
 <script>if(/\.github\.io$/.test(location.hostname))location.replace("https://torahtime.app"+location.pathname.replace(/^\/torah-break-site/,"")+location.search+location.hash)</script>
 <script>/* En la raíz: quien eligió inglés o hebreo, o tiene el navegador en ese idioma, va a su versión. Los bots no. */
-(function(){if(document.documentElement.lang!=='es'||/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent))return;var p=null;try{p=localStorage.getItem('tt-lang')}catch(e){}if(!p){var n=(navigator.language||'').slice(0,2);p=n==='en'?'en':(n==='he'||n==='iw')?'he':null}if(p==='en'||p==='he')location.replace('/'+p+'/'+location.search+location.hash)})()</script>
+(function(){if(document.documentElement.lang!=='es'||/bot|crawl|spider|slurp|preview|lighthouse/i.test(navigator.userAgent))return;var p=null;try{p=localStorage.getItem('tt-lang')}catch(e){}if(!p){var n=(navigator.language||'').slice(0,2);p=(!n||n==='es')?null:(n==='he'||n==='iw')?'he':'en'}if(p==='en'||p==='he')location.replace('/'+p+'/'+location.search+location.hash)})()</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
