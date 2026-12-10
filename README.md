@@ -21,3 +21,9 @@ Landing (`/`, `/en/`, `/he/`), privacidad, términos y borrado de cuenta. Se pub
 - Google Search Console y Bing Webmaster Tools: propiedad de dominio `torahtime.app` (cuenta de Alan).
 - `sitemap.xml`, `robots.txt` (bots de IA permitidos), `llms.txt` (resumen para motores de IA) y clave IndexNow (`<clave>.txt` en la raíz).
 - **Anti-pausa de Supabase** (plan gratis): `api/keepalive.js` + `crons` en `vercel.json`. Vercel Cron (Hobby, 1/día a las 12 UTC) lee un segmento de Torá por la API → actividad real en la base. Ver resultados en Vercel › proyecto `torahtime` › Logs (mensaje `keepalive`).
+
+## Backoffice (`/admin`)
+- `admin/index.html` (no la genera el build). Login con Supabase (Google o email + contraseña) usando la anon key; todo lo privilegiado lo hace la API (`/v1/admin/*`, service role solo en el servidor).
+- Acceso: emails de `ADMIN_EMAILS` en la API (default `alanbenju@gmail.com`), confirmados en Supabase Auth.
+- Muestra: resumen, prueba gratis → pago, mensual vs anual, usuarios por plan, cuentas (crear, dar/quitar Premium) y la lista de espera.
+- `vercel.json`: `noindex`, `no-store` y CSP propia para `/admin/`.

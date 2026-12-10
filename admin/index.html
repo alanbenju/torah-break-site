@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Backoffice · TorahTime</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Frank+Ruhl+Libre:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#2A3F8F;--on-primary:#fff;--primary-c:#E1E5F4;--on-primary-c:#1E2D6B;
+  --bg:#F7F6F2;--surface:#fff;--sunken:#EEEDE7;--ink:#161A2E;--muted:#555A70;--outline:#787C8E;--border:#DCDDE6;
+  --olive:#2D6236;--olive-c:#D6E5D2;--ochre:#7A4F00;--ochre-c:#F1E0B8;--error:#9A3412;--error-c:#FBE3D6;
+  --s-trial:#B8800F;--s-monthly:#3F57B8;--s-annual:#2F8A4A;--s-promo:#9B5FC0;--s-expired:#9A9DB0;--s-free:#DCDDE6;
+  --fd:'Frank Ruhl Libre',Georgia,serif;--fb:Assistant,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--r:8px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --primary:#A9B8F0;--on-primary:#141A3D;--primary-c:#2A3570;--on-primary-c:#E1E5F4;
+  --bg:#12152A;--surface:#1B2040;--sunken:#151933;--ink:#ECEDF5;--muted:#ADB2CC;--outline:#7479A0;--border:#2E3458;
+  --olive:#8FC79A;--olive-c:#203828;--ochre:#E8B85C;--ochre-c:#3E2F12;--error:#F0A27A;--error-c:#3A2118;color-scheme:dark;
+  --s-trial:#BB8E30;--s-monthly:#7088E0;--s-annual:#4FA86A;--s-promo:#B07FD6;--s-expired:#5A5F80;--s-free:#2E3458}}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--fb);min-height:100vh}
+h1,h2{font-family:var(--fd);margin:0;line-height:1.15}
+h1{font-size:28px;font-weight:900}h2{font-size:21px}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:24px clamp(16px,4vw,32px) 64px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:10px;font:900 22px var(--fd);margin-inline-end:auto}
+.brand small{font:600 13px var(--fb);color:var(--muted);background:var(--sunken);border-radius:999px;padding:2px 10px}
+.who{color:var(--muted);font-size:14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:24px}
+.grid{display:grid;grid-template-columns:minmax(280px,330px) 1fr;gap:20px;align-items:start}
+@media (max-width:820px){.grid{grid-template-columns:1fr}}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+.field{display:flex;gap:8px}
+input[type=email],input[type=password],input[type=text],input[type=search],select{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--outline);border-radius:var(--r);background:var(--surface)}
+input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:var(--r);border:1px solid var(--outline);background:transparent;font-weight:700;cursor:pointer;white-space:nowrap;transition:filter .15s,transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.primary{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.btn.ghost{border-color:transparent;color:var(--primary)}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn[disabled]{opacity:.55;cursor:progress}
+.btn.block{width:100%}
+.check{display:flex;align-items:center;gap:10px;margin-top:16px;font-weight:600}
+.check input{width:20px;height:20px;accent-color:var(--primary)}
+.hint{color:var(--muted);font-size:13px;margin-top:6px}
+.err{display:flex;gap:8px;align-items:flex-start;color:var(--error);background:var(--error-c);border-radius:var(--r);padding:10px 12px;font-size:14px;margin-top:14px}
+.ok{background:var(--olive-c);color:var(--ink);border-radius:var(--r);padding:14px;margin-top:16px;font-size:14px}
+.ok pre{margin:8px 0;font:600 14px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-all}
+.ico{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.list-head{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.list-head h2{margin-inline-end:auto}
+.list-head input{max-width:260px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:start;color:var(--muted);font-weight:600;padding:8px;border-bottom:1px solid var(--border)}
+td{padding:10px 8px;border-bottom:1px solid var(--border);vertical-align:middle}
+tr.new td{animation:flash 1.6s ease-out}
+@keyframes flash{from{background:var(--olive-c)}to{background:transparent}}
+.em{font-weight:600;overflow-wrap:anywhere}
+.kpi .v.sm{font:700 17px/1.4 var(--fb)}
+.sub{color:var(--muted);font-size:12px}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.badge.on{background:var(--olive-c);color:var(--olive)}
+.badge.off{background:var(--sunken);color:var(--muted)}
+.actions{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}
+.sk{display:block;height:14px;border-radius:6px;background:linear-gradient(90deg,var(--sunken),var(--border),var(--sunken));background-size:200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+@media (prefers-reduced-motion:reduce){.sk,tr.new td{animation:none}}
+.empty{text-align:center;color:var(--muted);padding:32px 8px}
+.center{min-height:100vh;display:grid;place-items:center;padding:24px}
+.login{width:100%;max-width:380px}
+.login h1{margin:14px 0 6px}
+.or{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px;margin:18px 0 4px}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--border)}
+.gbtn{background:#fff;color:#1f1f1f;border-color:#747775}
+.toast{position:fixed;inset-inline:0;bottom:20px;margin:auto;width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:var(--r);font-weight:600;box-shadow:0 10px 30px -10px rgb(0 0 0/.5);opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:none}
+[hidden]{display:none!important}
+.section-title{font:700 13px var(--fb);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:32px 0 12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
+.kpi .l{color:var(--muted);font-size:14px;font-weight:600}
+.kpi .v{font:900 30px/1.1 var(--fd);margin-top:6px;font-variant-numeric:tabular-nums}
+.kpi .d{color:var(--muted);font-size:13px;margin-top:4px}
+.kpi.hero .v{color:var(--primary)}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.panel h3{font:700 17px var(--fb);margin:0 0 4px}
+.panel .hint{margin:0 0 14px}
+.funnel{display:grid;gap:10px}
+.frow{display:grid;grid-template-columns:118px 1fr 92px;gap:10px;align-items:center;font-size:14px}
+.track{height:12px;background:var(--sunken);border-radius:4px;overflow:hidden}
+.fill{height:100%;border-radius:0 4px 4px 0;transition:width .5s ease}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+.frow .n{text-align:end;font-weight:700;font-variant-numeric:tabular-nums}
+.stack{display:flex;height:18px;border-radius:4px;overflow:hidden;gap:2px;background:var(--surface)}
+.stack span{display:block;height:100%;min-width:0}
+.stack.none{background:var(--sunken)}
+.legend.one{grid-template-columns:1fr}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;margin-top:14px;font-size:14px;padding:0;list-style:none}
+.legend li{display:flex;align-items:center;gap:8px}
+.legend b{margin-inline-start:auto;font-variant-numeric:tabular-nums}
+.sw{width:12px;height:12px;border-radius:3px;flex:none}
+.big{font:900 30px/1 var(--fd)}
+.chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--sunken);color:var(--ink);white-space:nowrap}
+.chip .sw{width:8px;height:8px;border-radius:50%}
+.warn{color:var(--ochre);font-size:12px;font-weight:700}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.filters button{min-height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--border);background:transparent;font-size:13px;font-weight:600;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--primary-c);color:var(--on-primary-c);border-color:transparent}
+.mini{width:100%;font-size:13px}
+.mini td{padding:6px 4px}
+.note{display:flex;gap:10px;align-items:flex-start;background:var(--ochre-c);color:var(--ink);border-radius:var(--r);padding:12px 14px;font-size:14px;margin-top:12px}
+.note .ico{color:var(--ochre);margin-top:2px}
+@media (max-width:640px){.hide-sm{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+</svg>
+
+<!-- Cargando sesión -->
+<div id="boot" class="center"><span class="sk" style="width:160px;height:18px"></span></div>
+
+<!-- Login -->
+<div id="login" class="center" hidden>
+  <div class="card login">
+    <img src="/icon.svg" width="44" height="44" alt="">
+    <h1>Backoffice</h1>
+    <p class="sub" style="font-size:14px">Acceso solo para el equipo de TorahTime.</p>
+    <button id="google" class="btn gbtn block" style="margin-top:18px">
+      <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.6 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s1 7.4 2.7 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.2 1.5-5 2.3-8.2 2.3-6.2 0-11.5-4.1-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>
+      Continuar con Google
+    </button>
+    <div class="or">o con email</div>
+    <form id="loginForm" novalidate>
+      <label for="lEmail">Email</label>
+      <input id="lEmail" type="email" autocomplete="username" required>
+      <label for="lPass">Contraseña</label>
+      <input id="lPass" type="password" autocomplete="current-password" required>
+      <button class="btn primary block" style="margin-top:18px" type="submit">Entrar</button>
+    </form>
+    <div id="loginErr" class="err" role="alert" hidden><svg class="ico"><use href="#i-alert"/></svg><span></span></div>
+  </div>
+</div>
+
+<!-- Backoffice -->
+<div id="app" class="wrap" hidden>
+  <header class="top">
+    <div class="brand"><img src="/icon.svg" width="30" height="30" alt="">TorahTime <small>Backoffice</small></div>
+    <span id="who" class="who hide-sm"></span>
+    <button id="logout" class="btn sm">Salir</button>
+  </header>
+
+  <h2 class="section-title" style="margin-top:0">Resumen</h2>
+  <div class="kpis" id="kpis" aria-live="polite"></div>
+  <div id="noEvents" class="note" hidden><svg class="ico"><use href="#i-alert"/></svg><span>Todavía no llegó ningún evento de compra desde RevenueCat. Las cifras de prueba, suscripciones e ingresos se van a llenar cuando esté configurado el webhook.</span></div>
+
+  <h2 class="section-title">Prueba gratis y suscripciones</h2>
+  <div class="panels">
+    <section class="card panel" aria-labelledby="hTrial">
+      <h3 id="hTrial">Prueba gratis de 7 días</h3>
+      <p class="hint">Personas que empezaron la prueba en la tienda y qué pasó después.</p>
+      <div class="funnel" id="funnel"></div>
+    </section>
+    <section class="card panel" aria-labelledby="hMix">
+      <h3 id="hMix">Suscripciones pagas activas</h3>
+      <p class="hint">Mensual contra anual, y cuántas apagaron la renovación.</p>
+      <div id="mix"></div>
+    </section>
+    <section class="card panel" aria-labelledby="hPlans">
+      <h3 id="hPlans">Usuarios por plan</h3>
+      <p class="hint">Estado actual de cada cuenta.</p>
+      <div id="plans"></div>
+    </section>
+  </div>
+
+  <h2 class="section-title">Usuarios</h2>
+  <div class="grid">
+    <section class="card" aria-labelledby="hNew">
+      <h2 id="hNew">Crear usuario</h2>
+      <p class="hint">La cuenta queda confirmada: entra en la app con email y contraseña, sin mail de verificación.</p>
+      <form id="createForm" novalidate>
+        <label for="cEmail">Email</label>
+        <input id="cEmail" type="email" autocomplete="off" placeholder="playreview@torahtime.app" required>
+        <label for="cPass">Contraseña</label>
+        <div class="field">
+          <input id="cPass" type="text" autocomplete="new-password" minlength="8" maxlength="72" required spellcheck="false">
+          <button id="gen" class="btn sm" type="button" title="Generar otra" aria-label="Generar otra contraseña"><svg class="ico"><use href="#i-dice"/></svg></button>
+        </div>
+        <p class="hint">Mínimo 8 caracteres. Se genera una segura; podés cambiarla.</p>
+        <label class="check"><input id="cPremium" type="checkbox" checked> Dar Premium</label>
+        <div id="cDaysBox">
+          <label for="cDays">Duración</label>
+          <select id="cDays">
+            <option value="">Sin vencimiento</option>
+            <option value="7">7 días</option>
+            <option value="30">30 días</option>
+            <option value="90">90 días</option>
+            <option value="365">1 año</option>
+          </select>
+        </div>
+        <button id="createBtn" class="btn primary block" style="margin-top:20px" type="submit">Crear usuario</button>
+      </form>
+      <div id="createErr" class="err" role="alert" hidden><svg class="ico"><use href="#i-alert"/></svg><span></span></div>
+      <div id="created" class="ok" role="status" hidden>
+        <strong>Cuenta creada.</strong> Datos para compartir:
+        <pre id="creds"></pre>
+        <button id="copyCreds" class="btn sm" type="button"><svg class="ico"><use href="#i-copy"/></svg>Copiar</button>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="hList">
+      <div class="list-head">
+        <h2 id="hList">Cuentas</h2>
+        <input id="q" type="search" placeholder="Buscar por email" aria-label="Buscar por email">
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrar por plan"></div>
+      <div id="listErr" class="err" role="alert" hidden><svg class="ico"><use href="#i-alert"/></svg><span></span></div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Usuario</th><th>Plan</th><th><span class="sr" hidden>Acciones</span></th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <button id="more" class="btn ghost block" style="margin-top:12px" hidden>Cargar más</button>
+    </section>
+  </div>
+
+  <h2 class="section-title">Lista de espera de la landing</h2>
+  <section class="card" aria-labelledby="hWait">
+    <h3 id="hWait" class="sr" hidden>Lista de espera</h3>
+    <p class="hint" style="margin-top:0">Mails que dejaron en torahtime.app para que les avisemos cuando la app esté en las tiendas.</p>
+    <div id="wait"></div>
+  </section>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.120.0';
+
+// Clave pública (anon): la misma que usa la app. Las operaciones privilegiadas las hace la API (service role, solo servidor).
+const SUPABASE_URL = 'https://mgqqrqhilcrwusjayhmq.supabase.co';
+const ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1ncXFycWhpbGNyd3VzamF5aG1xIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMxMjQxMjcsImV4cCI6MjEwODcwMDEyN30.f70QRepXXJP-uTRvfD5YYgFCFXBFzZP-D20MqwByq7Q';
+const API = SUPABASE_URL + '/functions/v1/api';
+const sb = createClient(SUPABASE_URL, ANON, { auth: { flowType: 'pkce', persistSession: true, detectSessionInUrl: true } });
+
+const $ = (id) => document.getElementById(id);
+const show = (id, on = true) => { $(id).hidden = !on; };
+const fmtDate = (iso) => iso ? new Date(iso).toLocaleDateString('es-AR', { day: 'numeric', month: 'short', year: 'numeric' }).replace(/ de /g, ' ') : '—';
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+let toastT;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
+function showErr(id, msg) { const el = $(id); el.querySelector('span').textContent = msg; el.hidden = !msg; }
+
+const MESSAGES = {
+  conflict: 'Ya existe una cuenta con ese email.',
+  validation_failed: 'Revisá el email y que la contraseña tenga al menos 8 caracteres.',
+  forbidden: 'Esta cuenta no tiene acceso al backoffice.',
+  unauthorized: 'La sesión venció. Volvé a entrar.',
+  rate_limited: 'Demasiados pedidos seguidos. Probá en un minuto.',
+  not_found: 'El usuario ya no existe.',
+};
+class ApiError extends Error { constructor(code, status) { super(MESSAGES[code] || 'No se pudo completar. Probá de nuevo.'); this.code = code; this.status = status; } }
+
+async function api(method, path, body) {
+  const { data } = await sb.auth.getSession();
+  const token = data.session?.access_token;
+  if (!token) throw new ApiError('unauthorized', 401);
+  let res;
+  try {
+    res = await fetch(API + path, { method, headers: { Authorization: 'Bearer ' + token, ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  } catch { throw new ApiError('network', 0); }
+  const json = await res.json().catch(() => null);
+  if (!res.ok) throw new ApiError(json?.code ?? (res.status === 409 ? 'conflict' : res.status === 403 ? 'forbidden' : ''), res.status);
+  return json;
+}
+
+/* ---------- Sesión ---------- */
+async function route(session) {
+  show('boot', false);
+  if (!session) { show('app', false); show('login'); return; }
+  show('login', false);
+  $('who').textContent = session.user.email ?? '';
+  show('app');
+  await Promise.all([loadStats(), loadUsers(true)]);
+}
+
+$('google').addEventListener('click', async () => {
+  showErr('loginErr', '');
+  const { error } = await sb.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: location.origin + '/admin/' } });
+  if (error) showErr('loginErr', 'No se pudo abrir Google. Probá de nuevo.');
+});
+$('loginForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  showErr('loginErr', '');
+  const btn = e.submitter; btn.disabled = true;
+  const { error } = await sb.auth.signInWithPassword({ email: $('lEmail').value.trim(), password: $('lPass').value });
+  btn.disabled = false;
+  if (error) showErr('loginErr', 'Email o contraseña incorrectos.');
+});
+$('logout').addEventListener('click', () => sb.auth.signOut());
+
+/* ---------- Planes ---------- */
+const STATUS = {
+  trial: { label: 'En prueba', color: 'var(--s-trial)' },
+  monthly: { label: 'Mensual', color: 'var(--s-monthly)' },
+  annual: { label: 'Anual', color: 'var(--s-annual)' },
+  promo: { label: 'Regalado', color: 'var(--s-promo)' },
+  expired: { label: 'Vencido', color: 'var(--s-expired)' },
+  free: { label: 'Sin plan', color: 'var(--s-free)' },
+};
+const ORDER = ['trial', 'monthly', 'annual', 'promo', 'expired', 'free'];
+const nf = new Intl.NumberFormat('es-AR');
+const usd = new Intl.NumberFormat('es-AR', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 });
+const pct = (v) => (v === null || v === undefined ? '—' : nf.format(v) + ' %');
+const share = (n, d) => (d ? Math.round((n / d) * 1000) / 10 : null);
+
+/* ---------- Tablero ---------- */
+function kpiSkeleton() {
+  $('kpis').innerHTML = Array.from({ length: 5 }, () => '<div class="kpi"><span class="sk" style="width:60%"></span><span class="sk" style="width:40%;height:30px;margin-top:10px"></span></div>').join('');
+  for (const id of ['funnel', 'mix', 'plans', 'wait']) $(id).innerHTML = '<span class="sk" style="width:90%"></span><span class="sk" style="width:70%;margin-top:10px"></span><span class="sk" style="width:80%;margin-top:10px"></span>';
+}
+const kpi = (l, v, d = '', hero = false, small = false) => `<div class="kpi${hero ? ' hero' : ''}"><div class="l">${l}</div><div class="v${small ? ' sm' : ''}">${v}</div>${d ? `<div class="d">${d}</div>` : ''}</div>`;
+
+function renderStats(s) {
+  const paying = s.subscriptions.active;
+  $('kpis').innerHTML = [
+    kpi('Usuarios', nf.format(s.users.total), `${nf.format(s.users.byStatus.free)} sin plan`),
+    kpi('Pagando', nf.format(paying), `${nf.format(s.subscriptions.monthly)} mensual · ${nf.format(s.subscriptions.annual)} anual`, true),
+    kpi('En prueba ahora', nf.format(s.trials.active), `${nf.format(s.trials.started)} empezaron en total`),
+    kpi('Prueba → pago', pct(s.trials.conversionRate), s.trials.conversionRate === null ? 'Todavía no terminó ninguna prueba' : `${nf.format(s.trials.converted)} de ${nf.format(s.trials.started - s.trials.active)} pruebas terminadas`, true),
+    kpi('Ingresos 30 días', usd.format(s.revenue.last30Usd), `Total ${usd.format(s.revenue.totalUsd)} (bruto, USD)`),
+  ].join('');
+
+  const t = s.trials;
+  const max = Math.max(t.started, 1);
+  const row = (label, n, color, sub) => `<div class="frow" title="${label}: ${n}"><span>${label}</span><div class="track"><div class="fill" style="width:${(n / max) * 100}%;background:${color}"></div></div><span class="n">${nf.format(n)}${sub && n ? ` <span class="sub">${sub}</span>` : ''}</span></div>`;
+  $('funnel').innerHTML = [
+    row('Empezaron', t.started, 'var(--s-trial)'),
+    row('Siguen en prueba', t.active, 'var(--s-trial)', pct(share(t.active, t.started))),
+    row('Pasaron a pago', t.converted, 'var(--s-annual)', pct(share(t.converted, t.started))),
+    row('Cancelaron', t.canceled, 'var(--s-expired)', pct(share(t.canceled, t.started))),
+  ].join('');
+
+  const m = s.subscriptions;
+  $('mix').innerHTML = `
+    <div class="big">${nf.format(m.active)} <span class="sub" style="font:600 14px var(--fb)">activas</span></div>
+    <div class="stack${m.active ? '' : ' none'}" style="margin-top:14px" role="img" aria-label="Mensual ${m.monthly}, anual ${m.annual}">
+      ${m.monthly ? `<span style="flex:${m.monthly};background:var(--s-monthly)" title="Mensual: ${m.monthly}"></span>` : ''}
+      ${m.annual ? `<span style="flex:${m.annual};background:var(--s-annual)" title="Anual: ${m.annual}"></span>` : ''}
+    </div>
+    <ul class="legend one">
+      <li><span class="sw" style="background:var(--s-monthly)"></span>Mensual<b>${nf.format(m.monthly)} · ${pct(share(m.monthly, m.active))}</b></li>
+      <li><span class="sw" style="background:var(--s-annual)"></span>Anual<b>${nf.format(m.annual)} · ${pct(m.annualShare)}</b></li>
+    </ul>
+    <table class="mini" style="margin-top:12px"><tbody>
+      <tr><td>No renuevan (cancelaron, siguen hasta el vencimiento)</td><td style="text-align:end;font-weight:700">${nf.format(m.willNotRenew)}</td></tr>
+      <tr><td>Vencidas</td><td style="text-align:end;font-weight:700">${nf.format(m.expired)}</td></tr>
+    </tbody></table>`;
+
+  const b = s.users.byStatus, total = s.users.total;
+  $('plans').innerHTML = `
+    <div class="stack${total ? '' : ' none'}" role="img" aria-label="${ORDER.map((k) => `${STATUS[k].label} ${b[k]}`).join(', ')}">
+      ${ORDER.filter((k) => b[k]).map((k) => `<span style="flex:${b[k]};background:${STATUS[k].color}" title="${STATUS[k].label}: ${b[k]}"></span>`).join('')}
+    </div>
+    <ul class="legend">${ORDER.map((k) => `<li><span class="sw" style="background:${STATUS[k].color}"></span>${STATUS[k].label}<b>${nf.format(b[k])}</b></li>`).join('')}</ul>`;
+
+  const w = s.waitlist;
+  const plat = { ios: 'iPhone', android: 'Android', other: 'Otro' };
+  $('wait').innerHTML = !w.total ? '<p class="empty">Todavía no se anotó nadie.</p>' : `
+    <div class="kpis">
+      ${kpi('Anotados', nf.format(w.total), `${nf.format(w.last7)} en los últimos 7 días`)}
+      ${kpi('Por plataforma', Object.entries(w.byPlatform).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${plat[k] ?? k} ${nf.format(v)} (${pct(share(v, w.total))})`).join('<br>') || '—', '', false, true)}
+      ${kpi('Canal principal', esc(w.bySource[0]?.source ?? '—'), w.bySource.slice(1, 4).map((x) => `${esc(x.source)} ${x.count}`).join(' · '))}
+    </div>
+    <div style="overflow-x:auto;margin-top:14px"><table><thead><tr><th>Email</th><th>Plataforma</th><th class="hide-sm">Canal</th><th>Fecha</th></tr></thead><tbody>
+      ${w.latest.map((x) => `<tr><td class="em">${esc(x.email)}</td><td>${esc(plat[x.platform] ?? x.platform)}</td><td class="hide-sm">${esc(x.source ?? 'directo')}</td><td>${fmtDate(x.createdAt)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+
+  const anyBilling = t.started + m.active + m.expired + b.trial + b.monthly + b.annual > 0;
+  show('noEvents', !anyBilling);
+}
+
+async function loadStats() {
+  kpiSkeleton();
+  try { renderStats(await api('GET', '/v1/admin/stats')); }
+  catch (e) { $('kpis').innerHTML = ''; for (const id of ['funnel', 'mix', 'plans', 'wait']) $(id).innerHTML = ''; if (e.code !== 'forbidden') toast(e.message); }
+}
+
+/* ---------- Usuarios ---------- */
+let users = [], page = 1, hasMore = false, highlight = null, filter = 'all';
+function renderFilters() {
+  const opts = [['all', 'Todos'], ...ORDER.map((k) => [k, STATUS[k].label])];
+  $('filters').innerHTML = opts.map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${filter === k}">${l}</button>`).join('');
+}
+$('filters').addEventListener('click', (e) => { const b = e.target.closest('button[data-f]'); if (!b) return; filter = b.dataset.f; renderFilters(); render(); });
+renderFilters();
+
+function skeleton() {
+  $('rows').innerHTML = Array.from({ length: 5 }, () => '<tr><td><span class="sk" style="width:70%"></span><span class="sk" style="width:40%;margin-top:6px;height:10px"></span></td><td><span class="sk" style="width:90px"></span></td><td></td></tr>').join('');
+}
+
+function planCell(u) {
+  const st = STATUS[u.plan.status] ?? STATUS.free;
+  const store = { APP_STORE: 'App Store', PLAY_STORE: 'Google Play', ADMIN: 'backoffice' }[u.plan.store] ?? u.plan.store ?? '';
+  const until = u.premium ? (u.premiumExpiresAt ? (u.plan.willRenew === false || u.plan.status === 'promo' || u.plan.status === 'trial' ? 'hasta ' : 'renueva ') + fmtDate(u.premiumExpiresAt) : 'sin vencimiento') : '';
+  return `<span class="chip"><span class="sw" style="background:${st.color}"></span>${st.label}</span>
+    <div class="sub">${esc([until, store].filter(Boolean).join(' · '))}</div>
+    ${u.plan.willRenew === false && u.premium && u.plan.status !== 'promo' ? '<div class="warn">No renueva</div>' : ''}`;
+}
+
+function render() {
+  const q = $('q').value.trim().toLowerCase();
+  const list = users.filter((u) => (!q || (u.email ?? '').toLowerCase().includes(q)) && (filter === 'all' || u.plan.status === filter));
+  if (!list.length) { $('rows').innerHTML = `<tr><td colspan="3" class="empty">${q || filter !== 'all' ? 'Ninguna cuenta coincide.' : 'Todavía no hay usuarios.'}</td></tr>`; }
+  else $('rows').innerHTML = list.map((u) => `
+    <tr data-id="${esc(u.id)}" class="${u.id === highlight ? 'new' : ''}">
+      <td><div class="em">${esc(u.email ?? '(sin email)')}</div><div class="sub">${esc(u.provider ?? '')}${u.confirmed ? '' : ' · sin confirmar'} · alta ${fmtDate(u.createdAt)}${u.lastSignInAt ? ' · último ingreso ' + fmtDate(u.lastSignInAt) : ' · nunca entró'}</div></td>
+      <td>${planCell(u)}</td>
+      <td><div class="actions">${u.premium
+        ? (u.plan.status === 'promo' ? '<button class="btn sm" data-act="off">Quitar Premium</button>' : '')
+        : '<button class="btn sm" data-act="on">Dar Premium</button>'}</div></td>
+    </tr>`).join('');
+  show('more', hasMore && !q && filter === 'all');
+}
+
+async function loadUsers(reset) {
+  showErr('listErr', '');
+  if (reset) { page = 1; users = []; skeleton(); }
+  try {
+    const r = await api('GET', `/v1/admin/users?page=${page}`);
+    users = reset ? r.items : users.concat(r.items);
+    hasMore = r.hasMore;
+    render();
+  } catch (e) {
+    if (e.code === 'unauthorized') return sb.auth.signOut();
+    $('rows').innerHTML = '';
+    showErr('listErr', e.message);
+    if (e.code === 'forbidden') { show('createForm', false); show('noEvents', false); }
+  }
+}
+$('more').addEventListener('click', async (e) => { e.currentTarget.disabled = true; page++; await loadUsers(false); e.currentTarget.disabled = false; });
+$('q').addEventListener('input', render);
+
+$('rows').addEventListener('click', async (e) => {
+  const btn = e.target.closest('button[data-act]');
+  if (!btn) return;
+  const id = btn.closest('tr').dataset.id;
+  const on = btn.dataset.act === 'on';
+  btn.disabled = true; btn.textContent = on ? 'Dando…' : 'Quitando…';
+  try {
+    const u = await api('POST', `/v1/admin/users/${encodeURIComponent(id)}/premium`, { premium: on, days: null });
+    users = users.map((x) => (x.id === u.id ? u : x));
+    highlight = u.id; render(); highlight = null;
+    toast(on ? 'Premium activado' : 'Premium quitado');
+    loadStats();
+  } catch (err) {
+    toast(err.message); render();
+  }
+});
+
+/* ---------- Crear ---------- */
+function genPassword() {
+  const abc = 'abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  const b = crypto.getRandomValues(new Uint32Array(14));
+  return Array.from(b, (n) => abc[n % abc.length]).join('');
+}
+$('cPass').value = genPassword();
+$('gen').addEventListener('click', () => { $('cPass').value = genPassword(); $('cPass').focus(); });
+$('cPremium').addEventListener('change', (e) => show('cDaysBox', e.target.checked));
+
+$('createForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  showErr('createErr', ''); show('created', false);
+  const email = $('cEmail').value.trim().toLowerCase();
+  const password = $('cPass').value;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showErr('createErr', 'Ingresá un email válido.');
+  if (password.length < 8) return showErr('createErr', 'La contraseña tiene que tener al menos 8 caracteres.');
+  const days = $('cDays').value ? Number($('cDays').value) : null;
+  const body = { email, password, ...($('cPremium').checked ? { premium: { days } } : {}) };
+  const btn = $('createBtn'); btn.disabled = true; btn.textContent = 'Creando…';
+  try {
+    const u = await api('POST', '/v1/admin/users', body);
+    users = [u, ...users.filter((x) => x.id !== u.id)];
+    highlight = u.id; render(); highlight = null;
+    $('creds').textContent = `Email: ${email}\nContraseña: ${password}\nPremium: ${u.premium ? (u.premiumExpiresAt ? 'hasta ' + fmtDate(u.premiumExpiresAt) : 'sin vencimiento') : 'no'}`;
+    show('created');
+    $('cEmail').value = ''; $('cPass').value = genPassword();
+    toast('Usuario creado');
+    loadStats();
+  } catch (err) {
+    showErr('createErr', err.message);
+  } finally {
+    btn.disabled = false; btn.textContent = 'Crear usuario';
+  }
+});
+$('copyCreds').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('creds').textContent); toast('Copiado'); } catch { toast('No se pudo copiar'); }
+});
+
+/* ---------- Arranque ---------- */
+let current;
+sb.auth.onAuthStateChange((event, session) => {
+  const id = session?.user?.id ?? null;
+  if (event === 'TOKEN_REFRESHED' || id === current) return;
+  current = id;
+  setTimeout(() => route(session), 0); // no llamar a supabase dentro del callback (deadlock conocido)
+});
+</script>
+</body>
+</html>
