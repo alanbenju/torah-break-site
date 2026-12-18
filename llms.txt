@@ -17,6 +17,8 @@
 - [Home (Spanish)](https://torahtime.app/): main landing page, FAQ and waitlist
 - [Home (English)](https://torahtime.app/en/): same content in English
 - [Home (Hebrew)](https://torahtime.app/he/): same content in Hebrew
+- [Parsha of the week (English)](https://torahtime.app/en/parsha/): this week's Torah portion and all 54 parashiot, each with a summary, its 7 aliyot (one per day), verse ranges and reading dates in the Diaspora and Israel
+- [Parashá de la semana (Español)](https://torahtime.app/parasha/): the same 54 parashiot in Spanish
 - [Privacy policy](https://torahtime.app/privacy.html): what data the app and website collect
 - [Terms](https://torahtime.app/terms.html): terms of use and subscription
 - [Delete account](https://torahtime.app/delete-account.html): how to delete an account and its data

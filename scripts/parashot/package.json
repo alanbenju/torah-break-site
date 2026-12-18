@@ -1,0 +1,10 @@
+{
+  "name": "torahtime-parashot-data",
+  "private": true,
+  "type": "module",
+  "description": "Genera src/parashot.json (aliot y fechas). Solo para regenerar los datos; el sitio no lo necesita para servir.",
+  "dependencies": {
+    "@hebcal/core": "^5.4.0",
+    "@hebcal/leyning": "^10.1.0"
+  }
+}

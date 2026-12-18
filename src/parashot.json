@@ -1,0 +1,4755 @@
+{
+ "generated": "2026-12-18",
+ "parashot": [
+  {
+   "key": "Bereshit",
+   "slug": "bereshit",
+   "index": 1,
+   "book": "Genesis",
+   "ref": "Genesis 1:1-6:8",
+   "name": {
+    "en": "Bereshit",
+    "es": "Bereshit",
+    "he": "בְּרֵאשִׁית"
+   },
+   "meaning": {
+    "es": "En el principio",
+    "en": "In the beginning"
+   },
+   "summary": {
+    "es": "La creación del mundo en seis días y el primer Shabat, Adam y Javá en el Gan Eden, Caín y Hevel, y las diez generaciones hasta Nóaj.",
+    "en": "The creation of the world in six days and the first Shabbat, Adam and Eve in the Garden of Eden, Cain and Abel, and the ten generations down to Noah."
+   },
+   "verses": 146,
+   "haftara": "Isaiah 42:5-43:10",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 1:1-2:3",
+     "verses": 34,
+     "es": "Los seis días de la creación y el primer Shabat.",
+     "en": "The six days of creation and the first Shabbat."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 2:4-2:19",
+     "verses": 16,
+     "es": "Hashem forma al hombre del polvo y lo pone en el Gan Eden.",
+     "en": "Hashem forms man from the dust and places him in the Garden of Eden."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 2:20-3:21",
+     "verses": 27,
+     "es": "La creación de la mujer, la serpiente y el fruto prohibido.",
+     "en": "The creation of woman, the serpent and the forbidden fruit."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 3:22-4:18",
+     "verses": 21,
+     "es": "La salida del Gan Eden; Caín mata a Hevel.",
+     "en": "Leaving the Garden of Eden; Cain kills Abel."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 4:19-4:22",
+     "verses": 4,
+     "es": "Los descendientes de Caín: los primeros pastores, músicos y herreros.",
+     "en": "Cain's descendants: the first herdsmen, musicians and smiths."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 4:23-5:24",
+     "verses": 28,
+     "es": "Nace Shet y la lista de generaciones de Adam hasta Janoj.",
+     "en": "Seth is born and the generations from Adam to Enoch."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 5:25-6:8",
+     "verses": 16,
+     "es": "De Metushélaj a Nóaj; Hashem ve la maldad del mundo.",
+     "en": "From Methuselah to Noah; Hashem sees the world's wickedness."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-10-30",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-10-30",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Noach",
+   "slug": "noach",
+   "index": 2,
+   "book": "Genesis",
+   "ref": "Genesis 6:9-11:32",
+   "name": {
+    "en": "Noach",
+    "es": "Nóaj",
+    "he": "נֹחַ"
+   },
+   "meaning": {
+    "es": "Nóaj",
+    "en": "Noah"
+   },
+   "summary": {
+    "es": "El diluvio, el arca y el pacto del arco iris; después, la torre de Bavel y las generaciones que llegan hasta Avram.",
+    "en": "The flood, the ark and the covenant of the rainbow; then the Tower of Babel and the generations leading to Abram."
+   },
+   "verses": 153,
+   "haftara": "Isaiah 54:1-55:5",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 6:9-6:22",
+     "verses": 14,
+     "es": "Nóaj, un hombre justo, recibe la orden de construir el arca.",
+     "en": "Noah, a righteous man, is told to build the ark."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 7:1-7:16",
+     "verses": 16,
+     "es": "Nóaj, su familia y los animales entran al arca y empieza el diluvio.",
+     "en": "Noah, his family and the animals enter the ark and the flood begins."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 7:17-8:14",
+     "verses": 22,
+     "es": "Las aguas cubren la tierra y después empiezan a bajar.",
+     "en": "The waters cover the earth and then begin to recede."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 8:15-9:7",
+     "verses": 15,
+     "es": "Nóaj sale del arca, ofrece un sacrificio y recibe nuevas leyes.",
+     "en": "Noah leaves the ark, brings an offering and receives new laws."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 9:8-9:17",
+     "verses": 10,
+     "es": "El pacto del arco iris: nunca más un diluvio.",
+     "en": "The covenant of the rainbow: never again a flood."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 9:18-10:32",
+     "verses": 44,
+     "es": "Nóaj y sus hijos; las setenta naciones que salen de ellos.",
+     "en": "Noah and his sons; the seventy nations that come from them."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 11:1-11:32",
+     "verses": 32,
+     "es": "La torre de Bavel y las generaciones de Shem hasta Avram.",
+     "en": "The Tower of Babel and the generations from Shem to Abram."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-11-06",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-11-06",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Lech-Lecha",
+   "slug": "lech-lecha",
+   "index": 3,
+   "book": "Genesis",
+   "ref": "Genesis 12:1-17:27",
+   "name": {
+    "en": "Lech-Lecha",
+    "es": "Lej Lejá",
+    "he": "לֶךְ־לְךָ"
+   },
+   "meaning": {
+    "es": "Andá por vos",
+    "en": "Go forth"
+   },
+   "summary": {
+    "es": "Avram deja su tierra y su familia, llega a Canaán, recibe la promesa de la tierra y el pacto de la milá, y pasa a llamarse Avraham.",
+    "en": "Abram leaves his land and family, arrives in Canaan, receives the promise of the land and the covenant of circumcision, and becomes Abraham."
+   },
+   "verses": 126,
+   "haftara": "Isaiah 40:27-41:16",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 12:1-12:13",
+     "verses": 13,
+     "es": "Lej lejá: Avram deja su tierra y llega a Canaán.",
+     "en": "Lech lecha: Abram leaves his land and arrives in Canaan."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 12:14-13:4",
+     "verses": 11,
+     "es": "Avram y Sarai en Egipto; vuelven a Canaán.",
+     "en": "Abram and Sarai in Egypt; they return to Canaan."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 13:5-13:18",
+     "verses": 14,
+     "es": "Avram y Lot se separan; Lot elige Sedom.",
+     "en": "Abram and Lot part ways; Lot chooses Sodom."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 14:1-14:20",
+     "verses": 20,
+     "es": "La guerra de los reyes: Avram rescata a Lot; lo bendice Malkitzédek.",
+     "en": "The war of the kings: Abram rescues Lot; Melchizedek blesses him."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 14:21-15:6",
+     "verses": 10,
+     "es": "Avram rechaza el botín; Hashem le promete descendencia como las estrellas.",
+     "en": "Abram refuses the spoils; Hashem promises him offspring like the stars."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 15:7-17:6",
+     "verses": 37,
+     "es": "El pacto entre las partes; nace Ishmael, hijo de Hagar.",
+     "en": "The covenant between the parts; Ishmael, son of Hagar, is born."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 17:7-17:27",
+     "verses": 21,
+     "es": "El pacto de la milá: Avram pasa a llamarse Avraham.",
+     "en": "The covenant of circumcision: Abram becomes Abraham."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-11-13",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-11-13",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayera",
+   "slug": "vayera",
+   "index": 4,
+   "book": "Genesis",
+   "ref": "Genesis 18:1-22:24",
+   "name": {
+    "en": "Vayera",
+    "es": "Vaierá",
+    "he": "וַיֵּרָא"
+   },
+   "meaning": {
+    "es": "Y se le apareció",
+    "en": "And He appeared"
+   },
+   "summary": {
+    "es": "La hospitalidad de Avraham, el ruego por Sedom, el nacimiento de Itzjak y la Akedá, la atadura de Itzjak.",
+    "en": "Abraham's hospitality, his plea for Sodom, the birth of Isaac and the Akedah, the binding of Isaac."
+   },
+   "verses": 147,
+   "haftara": "II Kings 4:1-37",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 18:1-18:14",
+     "verses": 14,
+     "es": "Avraham recibe a tres visitantes que anuncian que Sará tendrá un hijo.",
+     "en": "Abraham welcomes three visitors who announce that Sarah will have a son."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 18:15-18:33",
+     "verses": 19,
+     "es": "Avraham ruega por Sedom.",
+     "en": "Abraham pleads for Sodom."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 19:1-19:20",
+     "verses": 20,
+     "es": "Los ángeles llegan a Sedom y Lot los recibe en su casa.",
+     "en": "The angels arrive in Sodom and Lot takes them in."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 19:21-21:4",
+     "verses": 40,
+     "es": "Sedom es destruida; Avraham en Guerar; nace Itzjak.",
+     "en": "Sodom is destroyed; Abraham in Gerar; Isaac is born."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 21:5-21:21",
+     "verses": 17,
+     "es": "Hagar e Ishmael son enviados al desierto, y un ángel los salva.",
+     "en": "Hagar and Ishmael are sent into the desert, and an angel saves them."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 21:22-21:34",
+     "verses": 13,
+     "es": "El pacto de Avraham y Avimélej en Beer Sheva.",
+     "en": "The pact between Abraham and Abimelech at Beersheba."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 22:1-22:24",
+     "verses": 24,
+     "es": "La akedá: Avraham lleva a Itzjak al monte Moriá.",
+     "en": "The akedah: Abraham takes Isaac to Mount Moriah."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-11-20",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-11-20",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Chayei Sara",
+   "slug": "chayei-sara",
+   "index": 5,
+   "book": "Genesis",
+   "ref": "Genesis 23:1-25:18",
+   "name": {
+    "en": "Chayei Sara",
+    "es": "Jaiéi Sará",
+    "he": "חַיֵּי שָֹרָה"
+   },
+   "meaning": {
+    "es": "La vida de Sará",
+    "en": "The life of Sarah"
+   },
+   "summary": {
+    "es": "Muere Sará y Avraham compra la cueva de Majpelá; Eliézer busca esposa para Itzjak y encuentra a Rivká.",
+    "en": "Sarah dies and Abraham buys the Cave of Machpelah; Eliezer seeks a wife for Isaac and finds Rebecca."
+   },
+   "verses": 105,
+   "haftara": "I Kings 1:1-31",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 23:1-23:16",
+     "verses": 16,
+     "es": "Muere Sará y Avraham negocia la cueva de Majpelá.",
+     "en": "Sarah dies and Abraham negotiates for the Cave of Machpelah."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 23:17-24:9",
+     "verses": 13,
+     "es": "Avraham entierra a Sará y manda a su siervo a buscarle esposa a Itzjak.",
+     "en": "Abraham buries Sarah and sends his servant to find a wife for Isaac."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 24:10-24:26",
+     "verses": 17,
+     "es": "El siervo junto al pozo: Rivká da de beber a él y a sus camellos.",
+     "en": "The servant at the well: Rebecca gives water to him and his camels."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 24:27-24:52",
+     "verses": 26,
+     "es": "El siervo cuenta su misión a la familia de Rivká.",
+     "en": "The servant tells Rebecca's family about his mission."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 24:53-24:67",
+     "verses": 15,
+     "es": "Rivká acepta ir y se casa con Itzjak.",
+     "en": "Rebecca agrees to go and marries Isaac."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 25:1-25:11",
+     "verses": 11,
+     "es": "Los hijos de Keturá y la muerte de Avraham.",
+     "en": "Keturah's sons and the death of Abraham."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 25:12-25:18",
+     "verses": 7,
+     "es": "Las generaciones de Ishmael.",
+     "en": "The generations of Ishmael."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-11-27",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-11-27",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Toldot",
+   "slug": "toldot",
+   "index": 6,
+   "book": "Genesis",
+   "ref": "Genesis 25:19-28:9",
+   "name": {
+    "en": "Toldot",
+    "es": "Toldot",
+    "he": "תּוֹלְדוֹת"
+   },
+   "meaning": {
+    "es": "Las generaciones",
+    "en": "Generations"
+   },
+   "summary": {
+    "es": "Nacen Yaakov y Esav, Esav vende la primogenitura e Yaakov recibe la bendición de Itzjak.",
+    "en": "Jacob and Esau are born, Esau sells his birthright and Jacob receives Isaac's blessing."
+   },
+   "verses": 106,
+   "haftara": "Malachi 1:1-2:7",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 25:19-26:5",
+     "verses": 21,
+     "es": "Nacen Yaakov y Esav; Esav vende la primogenitura.",
+     "en": "Jacob and Esau are born; Esau sells the birthright."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 26:6-26:12",
+     "verses": 7,
+     "es": "Itzjak y Rivká en Guerar.",
+     "en": "Isaac and Rebecca in Gerar."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 26:13-26:22",
+     "verses": 10,
+     "es": "Itzjak prospera y vuelve a cavar los pozos de su padre.",
+     "en": "Isaac prospers and redigs his father's wells."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 26:23-26:29",
+     "verses": 7,
+     "es": "Hashem se le aparece a Itzjak en Beer Sheva; Avimélej busca la paz.",
+     "en": "Hashem appears to Isaac at Beersheba; Abimelech seeks peace."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 26:30-27:27",
+     "verses": 33,
+     "es": "Yaakov se disfraza de Esav y recibe la bendición de Itzjak.",
+     "en": "Jacob disguises himself as Esau and receives Isaac's blessing."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 27:28-28:4",
+     "verses": 23,
+     "es": "La bendición de Yaakov, el llanto de Esav y la huida de Yaakov.",
+     "en": "Jacob's blessing, Esau's cry and Jacob's flight."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 28:5-28:9",
+     "verses": 5,
+     "es": "Yaakov parte a Padán Aram; Esav toma otra esposa.",
+     "en": "Jacob leaves for Paddan Aram; Esau takes another wife."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-12-04",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-12-04",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayetzei",
+   "slug": "vayetzei",
+   "index": 7,
+   "book": "Genesis",
+   "ref": "Genesis 28:10-32:3",
+   "name": {
+    "en": "Vayetzei",
+    "es": "Vaietzé",
+    "he": "וַיֵּצֵא"
+   },
+   "meaning": {
+    "es": "Y salió",
+    "en": "And he went out"
+   },
+   "summary": {
+    "es": "Yaakov huye a Jarán, sueña con la escalera, trabaja para Laván, se casa con Leá y Rajel y forma su familia.",
+    "en": "Jacob flees to Haran, dreams of the ladder, works for Laban, marries Leah and Rachel and builds his family."
+   },
+   "verses": 148,
+   "haftara": "Hosea 12:13-14:10",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 28:10-28:22",
+     "verses": 13,
+     "es": "El sueño de la escalera: Yaakov en Bet El.",
+     "en": "The dream of the ladder: Jacob at Bethel."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 29:1-29:17",
+     "verses": 17,
+     "es": "Yaakov conoce a Rajel junto al pozo y llega a la casa de Laván.",
+     "en": "Jacob meets Rachel at the well and arrives at Laban's house."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 29:18-30:13",
+     "verses": 31,
+     "es": "Siete años por Rajel; Laván le da a Leá. Nacen los primeros hijos.",
+     "en": "Seven years for Rachel; Laban gives him Leah. The first sons are born."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 30:14-30:27",
+     "verses": 14,
+     "es": "Las mandrágoras; nacen más hijos y por fin Yosef.",
+     "en": "The mandrakes; more children are born and finally Joseph."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 30:28-31:16",
+     "verses": 32,
+     "es": "El acuerdo de los rebaños: Yaakov prospera y decide volver.",
+     "en": "The flock agreement: Jacob prospers and decides to return."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 31:17-31:42",
+     "verses": 26,
+     "es": "Yaakov huye con su familia y Laván lo persigue.",
+     "en": "Jacob flees with his family and Laban pursues him."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 31:43-32:3",
+     "verses": 15,
+     "es": "Yaakov y Laván hacen un pacto y se separan en paz.",
+     "en": "Jacob and Laban make a pact and part in peace."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-12-11",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-12-11",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayishlach",
+   "slug": "vayishlach",
+   "index": 8,
+   "book": "Genesis",
+   "ref": "Genesis 32:4-36:43",
+   "name": {
+    "en": "Vayishlach",
+    "es": "Vaishlaj",
+    "he": "וַיִּשְׁלַח"
+   },
+   "meaning": {
+    "es": "Y envió",
+    "en": "And he sent"
+   },
+   "summary": {
+    "es": "Yaakov se prepara para encontrarse con Esav, lucha con el ángel y pasa a llamarse Israel; muere Rajel.",
+    "en": "Jacob prepares to meet Esau, wrestles with the angel and is renamed Israel; Rachel dies."
+   },
+   "verses": 153,
+   "haftara": "Obadiah 1:1-21",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 32:4-32:13",
+     "verses": 10,
+     "es": "Yaakov manda mensajeros a Esav y se prepara para el encuentro.",
+     "en": "Jacob sends messengers to Esau and prepares for the meeting."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 32:14-32:30",
+     "verses": 17,
+     "es": "El regalo para Esav y la lucha de Yaakov con el ángel.",
+     "en": "The gift for Esau and Jacob's struggle with the angel."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 32:31-33:5",
+     "verses": 8,
+     "es": "Yaakov, ahora Israel, se encuentra con Esav.",
+     "en": "Jacob, now Israel, meets Esau."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 33:6-33:20",
+     "verses": 15,
+     "es": "Los hermanos se reconcilian y Yaakov se instala en Shejem.",
+     "en": "The brothers reconcile and Jacob settles in Shechem."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 34:1-35:11",
+     "verses": 42,
+     "es": "Diná en Shejem; Yaakov vuelve a Bet El y recibe el nombre Israel.",
+     "en": "Dinah in Shechem; Jacob returns to Bethel and is named Israel."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 35:12-36:19",
+     "verses": 37,
+     "es": "Nace Binyamín y muere Rajel; muere Itzjak; los hijos de Esav.",
+     "en": "Benjamin is born and Rachel dies; Isaac dies; Esau's descendants."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 36:20-36:43",
+     "verses": 24,
+     "es": "Los reyes y jefes de Edom.",
+     "en": "The kings and chiefs of Edom."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-12-18",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-12-18",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayeshev",
+   "slug": "vayeshev",
+   "index": 9,
+   "book": "Genesis",
+   "ref": "Genesis 37:1-40:23",
+   "name": {
+    "en": "Vayeshev",
+    "es": "Vaieshev",
+    "he": "וַיֵּשֶׁב"
+   },
+   "meaning": {
+    "es": "Y se asentó",
+    "en": "And he settled"
+   },
+   "summary": {
+    "es": "Los sueños de Yosef, sus hermanos lo venden, la historia de Yehudá y Tamar, y Yosef en la cárcel de Egipto.",
+    "en": "Joseph's dreams, his brothers sell him, the story of Judah and Tamar, and Joseph in an Egyptian prison."
+   },
+   "verses": 112,
+   "haftara": "Amos 2:6-3:8",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 37:1-37:11",
+     "verses": 11,
+     "es": "Los sueños de Yosef y los celos de sus hermanos.",
+     "en": "Joseph's dreams and his brothers' jealousy."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 37:12-37:22",
+     "verses": 11,
+     "es": "Yaakov manda a Yosef a buscar a sus hermanos en Shejem.",
+     "en": "Jacob sends Joseph to find his brothers in Shechem."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 37:23-37:36",
+     "verses": 14,
+     "es": "Los hermanos venden a Yosef y le muestran la túnica a Yaakov.",
+     "en": "The brothers sell Joseph and show Jacob the tunic."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 38:1-38:30",
+     "verses": 30,
+     "es": "Yehudá y Tamar.",
+     "en": "Judah and Tamar."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 39:1-39:6",
+     "verses": 6,
+     "es": "Yosef en la casa de Potifar: todo lo que hace prospera.",
+     "en": "Joseph in Potiphar's house: everything he does prospers."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 39:7-39:23",
+     "verses": 17,
+     "es": "Yosef rechaza a la mujer de Potifar y termina preso.",
+     "en": "Joseph refuses Potiphar's wife and ends up in prison."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 40:1-40:23",
+     "verses": 23,
+     "es": "Yosef interpreta los sueños del copero y del panadero.",
+     "en": "Joseph interprets the dreams of the cupbearer and the baker."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-12-25",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-12-25",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Miketz",
+   "slug": "miketz",
+   "index": 10,
+   "book": "Genesis",
+   "ref": "Genesis 41:1-44:17",
+   "name": {
+    "en": "Miketz",
+    "es": "Mikétz",
+    "he": "מִקֵּץ"
+   },
+   "meaning": {
+    "es": "Al cabo de",
+    "en": "At the end of"
+   },
+   "summary": {
+    "es": "Yosef interpreta los sueños del Faraón y gobierna Egipto; sus hermanos bajan a comprar comida sin reconocerlo.",
+    "en": "Joseph interprets Pharaoh's dreams and rules Egypt; his brothers come down to buy food without recognizing him."
+   },
+   "verses": 146,
+   "haftara": "I Kings 3:15-4:1",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 41:1-41:14",
+     "verses": 14,
+     "es": "Los sueños del Faraón: vacas y espigas.",
+     "en": "Pharaoh's dreams: cows and ears of grain."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 41:15-41:38",
+     "verses": 24,
+     "es": "Yosef interpreta los sueños y propone un plan.",
+     "en": "Joseph interprets the dreams and proposes a plan."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 41:39-41:52",
+     "verses": 14,
+     "es": "Yosef, virrey de Egipto; nacen Menashé y Efráim.",
+     "en": "Joseph, viceroy of Egypt; Manasseh and Ephraim are born."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 41:53-42:18",
+     "verses": 23,
+     "es": "Llega el hambre y los hermanos bajan a Egipto.",
+     "en": "Famine comes and the brothers go down to Egypt."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 42:19-43:15",
+     "verses": 35,
+     "es": "Shimón queda preso; Yaakov deja ir a Binyamín.",
+     "en": "Simeon is held; Jacob lets Benjamin go."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 43:16-43:29",
+     "verses": 14,
+     "es": "Los hermanos, invitados a comer en la casa de Yosef.",
+     "en": "The brothers are invited to eat at Joseph's house."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 43:30-44:17",
+     "verses": 22,
+     "es": "La copa en el saco de Binyamín.",
+     "en": "The goblet in Benjamin's sack."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2028-01-01",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2028-01-01",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayigash",
+   "slug": "vayigash",
+   "index": 11,
+   "book": "Genesis",
+   "ref": "Genesis 44:18-47:27",
+   "name": {
+    "en": "Vayigash",
+    "es": "Vaigash",
+    "he": "וַיִּגַּשׁ"
+   },
+   "meaning": {
+    "es": "Y se acercó",
+    "en": "And he approached"
+   },
+   "summary": {
+    "es": "Yehudá se ofrece en lugar de Binyamín, Yosef se da a conocer y Yaakov baja con su familia a Egipto.",
+    "en": "Judah offers himself in place of Benjamin, Joseph reveals himself and Jacob goes down to Egypt with his family."
+   },
+   "verses": 106,
+   "haftara": "Ezekiel 37:15-28",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 44:18-44:30",
+     "verses": 13,
+     "es": "Yehudá se acerca a Yosef y defiende a Binyamín.",
+     "en": "Judah approaches Joseph and pleads for Benjamin."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 44:31-45:7",
+     "verses": 11,
+     "es": "\"Yo soy Yosef\": Yosef se da a conocer a sus hermanos.",
+     "en": "\"I am Joseph\": Joseph reveals himself to his brothers."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 45:8-45:18",
+     "verses": 11,
+     "es": "Yosef manda a buscar a su padre.",
+     "en": "Joseph sends for his father."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 45:19-45:27",
+     "verses": 9,
+     "es": "Los hermanos vuelven a Canaán con la noticia.",
+     "en": "The brothers return to Canaan with the news."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 45:28-46:27",
+     "verses": 28,
+     "es": "Yaakov baja a Egipto con toda su familia.",
+     "en": "Jacob goes down to Egypt with his whole family."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 46:28-47:10",
+     "verses": 17,
+     "es": "Yaakov y Yosef se reencuentran; Yaakov ante el Faraón.",
+     "en": "Jacob and Joseph reunite; Jacob before Pharaoh."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 47:11-47:27",
+     "verses": 17,
+     "es": "Yosef administra Egipto en el hambre; Israel se asienta en Goshen.",
+     "en": "Joseph manages Egypt through the famine; Israel settles in Goshen."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2026-12-19",
+      "with": []
+     },
+     {
+      "date": "2028-01-08",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2026-12-19",
+      "with": []
+     },
+     {
+      "date": "2028-01-08",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayechi",
+   "slug": "vayechi",
+   "index": 12,
+   "book": "Genesis",
+   "ref": "Genesis 47:28-50:26",
+   "name": {
+    "en": "Vayechi",
+    "es": "Vaiejí",
+    "he": "וַיְחִי"
+   },
+   "meaning": {
+    "es": "Y vivió",
+    "en": "And he lived"
+   },
+   "summary": {
+    "es": "Yaakov bendice a los hijos de Yosef y a sus doce hijos antes de morir; muere Yosef y termina el libro de Bereshit.",
+    "en": "Jacob blesses Joseph's sons and his twelve sons before he dies; Joseph dies and the book of Genesis ends."
+   },
+   "verses": 85,
+   "haftara": "I Kings 2:1-12",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Genesis 47:28-48:9",
+     "verses": 13,
+     "es": "Yaakov pide ser enterrado en Canaán y adopta a Efráim y Menashé.",
+     "en": "Jacob asks to be buried in Canaan and adopts Ephraim and Manasseh."
+    },
+    {
+     "n": 2,
+     "ref": "Genesis 48:10-48:16",
+     "verses": 7,
+     "es": "Yaakov bendice a Efráim y a Menashé.",
+     "en": "Jacob blesses Ephraim and Manasseh."
+    },
+    {
+     "n": 3,
+     "ref": "Genesis 48:17-48:22",
+     "verses": 6,
+     "es": "Yaakov pone a Efráim antes que a Menashé.",
+     "en": "Jacob places Ephraim before Manasseh."
+    },
+    {
+     "n": 4,
+     "ref": "Genesis 49:1-49:18",
+     "verses": 18,
+     "es": "Yaakov bendice a sus hijos, de Reuvén a Dan.",
+     "en": "Jacob blesses his sons, from Reuben to Dan."
+    },
+    {
+     "n": 5,
+     "ref": "Genesis 49:19-49:26",
+     "verses": 8,
+     "es": "Las bendiciones de Gad, Asher, Naftalí y Yosef.",
+     "en": "The blessings of Gad, Asher, Naphtali and Joseph."
+    },
+    {
+     "n": 6,
+     "ref": "Genesis 49:27-50:20",
+     "verses": 27,
+     "es": "Muere Yaakov y lo entierran en Majpelá; Yosef perdona a sus hermanos.",
+     "en": "Jacob dies and is buried in Machpelah; Joseph forgives his brothers."
+    },
+    {
+     "n": 7,
+     "ref": "Genesis 50:21-50:26",
+     "verses": 6,
+     "es": "Los últimos días de Yosef. Fin de Bereshit.",
+     "en": "Joseph's last days. End of Genesis."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2026-12-26",
+      "with": []
+     },
+     {
+      "date": "2028-01-15",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2026-12-26",
+      "with": []
+     },
+     {
+      "date": "2028-01-15",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Shemot",
+   "slug": "shemot",
+   "index": 13,
+   "book": "Exodus",
+   "ref": "Exodus 1:1-6:1",
+   "name": {
+    "en": "Shemot",
+    "es": "Shemot",
+    "he": "שְׁמוֹת"
+   },
+   "meaning": {
+    "es": "Nombres",
+    "en": "Names"
+   },
+   "summary": {
+    "es": "La esclavitud en Egipto, el nacimiento de Moshé, la zarza ardiente y el primer encuentro con el Faraón.",
+    "en": "Slavery in Egypt, the birth of Moses, the burning bush and the first meeting with Pharaoh."
+   },
+   "verses": 124,
+   "haftara": "Isaiah 27:6-28:13, 29:22-23",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 1:1-1:17",
+     "verses": 17,
+     "es": "Israel se multiplica en Egipto y un nuevo Faraón lo esclaviza.",
+     "en": "Israel multiplies in Egypt and a new Pharaoh enslaves them."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 1:18-2:10",
+     "verses": 15,
+     "es": "Las parteras salvan a los bebés; nace Moshé y lo rescata la hija del Faraón.",
+     "en": "The midwives save the babies; Moses is born and Pharaoh's daughter rescues him."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 2:11-2:25",
+     "verses": 15,
+     "es": "Moshé defiende a un esclavo, huye a Midián y se casa con Tzipora.",
+     "en": "Moses defends a slave, flees to Midian and marries Zipporah."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 3:1-3:15",
+     "verses": 15,
+     "es": "La zarza ardiente: Hashem llama a Moshé.",
+     "en": "The burning bush: Hashem calls Moses."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 3:16-4:17",
+     "verses": 24,
+     "es": "Hashem le da señales a Moshé y le suma a Aharón.",
+     "en": "Hashem gives Moses signs and adds Aaron to his side."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 4:18-4:31",
+     "verses": 14,
+     "es": "Moshé vuelve a Egipto y el pueblo cree.",
+     "en": "Moses returns to Egypt and the people believe."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 5:1-6:1",
+     "verses": 24,
+     "es": "Moshé ante el Faraón: la esclavitud se vuelve más dura.",
+     "en": "Moses before Pharaoh: the slavery gets harder."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-01-02",
+      "with": []
+     },
+     {
+      "date": "2028-01-22",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-01-02",
+      "with": []
+     },
+     {
+      "date": "2028-01-22",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vaera",
+   "slug": "vaera",
+   "index": 14,
+   "book": "Exodus",
+   "ref": "Exodus 6:2-9:35",
+   "name": {
+    "en": "Vaera",
+    "es": "Vaerá",
+    "he": "וָאֵרָא"
+   },
+   "meaning": {
+    "es": "Y aparecí",
+    "en": "And I appeared"
+   },
+   "summary": {
+    "es": "Hashem renueva la promesa de redención y llegan las primeras siete plagas.",
+    "en": "Hashem renews the promise of redemption and the first seven plagues strike Egypt."
+   },
+   "verses": 121,
+   "haftara": "Ezekiel 28:25-29:21",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 6:2-6:13",
+     "verses": 12,
+     "es": "Las cuatro expresiones de la redención.",
+     "en": "The four expressions of redemption."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 6:14-6:28",
+     "verses": 15,
+     "es": "Las familias de Reuvén, Shimón y Leví, hasta Moshé y Aharón.",
+     "en": "The families of Reuben, Simeon and Levi, down to Moses and Aaron."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 6:29-7:7",
+     "verses": 9,
+     "es": "Moshé y Aharón vuelven a recibir la misión ante el Faraón.",
+     "en": "Moses and Aaron receive their mission to Pharaoh again."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 7:8-8:6",
+     "verses": 28,
+     "es": "La vara se vuelve serpiente; plagas de sangre y ranas.",
+     "en": "The staff becomes a serpent; the plagues of blood and frogs."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 8:7-8:18",
+     "verses": 12,
+     "es": "Terminan las ranas; plaga de piojos.",
+     "en": "The frogs end; the plague of lice."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 8:19-9:16",
+     "verses": 26,
+     "es": "Plagas de fieras, peste y sarna.",
+     "en": "The plagues of wild beasts, pestilence and boils."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 9:17-9:35",
+     "verses": 19,
+     "es": "Plaga de granizo.",
+     "en": "The plague of hail."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-01-09",
+      "with": []
+     },
+     {
+      "date": "2028-01-29",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-01-09",
+      "with": []
+     },
+     {
+      "date": "2028-01-29",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Bo",
+   "slug": "bo",
+   "index": 15,
+   "book": "Exodus",
+   "ref": "Exodus 10:1-13:16",
+   "name": {
+    "en": "Bo",
+    "es": "Bo",
+    "he": "בֹּא"
+   },
+   "meaning": {
+    "es": "Andá",
+    "en": "Come"
+   },
+   "summary": {
+    "es": "Las últimas tres plagas, la primera mitzvá del pueblo (el calendario), el korbán Pésaj y la salida de Egipto.",
+    "en": "The last three plagues, the people's first mitzvah (the calendar), the Passover offering and the Exodus."
+   },
+   "verses": 106,
+   "haftara": "Jeremiah 46:13-28",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 10:1-10:11",
+     "verses": 11,
+     "es": "Moshé advierte la plaga de langostas; el Faraón duda.",
+     "en": "Moses warns of locusts; Pharaoh hesitates."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 10:12-10:23",
+     "verses": 12,
+     "es": "Plagas de langostas y oscuridad.",
+     "en": "The plagues of locusts and darkness."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 10:24-11:3",
+     "verses": 9,
+     "es": "El Faraón echa a Moshé; se anuncia la última plaga.",
+     "en": "Pharaoh sends Moses away; the last plague is announced."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 11:4-12:20",
+     "verses": 27,
+     "es": "Las leyes del korbán Pésaj y de la matzá.",
+     "en": "The laws of the Passover offering and matzah."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 12:21-12:28",
+     "verses": 8,
+     "es": "Moshé enseña a marcar las puertas con la sangre del korbán.",
+     "en": "Moses teaches the people to mark their doors with the offering's blood."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 12:29-12:51",
+     "verses": 23,
+     "es": "La plaga de los primogénitos y la salida de Egipto.",
+     "en": "The plague of the firstborn and the departure from Egypt."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 13:1-13:16",
+     "verses": 16,
+     "es": "Consagrar a los primogénitos y recordar la salida: los tefilín.",
+     "en": "Sanctifying the firstborn and remembering the Exodus: tefillin."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-01-16",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-01-16",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Beshalach",
+   "slug": "beshalach",
+   "index": 16,
+   "book": "Exodus",
+   "ref": "Exodus 13:17-17:16",
+   "name": {
+    "en": "Beshalach",
+    "es": "Beshalaj",
+    "he": "בְּשַׁלַּח"
+   },
+   "meaning": {
+    "es": "Cuando dejó ir",
+    "en": "When he let go"
+   },
+   "summary": {
+    "es": "La apertura del mar, el Canto del Mar, el maná, el agua de la roca y la guerra con Amalek.",
+    "en": "The splitting of the sea, the Song at the Sea, the manna, water from the rock and the war with Amalek."
+   },
+   "verses": 116,
+   "haftara": "Judges 4:4-5:31",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 13:17-14:8",
+     "verses": 14,
+     "es": "Israel sale con los huesos de Yosef; el Faraón cambia de idea.",
+     "en": "Israel leaves with Joseph's bones; Pharaoh changes his mind."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 14:9-14:14",
+     "verses": 6,
+     "es": "Los egipcios los alcanzan junto al mar y el pueblo tiene miedo.",
+     "en": "The Egyptians catch up at the sea and the people are afraid."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 14:15-14:25",
+     "verses": 11,
+     "es": "El mar se abre e Israel cruza.",
+     "en": "The sea splits and Israel crosses."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 14:26-15:26",
+     "verses": 32,
+     "es": "El mar se cierra sobre Egipto; la Shirat Haiam.",
+     "en": "The sea closes over Egypt; the Song at the Sea."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 15:27-16:10",
+     "verses": 11,
+     "es": "Las quejas por la comida en el desierto.",
+     "en": "The complaints about food in the desert."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 16:11-16:36",
+     "verses": 26,
+     "es": "El maná y el primer Shabat en el desierto.",
+     "en": "The manna and the first Shabbat in the desert."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 17:1-17:16",
+     "verses": 16,
+     "es": "Agua de la roca y la guerra contra Amalek.",
+     "en": "Water from the rock and the war with Amalek."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-01-23",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-01-23",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Yitro",
+   "slug": "yitro",
+   "index": 17,
+   "book": "Exodus",
+   "ref": "Exodus 18:1-20:23",
+   "name": {
+    "en": "Yitro",
+    "es": "Yitró",
+    "he": "יִתְרוֹ"
+   },
+   "meaning": {
+    "es": "Yitró",
+    "en": "Jethro"
+   },
+   "summary": {
+    "es": "Yitró aconseja a Moshé cómo organizar la justicia, y el pueblo recibe los Diez Mandamientos en el Sinaí.",
+    "en": "Jethro advises Moses on organizing justice, and the people receive the Ten Commandments at Sinai."
+   },
+   "verses": 75,
+   "haftara": "Isaiah 6:1-7:6, 9:5-6",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 18:1-18:12",
+     "verses": 12,
+     "es": "Yitró llega al campamento con la familia de Moshé.",
+     "en": "Jethro arrives at the camp with Moses' family."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 18:13-18:23",
+     "verses": 11,
+     "es": "Yitró le aconseja a Moshé repartir la tarea de juzgar.",
+     "en": "Jethro advises Moses to share the work of judging."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 18:24-18:27",
+     "verses": 4,
+     "es": "Moshé nombra jueces y Yitró vuelve a su tierra.",
+     "en": "Moses appoints judges and Jethro returns home."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 19:1-19:6",
+     "verses": 6,
+     "es": "Israel acampa frente al monte Sinai: \"un reino de sacerdotes\".",
+     "en": "Israel camps at Mount Sinai: \"a kingdom of priests\"."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 19:7-19:19",
+     "verses": 13,
+     "es": "El pueblo se prepara para recibir la Torá.",
+     "en": "The people prepare to receive the Torah."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 19:20-20:14",
+     "verses": 20,
+     "es": "Los Diez Mandamientos.",
+     "en": "The Ten Commandments."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 20:15-20:23",
+     "verses": 9,
+     "es": "El pueblo tiene miedo y le pide a Moshé que hable él.",
+     "en": "The people are afraid and ask Moses to speak to them."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-01-30",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-01-30",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Mishpatim",
+   "slug": "mishpatim",
+   "index": 18,
+   "book": "Exodus",
+   "ref": "Exodus 21:1-24:18",
+   "name": {
+    "en": "Mishpatim",
+    "es": "Mishpatim",
+    "he": "מִשְׁפָּטִים"
+   },
+   "meaning": {
+    "es": "Leyes",
+    "en": "Laws"
+   },
+   "summary": {
+    "es": "Las leyes civiles: daños, préstamos, trato al extranjero y al pobre, las fiestas, y \"naasé venishmá\".",
+    "en": "Civil laws: damages, loans, care for the stranger and the poor, the festivals, and \"we will do and we will hear\"."
+   },
+   "verses": 118,
+   "haftara": "Jeremiah 34:8-22, 33:25-26",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 21:1-21:19",
+     "verses": 19,
+     "es": "Leyes del siervo hebreo y de los daños entre personas.",
+     "en": "Laws of the Hebrew servant and of harm between people."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 21:20-22:3",
+     "verses": 21,
+     "es": "Leyes sobre daños, el buey que embiste y el robo.",
+     "en": "Laws about damages, the goring ox and theft."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 22:4-22:26",
+     "verses": 23,
+     "es": "Daños a campos, cuidadores y préstamos; cuidar al débil.",
+     "en": "Damage to fields, guardians and loans; caring for the vulnerable."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 22:27-23:5",
+     "verses": 9,
+     "es": "Respeto a los jueces, primicias y ayudar incluso al enemigo.",
+     "en": "Respect for judges, first fruits and helping even an enemy."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 23:6-23:19",
+     "verses": 14,
+     "es": "Justicia, el año sabático, Shabat y las tres fiestas.",
+     "en": "Justice, the sabbatical year, Shabbat and the three festivals."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 23:20-23:25",
+     "verses": 6,
+     "es": "Un ángel guiará a Israel a la tierra.",
+     "en": "An angel will lead Israel to the land."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 23:26-24:18",
+     "verses": 26,
+     "es": "\"Naasé venishmá\": el pacto y Moshé sube al monte.",
+     "en": "\"We will do and we will listen\": the covenant and Moses ascends the mountain."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-02-06",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-02-06",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Terumah",
+   "slug": "terumah",
+   "index": 19,
+   "book": "Exodus",
+   "ref": "Exodus 25:1-27:19",
+   "name": {
+    "en": "Terumah",
+    "es": "Trumá",
+    "he": "תְּרוּמָה"
+   },
+   "meaning": {
+    "es": "Ofrenda",
+    "en": "Offering"
+   },
+   "summary": {
+    "es": "La donación para el Mishkán y las instrucciones para construir el Arca, la Mesa, la Menorá y el santuario.",
+    "en": "The donation for the Tabernacle and the instructions for the Ark, the Table, the Menorah and the sanctuary."
+   },
+   "verses": 96,
+   "haftara": "I Kings 5:26-6:13",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 25:1-25:16",
+     "verses": 16,
+     "es": "La donación para el Mishkán y el arca.",
+     "en": "The donation for the Mishkan and the ark."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 25:17-25:40",
+     "verses": 24,
+     "es": "La tapa con los kruvim, la mesa y la menorá.",
+     "en": "The cover with the cherubim, the table and the menorah."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 26:1-26:14",
+     "verses": 14,
+     "es": "Las cortinas y cubiertas del Mishkán.",
+     "en": "The curtains and coverings of the Mishkan."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 26:15-26:30",
+     "verses": 16,
+     "es": "Los tablones y las bases del Mishkán.",
+     "en": "The boards and sockets of the Mishkan."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 26:31-26:37",
+     "verses": 7,
+     "es": "La cortina que separa el Lugar Santísimo.",
+     "en": "The curtain that separates the Holy of Holies."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 27:1-27:8",
+     "verses": 8,
+     "es": "El altar de cobre.",
+     "en": "The copper altar."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 27:9-27:19",
+     "verses": 11,
+     "es": "El patio que rodea al Mishkán.",
+     "en": "The courtyard around the Mishkan."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-02-13",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-02-13",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Tetzaveh",
+   "slug": "tetzaveh",
+   "index": 20,
+   "book": "Exodus",
+   "ref": "Exodus 27:20-30:10",
+   "name": {
+    "en": "Tetzaveh",
+    "es": "Tetzavé",
+    "he": "תְּצַוֶּה"
+   },
+   "meaning": {
+    "es": "Ordenarás",
+    "en": "You shall command"
+   },
+   "summary": {
+    "es": "El aceite de la Menorá, las vestiduras de los cohanim y su consagración, y el altar del incienso.",
+    "en": "The oil for the Menorah, the priestly garments and their consecration, and the incense altar."
+   },
+   "verses": 101,
+   "haftara": "Ezekiel 43:10-27",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 27:20-28:12",
+     "verses": 14,
+     "es": "El aceite de la menorá y las vestiduras de los cohanim: el efod.",
+     "en": "The oil for the menorah and the priests' garments: the ephod."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 28:13-28:30",
+     "verses": 18,
+     "es": "El pectoral con las doce piedras de las tribus.",
+     "en": "The breastplate with the twelve stones of the tribes."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 28:31-28:43",
+     "verses": 13,
+     "es": "El manto, la placa de oro y las demás vestiduras.",
+     "en": "The robe, the gold plate and the other garments."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 29:1-29:18",
+     "verses": 18,
+     "es": "La consagración de Aharón y sus hijos.",
+     "en": "The consecration of Aaron and his sons."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 29:19-29:37",
+     "verses": 19,
+     "es": "Las ofrendas de la consagración, día por día.",
+     "en": "The consecration offerings, day by day."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 29:38-29:46",
+     "verses": 9,
+     "es": "La ofrenda diaria y la promesa de habitar entre Israel.",
+     "en": "The daily offering and the promise to dwell among Israel."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 30:1-30:10",
+     "verses": 10,
+     "es": "El altar del incienso.",
+     "en": "The incense altar."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-02-20",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-02-20",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Ki Tisa",
+   "slug": "ki-tisa",
+   "index": 21,
+   "book": "Exodus",
+   "ref": "Exodus 30:11-34:35",
+   "name": {
+    "en": "Ki Tisa",
+    "es": "Ki Tisá",
+    "he": "כִּי תִשָּׂא"
+   },
+   "meaning": {
+    "es": "Cuando cuentes",
+    "en": "When you take a census"
+   },
+   "summary": {
+    "es": "El medio shékel, el Shabat como señal, el becerro de oro, las segundas tablas y los trece atributos de misericordia.",
+    "en": "The half-shekel, Shabbat as a sign, the golden calf, the second tablets and the thirteen attributes of mercy."
+   },
+   "verses": 139,
+   "haftara": "I Kings 18:1-39",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 30:11-31:17",
+     "verses": 45,
+     "es": "El medio shekel, la pileta, el aceite y el Shabat.",
+     "en": "The half shekel, the basin, the anointing oil and Shabbat."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 31:18-33:11",
+     "verses": 47,
+     "es": "El becerro de oro y las tablas rotas.",
+     "en": "The golden calf and the broken tablets."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 33:12-33:16",
+     "verses": 5,
+     "es": "Moshé le pide a Hashem que siga con el pueblo.",
+     "en": "Moses asks Hashem to stay with the people."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 33:17-33:23",
+     "verses": 7,
+     "es": "Moshé pide ver la gloria de Hashem.",
+     "en": "Moses asks to see Hashem's glory."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 34:1-34:9",
+     "verses": 9,
+     "es": "Las segundas tablas y los trece atributos de misericordia.",
+     "en": "The second tablets and the thirteen attributes of mercy."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 34:10-34:26",
+     "verses": 17,
+     "es": "El pacto se renueva: fiestas y primicias.",
+     "en": "The covenant is renewed: festivals and first fruits."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 34:27-34:35",
+     "verses": 9,
+     "es": "Moshé baja con el rostro radiante.",
+     "en": "Moses comes down with a radiant face."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-02-27",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-02-27",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayakhel",
+   "slug": "vayakhel",
+   "index": 22,
+   "book": "Exodus",
+   "ref": "Exodus 35:1-38:20",
+   "name": {
+    "en": "Vayakhel",
+    "es": "Vaiakhel",
+    "he": "וַיַּקְהֵל"
+   },
+   "meaning": {
+    "es": "Y reunió",
+    "en": "And he assembled"
+   },
+   "summary": {
+    "es": "Moshé reúne al pueblo, recuerda el Shabat y empieza la construcción del Mishkán con las donaciones de todos.",
+    "en": "Moses gathers the people, reminds them of Shabbat and the Tabernacle is built with everyone's donations."
+   },
+   "verses": 122,
+   "haftara": "I Kings 7:40-50",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 35:1-35:20",
+     "verses": 20,
+     "es": "Shabat y el pedido de materiales para el Mishkán.",
+     "en": "Shabbat and the call for materials for the Mishkan."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 35:21-35:29",
+     "verses": 9,
+     "es": "Todos traen con generosidad lo que tienen.",
+     "en": "Everyone brings what they have, generously."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 35:30-36:7",
+     "verses": 13,
+     "es": "Betzalel dirige la obra; sobra lo donado.",
+     "en": "Bezalel leads the work; there is more than enough."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 36:8-36:19",
+     "verses": 12,
+     "es": "Hacen las cortinas del Mishkán.",
+     "en": "They make the curtains of the Mishkan."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 36:20-37:16",
+     "verses": 35,
+     "es": "Hacen los tablones, el arca y la mesa.",
+     "en": "They make the boards, the ark and the table."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 37:17-37:29",
+     "verses": 13,
+     "es": "Hacen la menorá y el altar del incienso.",
+     "en": "They make the menorah and the incense altar."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 38:1-38:20",
+     "verses": 20,
+     "es": "Hacen el altar, la pileta y el patio.",
+     "en": "They make the altar, the basin and the courtyard."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-03-06",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-03-06",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Pekudei",
+   "slug": "pekudei",
+   "index": 23,
+   "book": "Exodus",
+   "ref": "Exodus 38:21-40:38",
+   "name": {
+    "en": "Pekudei",
+    "es": "Pekudé",
+    "he": "פְקוּדֵי"
+   },
+   "meaning": {
+    "es": "Las cuentas",
+    "en": "Accounts"
+   },
+   "summary": {
+    "es": "Las cuentas del Mishkán, las vestiduras terminadas y la nube de gloria que lo cubre; termina el libro de Shemot.",
+    "en": "The accounts of the Tabernacle, the finished garments and the cloud of glory that covers it; the book of Exodus ends."
+   },
+   "verses": 92,
+   "haftara": "I Kings 7:51-8:21",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Exodus 38:21-39:1",
+     "verses": 12,
+     "es": "Las cuentas del Mishkán: cuánto oro, plata y cobre.",
+     "en": "The Mishkan's accounts: how much gold, silver and copper."
+    },
+    {
+     "n": 2,
+     "ref": "Exodus 39:2-39:21",
+     "verses": 20,
+     "es": "Hacen el efod y el pectoral.",
+     "en": "They make the ephod and the breastplate."
+    },
+    {
+     "n": 3,
+     "ref": "Exodus 39:22-39:32",
+     "verses": 11,
+     "es": "Hacen el manto y la placa de oro.",
+     "en": "They make the robe and the gold plate."
+    },
+    {
+     "n": 4,
+     "ref": "Exodus 39:33-39:43",
+     "verses": 11,
+     "es": "Le traen todo a Moshé, y Moshé los bendice.",
+     "en": "They bring everything to Moses, and Moses blesses them."
+    },
+    {
+     "n": 5,
+     "ref": "Exodus 40:1-40:16",
+     "verses": 16,
+     "es": "La orden de armar el Mishkán.",
+     "en": "The command to set up the Mishkan."
+    },
+    {
+     "n": 6,
+     "ref": "Exodus 40:17-40:27",
+     "verses": 11,
+     "es": "Moshé arma el Mishkán.",
+     "en": "Moses sets up the Mishkan."
+    },
+    {
+     "n": 7,
+     "ref": "Exodus 40:28-40:38",
+     "verses": 11,
+     "es": "La nube cubre el Mishkán. Fin de Shemot.",
+     "en": "The cloud covers the Mishkan. End of Exodus."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-03-13",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-03-13",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayikra",
+   "slug": "vayikra",
+   "index": 24,
+   "book": "Leviticus",
+   "ref": "Leviticus 1:1-5:26",
+   "name": {
+    "en": "Vayikra",
+    "es": "Vaikrá",
+    "he": "וַיִּקְרָא"
+   },
+   "meaning": {
+    "es": "Y llamó",
+    "en": "And He called"
+   },
+   "summary": {
+    "es": "Los distintos korbanot: olá, minjá, shelamim, jatat y asham.",
+    "en": "The different offerings: burnt, meal, peace, sin and guilt offerings."
+   },
+   "verses": 111,
+   "haftara": "Isaiah 43:21-44:23",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 1:1-1:13",
+     "verses": 13,
+     "es": "Hashem llama a Moshé: la ofrenda que se quema entera.",
+     "en": "Hashem calls Moses: the offering burned whole."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 1:14-2:6",
+     "verses": 10,
+     "es": "Ofrendas de aves y la ofrenda vegetal.",
+     "en": "Bird offerings and the grain offering."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 2:7-2:16",
+     "verses": 10,
+     "es": "Más ofrendas vegetales y las primicias.",
+     "en": "More grain offerings and the first fruits."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 3:1-3:17",
+     "verses": 17,
+     "es": "El sacrificio de paz.",
+     "en": "The peace offering."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 4:1-4:26",
+     "verses": 26,
+     "es": "La ofrenda por un error del cohen, del pueblo o de un líder.",
+     "en": "The offering for an error by the priest, the people or a leader."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 4:27-5:10",
+     "verses": 19,
+     "es": "La ofrenda por un error de una persona común.",
+     "en": "The offering for an error by an ordinary person."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 5:11-5:26",
+     "verses": 16,
+     "es": "La ofrenda del que tiene poco y la de quien tomó algo ajeno.",
+     "en": "The offering of someone with little, and of one who took what wasn't theirs."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-03-20",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-03-20",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Tzav",
+   "slug": "tzav",
+   "index": 25,
+   "book": "Leviticus",
+   "ref": "Leviticus 6:1-8:36",
+   "name": {
+    "en": "Tzav",
+    "es": "Tzav",
+    "he": "צַו"
+   },
+   "meaning": {
+    "es": "Ordená",
+    "en": "Command"
+   },
+   "summary": {
+    "es": "Las leyes de los korbanot desde el lado de los cohanim y los siete días de inauguración del Mishkán.",
+    "en": "The laws of the offerings from the priests' side and the seven days of the Tabernacle's inauguration."
+   },
+   "verses": 97,
+   "haftara": "Jeremiah 7:21-8:3, 9:22-23",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 6:1-6:11",
+     "verses": 11,
+     "es": "El fuego del altar que nunca se apaga.",
+     "en": "The altar fire that never goes out."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 6:12-7:10",
+     "verses": 22,
+     "es": "La ofrenda del cohen gadol y las leyes de las ofrendas.",
+     "en": "The high priest's offering and the laws of offerings."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 7:11-7:38",
+     "verses": 28,
+     "es": "El sacrificio de paz y la ofrenda de agradecimiento.",
+     "en": "The peace offering and the thanksgiving offering."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 8:1-8:13",
+     "verses": 13,
+     "es": "Moshé viste y unge a Aharón y a sus hijos.",
+     "en": "Moses dresses and anoints Aaron and his sons."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 8:14-8:21",
+     "verses": 8,
+     "es": "Las primeras ofrendas de la consagración.",
+     "en": "The first consecration offerings."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 8:22-8:29",
+     "verses": 8,
+     "es": "El carnero de la investidura.",
+     "en": "The ram of installation."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 8:30-8:36",
+     "verses": 7,
+     "es": "Siete días de consagración en la entrada del Mishkán.",
+     "en": "Seven days of consecration at the Mishkan's entrance."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-03-27",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-03-27",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Shmini",
+   "slug": "shmini",
+   "index": 26,
+   "book": "Leviticus",
+   "ref": "Leviticus 9:1-11:47",
+   "name": {
+    "en": "Shmini",
+    "es": "Sheminí",
+    "he": "שְּׁמִינִי"
+   },
+   "meaning": {
+    "es": "Octavo",
+    "en": "Eighth"
+   },
+   "summary": {
+    "es": "El octavo día de la inauguración, la muerte de Nadav y Avihú, y las leyes de los animales kasher.",
+    "en": "The eighth day of the inauguration, the death of Nadab and Abihu, and the laws of kosher animals."
+   },
+   "verses": 91,
+   "haftara": "II Samuel 6:1-7:17",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 9:1-9:16",
+     "verses": 16,
+     "es": "El octavo día: Aharón ofrece por primera vez.",
+     "en": "The eighth day: Aaron brings offerings for the first time."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 9:17-9:23",
+     "verses": 7,
+     "es": "Aharón bendice al pueblo.",
+     "en": "Aaron blesses the people."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 9:24-10:11",
+     "verses": 12,
+     "es": "Fuego del cielo; la muerte de Nadav y Avihú.",
+     "en": "Fire from heaven; the death of Nadab and Abihu."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 10:12-10:15",
+     "verses": 4,
+     "es": "Moshé indica qué comer de las ofrendas.",
+     "en": "Moses explains what to eat from the offerings."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 10:16-10:20",
+     "verses": 5,
+     "es": "Moshé y Aharón discuten una ofrenda, y Moshé acepta.",
+     "en": "Moses and Aaron disagree over an offering, and Moses agrees."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 11:1-11:32",
+     "verses": 32,
+     "es": "Los animales kasher y los que no.",
+     "en": "Kosher and non-kosher animals."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 11:33-11:47",
+     "verses": 15,
+     "es": "Pureza de utensilios: \"sean santos\".",
+     "en": "Purity of vessels: \"be holy\"."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-04-03",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-04-03",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Tazria",
+   "slug": "tazria",
+   "index": 27,
+   "book": "Leviticus",
+   "ref": "Leviticus 12:1-13:59",
+   "name": {
+    "en": "Tazria",
+    "es": "Tazría",
+    "he": "תַזְרִיעַ"
+   },
+   "meaning": {
+    "es": "Cuando conciba",
+    "en": "When she conceives"
+   },
+   "summary": {
+    "es": "La pureza después del parto y las leyes de tzaraat en la piel y en la ropa.",
+    "en": "Purity after childbirth and the laws of tzara'at on skin and clothing."
+   },
+   "verses": 67,
+   "haftara": "II Kings 4:42-5:19",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 12:1-13:5",
+     "verses": 13,
+     "es": "La mujer después del parto; las lesiones de la piel.",
+     "en": "A woman after childbirth; skin afflictions."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 13:6-13:17",
+     "verses": 12,
+     "es": "El cohen revisa la lesión de la piel.",
+     "en": "The priest examines the skin affliction."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 13:18-13:23",
+     "verses": 6,
+     "es": "La lesión sobre un forúnculo.",
+     "en": "An affliction on a boil."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 13:24-13:28",
+     "verses": 5,
+     "es": "La lesión sobre una quemadura.",
+     "en": "An affliction on a burn."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 13:29-13:39",
+     "verses": 11,
+     "es": "Lesiones en la cabeza o la barba.",
+     "en": "Afflictions on the head or beard."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 13:40-13:54",
+     "verses": 15,
+     "es": "La calvicie y la lesión en la ropa.",
+     "en": "Baldness and afflictions on clothing."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 13:55-13:59",
+     "verses": 5,
+     "es": "Cuándo se quema una ropa afectada.",
+     "en": "When an afflicted garment is burned."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-04-10",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-04-10",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Metzora",
+   "slug": "metzora",
+   "index": 28,
+   "book": "Leviticus",
+   "ref": "Leviticus 14:1-15:33",
+   "name": {
+    "en": "Metzora",
+    "es": "Metzorá",
+    "he": "מְצֹרָע"
+   },
+   "meaning": {
+    "es": "El afectado",
+    "en": "The afflicted one"
+   },
+   "summary": {
+    "es": "La purificación del metzorá, la tzaraat en las casas y otras leyes de pureza.",
+    "en": "The purification of the metzora, tzara'at in houses and other purity laws."
+   },
+   "verses": 90,
+   "haftara": "II Kings 7:3-20",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 14:1-14:12",
+     "verses": 12,
+     "es": "La purificación del metzorá.",
+     "en": "The purification of the metzora."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 14:13-14:20",
+     "verses": 8,
+     "es": "Las ofrendas de la purificación.",
+     "en": "The purification offerings."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 14:21-14:32",
+     "verses": 12,
+     "es": "Las ofrendas de quien no tiene medios.",
+     "en": "The offerings of someone without means."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 14:33-14:53",
+     "verses": 21,
+     "es": "La lesión en las paredes de una casa.",
+     "en": "Afflictions on the walls of a house."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 14:54-15:15",
+     "verses": 19,
+     "es": "Impurezas del cuerpo.",
+     "en": "Bodily impurities."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 15:16-15:28",
+     "verses": 13,
+     "es": "Más leyes de pureza del cuerpo.",
+     "en": "More laws of bodily purity."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 15:29-15:33",
+     "verses": 5,
+     "es": "Las ofrendas al purificarse.",
+     "en": "The offerings upon becoming pure."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-04-17",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-04-17",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Achrei Mot",
+   "slug": "achrei-mot",
+   "index": 29,
+   "book": "Leviticus",
+   "ref": "Leviticus 16:1-18:30",
+   "name": {
+    "en": "Achrei Mot",
+    "es": "Ajaréi Mot",
+    "he": "אַחֲרֵי מוֹת"
+   },
+   "meaning": {
+    "es": "Después de la muerte",
+    "en": "After the death"
+   },
+   "summary": {
+    "es": "El servicio de Iom Kipur en el Mishkán y leyes de santidad de la vida familiar.",
+    "en": "The Yom Kippur service in the Tabernacle and laws of holiness in family life."
+   },
+   "verses": 80,
+   "haftara": "Amos 9:7-15",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 16:1-16:17",
+     "verses": 17,
+     "es": "Iom Kipur: el cohen gadol entra al Lugar Santísimo.",
+     "en": "Yom Kippur: the high priest enters the Holy of Holies."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 16:18-16:24",
+     "verses": 7,
+     "es": "El chivo que se envía al desierto.",
+     "en": "The goat sent to the wilderness."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 16:25-16:34",
+     "verses": 10,
+     "es": "Iom Kipur, cada año, para siempre.",
+     "en": "Yom Kippur, every year, forever."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 17:1-17:7",
+     "verses": 7,
+     "es": "Las ofrendas solo en el Mishkán.",
+     "en": "Offerings only at the Mishkan."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 17:8-18:5",
+     "verses": 14,
+     "es": "No comer sangre; vivir por las leyes de Hashem.",
+     "en": "Not eating blood; living by Hashem's laws."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 18:6-18:21",
+     "verses": 16,
+     "es": "Relaciones prohibidas.",
+     "en": "Forbidden relationships."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 18:22-18:30",
+     "verses": 9,
+     "es": "Más relaciones prohibidas; la santidad de la tierra.",
+     "en": "More forbidden relationships; the holiness of the land."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-05-01",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-05-01",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Kedoshim",
+   "slug": "kedoshim",
+   "index": 30,
+   "book": "Leviticus",
+   "ref": "Leviticus 19:1-20:27",
+   "name": {
+    "en": "Kedoshim",
+    "es": "Kedoshim",
+    "he": "קְדֹשִׁים"
+   },
+   "meaning": {
+    "es": "Santos",
+    "en": "Holy"
+   },
+   "summary": {
+    "es": "\"Sean santos\": honrar a los padres, dejar para el pobre, no vengarse y \"amarás a tu prójimo como a vos mismo\".",
+    "en": "\"Be holy\": honoring parents, leaving for the poor, no revenge, and \"love your neighbor as yourself\"."
+   },
+   "verses": 64,
+   "haftara": "Ezekiel 22:1-19",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 19:1-19:14",
+     "verses": 14,
+     "es": "\"Sean santos\": respetar a los padres, Shabat, dejar para el pobre.",
+     "en": "\"Be holy\": honoring parents, Shabbat, leaving for the poor."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 19:15-19:22",
+     "verses": 8,
+     "es": "Justicia, no chismear y \"amá a tu prójimo como a vos mismo\".",
+     "en": "Justice, no gossip and \"love your neighbor as yourself\"."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 19:23-19:32",
+     "verses": 10,
+     "es": "Los frutos de los primeros años y respetar a los mayores.",
+     "en": "The fruit of the first years and respecting the elderly."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 19:33-19:37",
+     "verses": 5,
+     "es": "Amar al extranjero; balanzas justas.",
+     "en": "Loving the stranger; honest scales."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 20:1-20:7",
+     "verses": 7,
+     "es": "El culto a Mólej y la brujería.",
+     "en": "The worship of Molech and sorcery."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 20:8-20:22",
+     "verses": 15,
+     "es": "Castigos por relaciones prohibidas.",
+     "en": "Penalties for forbidden relationships."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 20:23-20:27",
+     "verses": 5,
+     "es": "Israel, separado para Hashem.",
+     "en": "Israel, set apart for Hashem."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-05-08",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-05-08",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Emor",
+   "slug": "emor",
+   "index": 31,
+   "book": "Leviticus",
+   "ref": "Leviticus 21:1-24:23",
+   "name": {
+    "en": "Emor",
+    "es": "Emor",
+    "he": "אֱמוֹר"
+   },
+   "meaning": {
+    "es": "Decí",
+    "en": "Speak"
+   },
+   "summary": {
+    "es": "Leyes de los cohanim, las fiestas del año y la cuenta del Omer.",
+    "en": "Laws of the priests, the festivals of the year and the counting of the Omer."
+   },
+   "verses": 124,
+   "haftara": "Ezekiel 44:15-31",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 21:1-21:15",
+     "verses": 15,
+     "es": "La santidad de los cohanim.",
+     "en": "The holiness of the priests."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 21:16-22:16",
+     "verses": 25,
+     "es": "Qué cohanim sirven y quién come de las ofrendas.",
+     "en": "Which priests serve and who eats from the offerings."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 22:17-22:33",
+     "verses": 17,
+     "es": "Ofrendas sin defecto; santificar el Nombre.",
+     "en": "Offerings without blemish; sanctifying Hashem's name."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 23:1-23:22",
+     "verses": 22,
+     "es": "Las fiestas: Shabat, Pésaj, el Omer y Shavuot.",
+     "en": "The festivals: Shabbat, Passover, the Omer and Shavuot."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 23:23-23:32",
+     "verses": 10,
+     "es": "Rosh Hashaná e Iom Kipur.",
+     "en": "Rosh Hashanah and Yom Kippur."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 23:33-23:44",
+     "verses": 12,
+     "es": "Sucot y Sheminí Atzéret.",
+     "en": "Sukkot and Shemini Atzeret."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 24:1-24:23",
+     "verses": 23,
+     "es": "La menorá, los panes de la mesa y el que maldijo.",
+     "en": "The menorah, the bread of the table and the blasphemer."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-05-15",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-05-15",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Behar",
+   "slug": "behar",
+   "index": 32,
+   "book": "Leviticus",
+   "ref": "Leviticus 25:1-26:2",
+   "name": {
+    "en": "Behar",
+    "es": "Behar",
+    "he": "בְּהַר"
+   },
+   "meaning": {
+    "es": "En el monte",
+    "en": "On the mountain"
+   },
+   "summary": {
+    "es": "La shemitá, el iovel y el cuidado del que pierde su tierra o su libertad.",
+    "en": "The sabbatical year, the jubilee and caring for those who lose their land or their freedom."
+   },
+   "verses": 57,
+   "haftara": "Jeremiah 32:6-27",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 25:1-25:13",
+     "verses": 13,
+     "es": "La shemitá y el iovel.",
+     "en": "The sabbatical and jubilee years."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 25:14-25:18",
+     "verses": 5,
+     "es": "No engañar al vender o comprar.",
+     "en": "Not cheating when buying or selling."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 25:19-25:24",
+     "verses": 6,
+     "es": "Confiar en la cosecha del año sabático.",
+     "en": "Trusting in the harvest of the sabbatical year."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 25:25-25:28",
+     "verses": 4,
+     "es": "Rescatar la tierra de un pariente pobre.",
+     "en": "Redeeming a poor relative's land."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 25:29-25:38",
+     "verses": 10,
+     "es": "Casas en ciudades amuralladas; prestar sin interés.",
+     "en": "Houses in walled cities; lending without interest."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 25:39-25:46",
+     "verses": 8,
+     "es": "Tratar con dignidad a quien se vende como siervo.",
+     "en": "Treating with dignity one who sells himself as a servant."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 25:47-26:2",
+     "verses": 11,
+     "es": "Rescatar a un hermano vendido a un extranjero.",
+     "en": "Redeeming a brother sold to a stranger."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-05-22",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-05-22",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Bechukotai",
+   "slug": "bechukotai",
+   "index": 33,
+   "book": "Leviticus",
+   "ref": "Leviticus 26:3-27:34",
+   "name": {
+    "en": "Bechukotai",
+    "es": "Bejukotai",
+    "he": "בְּחֻקֹּתַי"
+   },
+   "meaning": {
+    "es": "En Mis leyes",
+    "en": "In My statutes"
+   },
+   "summary": {
+    "es": "Las bendiciones por cumplir la Torá, las advertencias y las leyes de los votos; termina el libro de Vaikrá.",
+    "en": "The blessings for keeping the Torah, the warnings and the laws of vows; the book of Leviticus ends."
+   },
+   "verses": 78,
+   "haftara": "Jeremiah 16:19-17:14",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Leviticus 26:3-26:5",
+     "verses": 3,
+     "es": "\"Si andan en Mis leyes\": lluvia y cosecha.",
+     "en": "\"If you walk in My laws\": rain and harvest."
+    },
+    {
+     "n": 2,
+     "ref": "Leviticus 26:6-26:9",
+     "verses": 4,
+     "es": "Paz en la tierra.",
+     "en": "Peace in the land."
+    },
+    {
+     "n": 3,
+     "ref": "Leviticus 26:10-26:46",
+     "verses": 37,
+     "es": "La tojajá: las advertencias y la promesa de no abandonar.",
+     "en": "The tochachah: the warnings and the promise never to abandon."
+    },
+    {
+     "n": 4,
+     "ref": "Leviticus 27:1-27:15",
+     "verses": 15,
+     "es": "Promesas de donar el valor de una persona.",
+     "en": "Vows to donate a person's value."
+    },
+    {
+     "n": 5,
+     "ref": "Leviticus 27:16-27:21",
+     "verses": 6,
+     "es": "Consagrar un campo.",
+     "en": "Consecrating a field."
+    },
+    {
+     "n": 6,
+     "ref": "Leviticus 27:22-27:28",
+     "verses": 7,
+     "es": "Un campo comprado y los primogénitos.",
+     "en": "A purchased field and the firstborn."
+    },
+    {
+     "n": 7,
+     "ref": "Leviticus 27:29-27:34",
+     "verses": 6,
+     "es": "El diezmo del ganado. Fin de Vaikrá.",
+     "en": "The tithe of the herd. End of Leviticus."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-05-29",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-05-29",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Bamidbar",
+   "slug": "bamidbar",
+   "index": 34,
+   "book": "Numbers",
+   "ref": "Numbers 1:1-4:20",
+   "name": {
+    "en": "Bamidbar",
+    "es": "Bamidbar",
+    "he": "בְּמִדְבַּר"
+   },
+   "meaning": {
+    "es": "En el desierto",
+    "en": "In the wilderness"
+   },
+   "summary": {
+    "es": "El censo de las tribus, el orden del campamento alrededor del Mishkán y las tareas de los leviím.",
+    "en": "The census of the tribes, the camp's arrangement around the Tabernacle and the duties of the Levites."
+   },
+   "verses": 159,
+   "haftara": "Hosea 2:1-22",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 1:1-1:19",
+     "verses": 19,
+     "es": "El censo de Israel en el desierto.",
+     "en": "The census of Israel in the desert."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 1:20-1:54",
+     "verses": 35,
+     "es": "El censo, tribu por tribu.",
+     "en": "The census, tribe by tribe."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 2:1-2:34",
+     "verses": 34,
+     "es": "Cómo acampan las tribus alrededor del Mishkán.",
+     "en": "How the tribes camp around the Mishkan."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 3:1-3:13",
+     "verses": 13,
+     "es": "Los hijos de Aharón; los leviím en lugar de los primogénitos.",
+     "en": "Aaron's sons; the Levites in place of the firstborn."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 3:14-3:39",
+     "verses": 26,
+     "es": "El censo de los leviím y sus tareas.",
+     "en": "The census of the Levites and their tasks."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 3:40-3:51",
+     "verses": 12,
+     "es": "El rescate de los primogénitos.",
+     "en": "The redemption of the firstborn."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 4:1-4:20",
+     "verses": 20,
+     "es": "Las tareas de la familia de Kehat.",
+     "en": "The tasks of the family of Kohath."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-06-05",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-06-05",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Nasso",
+   "slug": "nasso",
+   "index": 35,
+   "book": "Numbers",
+   "ref": "Numbers 4:21-7:89",
+   "name": {
+    "en": "Nasso",
+    "es": "Nasó",
+    "he": "נָשׂא"
+   },
+   "meaning": {
+    "es": "Levantá",
+    "en": "Take a census"
+   },
+   "summary": {
+    "es": "Las tareas de las familias leviím, el nazir, la bendición sacerdotal y las ofrendas de los príncipes.",
+    "en": "The duties of the Levite families, the nazirite, the priestly blessing and the offerings of the princes."
+   },
+   "verses": 176,
+   "haftara": "Judges 13:2-25",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 4:21-4:37",
+     "verses": 17,
+     "es": "Las tareas de Guershón y Merarí.",
+     "en": "The tasks of Gershon and Merari."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 4:38-4:49",
+     "verses": 12,
+     "es": "El censo de los leviím en servicio.",
+     "en": "The census of the serving Levites."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 5:1-5:10",
+     "verses": 10,
+     "es": "Pureza del campamento y devolver lo robado.",
+     "en": "Purity of the camp and returning what was taken."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 5:11-6:27",
+     "verses": 48,
+     "es": "La sotá, el nazir y la bendición de los cohanim.",
+     "en": "The sotah, the nazirite and the priestly blessing."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 7:1-7:41",
+     "verses": 41,
+     "es": "Las ofrendas de los príncipes en la inauguración del Mishkán.",
+     "en": "The princes' offerings at the dedication of the Mishkan."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 7:42-7:71",
+     "verses": 30,
+     "es": "Las ofrendas de los príncipes, días seis a diez.",
+     "en": "The princes' offerings, days six to ten."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 7:72-7:89",
+     "verses": 18,
+     "es": "Las últimas ofrendas; Hashem le habla a Moshé desde el arca.",
+     "en": "The last offerings; Hashem speaks to Moses from the ark."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-06-19",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-06-12",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Beha'alotcha",
+   "slug": "behaalotcha",
+   "index": 36,
+   "book": "Numbers",
+   "ref": "Numbers 8:1-12:16",
+   "name": {
+    "en": "Beha'alotcha",
+    "es": "Behaalotejá",
+    "he": "בְּהַעֲלֹתְךָ"
+   },
+   "meaning": {
+    "es": "Cuando enciendas",
+    "en": "When you light"
+   },
+   "summary": {
+    "es": "El encendido de la Menorá, Pésaj Shení, el viaje desde el Sinaí y las quejas en el desierto.",
+    "en": "Lighting the Menorah, the second Passover, the journey from Sinai and the complaints in the desert."
+   },
+   "verses": 136,
+   "haftara": "Zechariah 2:14-4:7",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 8:1-8:14",
+     "verses": 14,
+     "es": "Aharón enciende la menorá; la purificación de los leviím.",
+     "en": "Aaron lights the menorah; the purification of the Levites."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 8:15-8:26",
+     "verses": 12,
+     "es": "Los leviím empiezan su servicio.",
+     "en": "The Levites begin their service."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 9:1-9:14",
+     "verses": 14,
+     "es": "Pésaj en el desierto y Pésaj Shení.",
+     "en": "Passover in the desert and Pesach Sheni."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 9:15-10:10",
+     "verses": 19,
+     "es": "La nube guía el campamento; las trompetas de plata.",
+     "en": "The cloud guides the camp; the silver trumpets."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 10:11-10:34",
+     "verses": 24,
+     "es": "Israel parte del Sinai.",
+     "en": "Israel sets out from Sinai."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 10:35-11:29",
+     "verses": 31,
+     "es": "\"Levántate, Hashem\"; las quejas y los setenta ancianos.",
+     "en": "\"Arise, Hashem\"; the complaints and the seventy elders."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 11:30-12:16",
+     "verses": 22,
+     "es": "Las codornices; Miriam habla de Moshé y Moshé ruega por ella.",
+     "en": "The quail; Miriam speaks against Moses and Moses prays for her."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-06-26",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-06-19",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Sh'lach",
+   "slug": "shlach",
+   "index": 37,
+   "book": "Numbers",
+   "ref": "Numbers 13:1-15:41",
+   "name": {
+    "en": "Sh'lach",
+    "es": "Shelaj Lejá",
+    "he": "שְׁלַח־לְךָ"
+   },
+   "meaning": {
+    "es": "Enviá",
+    "en": "Send"
+   },
+   "summary": {
+    "es": "Los doce espías exploran la tierra, el pueblo llora y se decreta vagar cuarenta años; el tzitzit.",
+    "en": "The twelve spies scout the land, the people weep and forty years of wandering are decreed; tzitzit."
+   },
+   "verses": 119,
+   "haftara": "Joshua 2:1-24",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 13:1-13:20",
+     "verses": 20,
+     "es": "Moshé envía doce exploradores a Canaán.",
+     "en": "Moses sends twelve scouts to Canaan."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 13:21-14:7",
+     "verses": 20,
+     "es": "Los exploradores vuelven con miedo; Iehoshúa y Kalev confían.",
+     "en": "The scouts return afraid; Joshua and Caleb trust."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 14:8-14:25",
+     "verses": 18,
+     "es": "Moshé ruega por el pueblo y Hashem perdona.",
+     "en": "Moses prays for the people and Hashem forgives."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 14:26-15:7",
+     "verses": 27,
+     "es": "Cuarenta años en el desierto; las ofrendas en la tierra.",
+     "en": "Forty years in the desert; offerings in the land."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 15:8-15:16",
+     "verses": 9,
+     "es": "Las ofrendas de vino y harina.",
+     "en": "The wine and flour offerings."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 15:17-15:26",
+     "verses": 10,
+     "es": "La jalá y la ofrenda por un error de todo el pueblo.",
+     "en": "Challah and the offering for an error by the whole people."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 15:27-15:41",
+     "verses": 15,
+     "es": "El que juntó leña en Shabat y el tzitzit.",
+     "en": "The wood-gatherer on Shabbat and tzitzit."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-03",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-06-26",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Korach",
+   "slug": "korach",
+   "index": 38,
+   "book": "Numbers",
+   "ref": "Numbers 16:1-18:32",
+   "name": {
+    "en": "Korach",
+    "es": "Kóraj",
+    "he": "קֹרַח"
+   },
+   "meaning": {
+    "es": "Kóraj",
+    "en": "Korah"
+   },
+   "summary": {
+    "es": "La rebelión de Kóraj contra Moshé y Aharón, el bastón que florece y los dones de los cohanim.",
+    "en": "Korah's rebellion against Moses and Aaron, the staff that blossoms and the gifts of the priests."
+   },
+   "verses": 95,
+   "haftara": "I Samuel 11:14-12:22",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 16:1-16:13",
+     "verses": 13,
+     "es": "Kóraj se rebela contra Moshé y Aharón.",
+     "en": "Korah rebels against Moses and Aaron."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 16:14-16:19",
+     "verses": 6,
+     "es": "Moshé propone una prueba con incienso.",
+     "en": "Moses proposes a test with incense."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 16:20-17:8",
+     "verses": 24,
+     "es": "La tierra se traga a Kóraj.",
+     "en": "The earth swallows Korah."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 17:9-17:15",
+     "verses": 7,
+     "es": "Aharón detiene la plaga con el incienso.",
+     "en": "Aaron stops the plague with incense."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 17:16-17:24",
+     "verses": 9,
+     "es": "La vara de Aharón florece.",
+     "en": "Aaron's staff blossoms."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 17:25-18:20",
+     "verses": 24,
+     "es": "Las tareas y los regalos de los cohanim.",
+     "en": "The duties and gifts of the priests."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 18:21-18:32",
+     "verses": 12,
+     "es": "El diezmo de los leviím.",
+     "en": "The Levites' tithe."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-10",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-03",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Chukat",
+   "slug": "chukat",
+   "index": 39,
+   "book": "Numbers",
+   "ref": "Numbers 19:1-22:1",
+   "name": {
+    "en": "Chukat",
+    "es": "Jukat",
+    "he": "חֻקַּת"
+   },
+   "meaning": {
+    "es": "Ley",
+    "en": "Statute"
+   },
+   "summary": {
+    "es": "La vaca roja, la muerte de Miriam y Aharón, el agua de la roca y la serpiente de cobre.",
+    "en": "The red heifer, the deaths of Miriam and Aaron, water from the rock and the copper serpent."
+   },
+   "verses": 87,
+   "haftara": "Judges 11:1-33",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 19:1-19:17",
+     "verses": 17,
+     "es": "La pará adumá, la vaca roja.",
+     "en": "The parah adumah, the red heifer."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 19:18-20:6",
+     "verses": 11,
+     "es": "La purificación; muere Miriam y falta el agua.",
+     "en": "The purification; Miriam dies and there is no water."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 20:7-20:13",
+     "verses": 7,
+     "es": "Moshé golpea la roca.",
+     "en": "Moses strikes the rock."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 20:14-20:21",
+     "verses": 8,
+     "es": "Edom no deja pasar a Israel.",
+     "en": "Edom refuses to let Israel pass."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 20:22-21:9",
+     "verses": 17,
+     "es": "Muere Aharón; las serpientes y la serpiente de cobre.",
+     "en": "Aaron dies; the serpents and the copper serpent."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 21:10-21:20",
+     "verses": 11,
+     "es": "El viaje y el canto del pozo.",
+     "en": "The journey and the song of the well."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 21:21-22:1",
+     "verses": 16,
+     "es": "Israel vence a Sijón y a Og.",
+     "en": "Israel defeats Sihon and Og."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-17",
+      "with": [
+       "Balak"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-10",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Balak",
+   "slug": "balak",
+   "index": 40,
+   "book": "Numbers",
+   "ref": "Numbers 22:2-25:9",
+   "name": {
+    "en": "Balak",
+    "es": "Balak",
+    "he": "בָּלָק"
+   },
+   "meaning": {
+    "es": "Balak",
+    "en": "Balak"
+   },
+   "summary": {
+    "es": "Balak contrata a Bilam para maldecir a Israel, pero de su boca salen bendiciones: \"qué buenas son tus tiendas, Yaakov\".",
+    "en": "Balak hires Balaam to curse Israel, but blessings come out instead: \"how goodly are your tents, O Jacob\"."
+   },
+   "verses": 104,
+   "haftara": "Micah 5:6-6:8",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 22:2-22:12",
+     "verses": 11,
+     "es": "Balak llama a Bilam para maldecir a Israel.",
+     "en": "Balak calls Balaam to curse Israel."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 22:13-22:20",
+     "verses": 8,
+     "es": "Bilam espera la respuesta de Hashem.",
+     "en": "Balaam waits for Hashem's answer."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 22:21-22:38",
+     "verses": 18,
+     "es": "La burra de Bilam ve al ángel.",
+     "en": "Balaam's donkey sees the angel."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 22:39-23:12",
+     "verses": 15,
+     "es": "Bilam quiere maldecir y bendice.",
+     "en": "Balaam means to curse and blesses instead."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 23:13-23:26",
+     "verses": 14,
+     "es": "Segundo intento: otra bendición.",
+     "en": "Second attempt: another blessing."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 23:27-24:13",
+     "verses": 17,
+     "es": "\"Qué buenas son tus carpas, Yaakov\".",
+     "en": "\"How good are your tents, Jacob\"."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 24:14-25:9",
+     "verses": 21,
+     "es": "La última profecía de Bilam; el pecado de Peor.",
+     "en": "Balaam's last prophecy; the sin at Peor."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-17",
+      "with": [
+       "Chukat"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-17",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Pinchas",
+   "slug": "pinchas",
+   "index": 41,
+   "book": "Numbers",
+   "ref": "Numbers 25:10-30:1",
+   "name": {
+    "en": "Pinchas",
+    "es": "Pinjás",
+    "he": "פִּינְחָס"
+   },
+   "meaning": {
+    "es": "Pinjás",
+    "en": "Phinehas"
+   },
+   "summary": {
+    "es": "El pacto de paz con Pinjás, el nuevo censo, las hijas de Tzelofjad, Iehoshúa como sucesor y los korbanot de las fiestas.",
+    "en": "Phinehas' covenant of peace, the new census, the daughters of Zelophehad, Joshua as successor and the festival offerings."
+   },
+   "verses": 169,
+   "haftara": "I Kings 18:46-19:21",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 25:10-26:4",
+     "verses": 14,
+     "es": "Pinjás recibe el pacto de paz.",
+     "en": "Pinchas receives the covenant of peace."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 26:5-26:51",
+     "verses": 47,
+     "es": "El nuevo censo de las tribus.",
+     "en": "The new census of the tribes."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 26:52-27:5",
+     "verses": 19,
+     "es": "El reparto de la tierra; las hijas de Tzelofjad.",
+     "en": "Dividing the land; the daughters of Zelophehad."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 27:6-27:23",
+     "verses": 18,
+     "es": "Las hijas de Tzelofjad heredan; Iehoshúa, sucesor de Moshé.",
+     "en": "The daughters of Zelophehad inherit; Joshua succeeds Moses."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 28:1-28:15",
+     "verses": 15,
+     "es": "Las ofrendas diarias, de Shabat y de Rosh Jodesh.",
+     "en": "The daily, Shabbat and new-month offerings."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 28:16-29:11",
+     "verses": 27,
+     "es": "Las ofrendas de Pésaj, Shavuot, Rosh Hashaná e Iom Kipur.",
+     "en": "The offerings of Passover, Shavuot, Rosh Hashanah and Yom Kippur."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 29:12-30:1",
+     "verses": 29,
+     "es": "Las ofrendas de Sucot y Sheminí Atzéret.",
+     "en": "The offerings of Sukkot and Shemini Atzeret."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-24",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-24",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Matot",
+   "slug": "matot",
+   "index": 42,
+   "book": "Numbers",
+   "ref": "Numbers 30:2-32:42",
+   "name": {
+    "en": "Matot",
+    "es": "Matot",
+    "he": "מַטּוֹת"
+   },
+   "meaning": {
+    "es": "Tribus",
+    "en": "Tribes"
+   },
+   "summary": {
+    "es": "Las leyes de los votos, la guerra con Midián y las tribus que se quedan al este del Jordán.",
+    "en": "The laws of vows, the war with Midian and the tribes that settle east of the Jordan."
+   },
+   "verses": 112,
+   "haftara": "Jeremiah 1:1-2:3",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 30:2-30:17",
+     "verses": 16,
+     "es": "Las promesas y los votos.",
+     "en": "Vows and oaths."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 31:1-31:12",
+     "verses": 12,
+     "es": "La guerra contra Midián.",
+     "en": "The war against Midian."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 31:13-31:24",
+     "verses": 12,
+     "es": "Purificarse después de la guerra.",
+     "en": "Purification after the war."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 31:25-31:41",
+     "verses": 17,
+     "es": "El reparto del botín.",
+     "en": "Dividing the spoils."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 31:42-31:54",
+     "verses": 13,
+     "es": "La ofrenda de los oficiales.",
+     "en": "The officers' offering."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 32:1-32:19",
+     "verses": 19,
+     "es": "Reuvén y Gad piden quedarse del otro lado del Iardén.",
+     "en": "Reuben and Gad ask to stay across the Jordan."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 32:20-32:42",
+     "verses": 23,
+     "es": "El acuerdo: lucharán junto a sus hermanos.",
+     "en": "The agreement: they will fight alongside their brothers."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-31",
+      "with": [
+       "Masei"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-31",
+      "with": [
+       "Masei"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "Masei",
+   "slug": "masei",
+   "index": 43,
+   "book": "Numbers",
+   "ref": "Numbers 33:1-36:13",
+   "name": {
+    "en": "Masei",
+    "es": "Masei",
+    "he": "מַסְעֵי"
+   },
+   "meaning": {
+    "es": "Viajes",
+    "en": "Journeys"
+   },
+   "summary": {
+    "es": "Las cuarenta y dos etapas del desierto, las fronteras de la tierra y las ciudades de refugio; termina el libro de Bamidbar.",
+    "en": "The forty-two stages of the journey, the borders of the land and the cities of refuge; the book of Numbers ends."
+   },
+   "verses": 132,
+   "haftara": "Jeremiah 2:4-28, 3:4",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Numbers 33:1-33:10",
+     "verses": 10,
+     "es": "Las etapas del viaje desde Egipto.",
+     "en": "The stages of the journey from Egypt."
+    },
+    {
+     "n": 2,
+     "ref": "Numbers 33:11-33:49",
+     "verses": 39,
+     "es": "Todas las paradas hasta Moav.",
+     "en": "Every stop up to Moab."
+    },
+    {
+     "n": 3,
+     "ref": "Numbers 33:50-34:15",
+     "verses": 22,
+     "es": "Las fronteras de la tierra.",
+     "en": "The borders of the land."
+    },
+    {
+     "n": 4,
+     "ref": "Numbers 34:16-34:29",
+     "verses": 14,
+     "es": "Los jefes que van a repartir la tierra.",
+     "en": "The leaders who will divide the land."
+    },
+    {
+     "n": 5,
+     "ref": "Numbers 35:1-35:8",
+     "verses": 8,
+     "es": "Las ciudades de los leviím.",
+     "en": "The cities of the Levites."
+    },
+    {
+     "n": 6,
+     "ref": "Numbers 35:9-35:34",
+     "verses": 26,
+     "es": "Las ciudades de refugio.",
+     "en": "The cities of refuge."
+    },
+    {
+     "n": 7,
+     "ref": "Numbers 36:1-36:13",
+     "verses": 13,
+     "es": "Las herencias quedan en cada tribu. Fin de Bamidbar.",
+     "en": "Inheritances stay within each tribe. End of Numbers."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-07-31",
+      "with": [
+       "Matot"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-07-31",
+      "with": [
+       "Matot"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "Devarim",
+   "slug": "devarim",
+   "index": 44,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 1:1-3:22",
+   "name": {
+    "en": "Devarim",
+    "es": "Devarim",
+    "he": "דְּבָרִים"
+   },
+   "meaning": {
+    "es": "Palabras",
+    "en": "Words"
+   },
+   "summary": {
+    "es": "Moshé empieza su último discurso y repasa los cuarenta años en el desierto.",
+    "en": "Moses begins his final address and reviews the forty years in the desert."
+   },
+   "verses": 105,
+   "haftara": "Isaiah 1:1-27",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 1:1-1:10",
+     "verses": 10,
+     "es": "Moshé empieza su último discurso a Israel.",
+     "en": "Moses begins his final address to Israel."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 1:11-1:21",
+     "verses": 11,
+     "es": "Moshé recuerda cómo nombró jueces.",
+     "en": "Moses recalls how he appointed judges."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 1:22-1:38",
+     "verses": 17,
+     "es": "Moshé recuerda a los exploradores.",
+     "en": "Moses recalls the scouts."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 1:39-2:1",
+     "verses": 9,
+     "es": "La generación del desierto no entra a la tierra.",
+     "en": "The desert generation does not enter the land."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 2:2-2:30",
+     "verses": 29,
+     "es": "Pasar junto a Edom, Moav y Amón.",
+     "en": "Passing by Edom, Moab and Ammon."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 2:31-3:14",
+     "verses": 21,
+     "es": "Las victorias sobre Sijón y Og.",
+     "en": "The victories over Sihon and Og."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 3:15-3:22",
+     "verses": 8,
+     "es": "La tierra al este del Iardén y el ánimo a Iehoshúa.",
+     "en": "The land east of the Jordan and encouragement for Joshua."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-08-07",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-08-07",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vaetchanan",
+   "slug": "vaetchanan",
+   "index": 45,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 3:23-7:11",
+   "name": {
+    "en": "Vaetchanan",
+    "es": "Vaetjanán",
+    "he": "וָאֶתְחַנַּן"
+   },
+   "meaning": {
+    "es": "Y rogué",
+    "en": "And I pleaded"
+   },
+   "summary": {
+    "es": "Moshé ruega entrar a la tierra, repite los Diez Mandamientos y enseña el Shemá Israel.",
+    "en": "Moses pleads to enter the land, repeats the Ten Commandments and teaches the Shema."
+   },
+   "verses": 122,
+   "haftara": "Isaiah 40:1-26",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 3:23-4:4",
+     "verses": 11,
+     "es": "Moshé ruega entrar a la tierra.",
+     "en": "Moses pleads to enter the land."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 4:5-4:40",
+     "verses": 36,
+     "es": "No agregar ni quitar; el recuerdo del Sinai.",
+     "en": "Neither add nor subtract; remembering Sinai."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 4:41-4:49",
+     "verses": 9,
+     "es": "Las ciudades de refugio al este del Iardén.",
+     "en": "The cities of refuge east of the Jordan."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 5:1-5:18",
+     "verses": 18,
+     "es": "Moshé repite los Diez Mandamientos.",
+     "en": "Moses repeats the Ten Commandments."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 5:19-6:3",
+     "verses": 15,
+     "es": "El pueblo le pide a Moshé que hable por ellos.",
+     "en": "The people ask Moses to speak for them."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 6:4-6:25",
+     "verses": 22,
+     "es": "Shemá Israel.",
+     "en": "Shema Yisrael."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 7:1-7:11",
+     "verses": 11,
+     "es": "Un pueblo elegido por amor.",
+     "en": "A people chosen out of love."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-08-14",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-08-14",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Eikev",
+   "slug": "eikev",
+   "index": 46,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 7:12-11:25",
+   "name": {
+    "en": "Eikev",
+    "es": "Ékev",
+    "he": "עֵקֶב"
+   },
+   "meaning": {
+    "es": "Porque",
+    "en": "Because"
+   },
+   "summary": {
+    "es": "Lo que trae cumplir las mitzvot, el recuerdo del maná y del becerro de oro, y el segundo párrafo del Shemá.",
+    "en": "What keeping the mitzvot brings, memories of the manna and the golden calf, and the second paragraph of the Shema."
+   },
+   "verses": 111,
+   "haftara": "Isaiah 49:14-51:3",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 7:12-8:10",
+     "verses": 25,
+     "es": "Si cumplen: bendiciones; la lección del maná.",
+     "en": "If you keep them: blessings; the lesson of the manna."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 8:11-9:3",
+     "verses": 13,
+     "es": "No olvidar a Hashem cuando todo va bien.",
+     "en": "Not forgetting Hashem when all is well."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 9:4-9:29",
+     "verses": 26,
+     "es": "Moshé recuerda el becerro de oro.",
+     "en": "Moses recalls the golden calf."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 10:1-10:11",
+     "verses": 11,
+     "es": "Las segundas tablas.",
+     "en": "The second tablets."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 10:12-11:9",
+     "verses": 20,
+     "es": "\"¿Qué te pide Hashem?\" Amar al extranjero.",
+     "en": "\"What does Hashem ask of you?\" Loving the stranger."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 11:10-11:21",
+     "verses": 12,
+     "es": "La tierra que depende de la lluvia; el segundo párrafo del Shemá.",
+     "en": "A land that depends on rain; the second paragraph of the Shema."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 11:22-11:25",
+     "verses": 4,
+     "es": "La promesa de la tierra.",
+     "en": "The promise of the land."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-08-21",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-08-21",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Re'eh",
+   "slug": "reeh",
+   "index": 47,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 11:26-16:17",
+   "name": {
+    "en": "Re'eh",
+    "es": "Reé",
+    "he": "רְאֵה"
+   },
+   "meaning": {
+    "es": "Mirá",
+    "en": "See"
+   },
+   "summary": {
+    "es": "La bendición y la maldición, el lugar que Hashem elegirá, la tzedaká y las tres fiestas de peregrinación.",
+    "en": "The blessing and the curse, the place Hashem will choose, charity and the three pilgrimage festivals."
+   },
+   "verses": 126,
+   "haftara": "Isaiah 54:11-55:5",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 11:26-12:10",
+     "verses": 17,
+     "es": "Bendición y maldición; el lugar que Hashem elija.",
+     "en": "Blessing and curse; the place Hashem will choose."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 12:11-12:28",
+     "verses": 18,
+     "es": "Las ofrendas en el lugar elegido; comer carne.",
+     "en": "Offerings at the chosen place; eating meat."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 12:29-13:19",
+     "verses": 22,
+     "es": "El falso profeta y la ciudad descarriada.",
+     "en": "The false prophet and the city led astray."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 14:1-14:21",
+     "verses": 21,
+     "es": "Hijos de Hashem; los animales kasher.",
+     "en": "Children of Hashem; kosher animals."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 14:22-14:29",
+     "verses": 8,
+     "es": "El diezmo.",
+     "en": "The tithe."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 15:1-15:18",
+     "verses": 18,
+     "es": "La shemitá de las deudas y abrir la mano al pobre.",
+     "en": "Releasing debts in the sabbatical year and opening your hand to the poor."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 15:19-16:17",
+     "verses": 22,
+     "es": "Los primogénitos y las tres fiestas.",
+     "en": "The firstborn and the three festivals."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-08-28",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-08-28",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Shoftim",
+   "slug": "shoftim",
+   "index": 48,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 16:18-21:9",
+   "name": {
+    "en": "Shoftim",
+    "es": "Shoftim",
+    "he": "שׁוֹפְטִים"
+   },
+   "meaning": {
+    "es": "Jueces",
+    "en": "Judges"
+   },
+   "summary": {
+    "es": "Jueces y justicia (\"justicia, justicia perseguirás\"), el rey, el profeta, las ciudades de refugio y las leyes de la guerra.",
+    "en": "Judges and justice (\"justice, justice you shall pursue\"), the king, the prophet, the cities of refuge and the laws of war."
+   },
+   "verses": 97,
+   "haftara": "Isaiah 51:12-52:12",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 16:18-17:13",
+     "verses": 18,
+     "es": "Jueces justos: \"justicia, justicia perseguirás\".",
+     "en": "Fair judges: \"justice, justice you shall pursue\"."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 17:14-17:20",
+     "verses": 7,
+     "es": "El rey y su sefer Torá.",
+     "en": "The king and his Torah scroll."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 18:1-18:5",
+     "verses": 5,
+     "es": "Lo que les corresponde a los cohanim.",
+     "en": "What belongs to the priests."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 18:6-18:13",
+     "verses": 8,
+     "es": "El servicio de los leviím; no consultar adivinos.",
+     "en": "The Levites' service; not consulting diviners."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 18:14-19:13",
+     "verses": 22,
+     "es": "El verdadero profeta y las ciudades de refugio.",
+     "en": "The true prophet and the cities of refuge."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 19:14-20:9",
+     "verses": 17,
+     "es": "Los límites, los testigos y prepararse para la guerra.",
+     "en": "Boundaries, witnesses and preparing for war."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 20:10-21:9",
+     "verses": 20,
+     "es": "Ofrecer paz; no destruir árboles frutales; la eglá arufá.",
+     "en": "Offering peace; not destroying fruit trees; the eglah arufah."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-09-04",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-09-04",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Ki Teitzei",
+   "slug": "ki-teitzei",
+   "index": 49,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 21:10-25:19",
+   "name": {
+    "en": "Ki Teitzei",
+    "es": "Ki Tetzé",
+    "he": "כִּי־תֵצֵא"
+   },
+   "meaning": {
+    "es": "Cuando salgas",
+    "en": "When you go out"
+   },
+   "summary": {
+    "es": "La parashá con más mitzvot: la familia, los animales, los trabajadores, la honestidad en los negocios y recordar a Amalek.",
+    "en": "The parasha with the most mitzvot: family, animals, workers, honest business and remembering Amalek."
+   },
+   "verses": 110,
+   "haftara": "Isaiah 54:1-10",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 21:10-21:21",
+     "verses": 12,
+     "es": "La cautiva, el primogénito y el hijo rebelde.",
+     "en": "The captive woman, the firstborn and the rebellious son."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 21:22-22:7",
+     "verses": 9,
+     "es": "Devolver lo perdido; espantar a la madre del nido.",
+     "en": "Returning lost objects; sending away the mother bird."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 22:8-23:7",
+     "verses": 29,
+     "es": "Una baranda en el techo y otras leyes.",
+     "en": "A railing on the roof and other laws."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 23:8-23:24",
+     "verses": 17,
+     "es": "La pureza del campamento y cumplir las promesas.",
+     "en": "The purity of the camp and keeping vows."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 23:25-24:4",
+     "verses": 6,
+     "es": "Comer en el campo del vecino; el divorcio.",
+     "en": "Eating in a neighbor's field; divorce."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 24:5-24:13",
+     "verses": 9,
+     "es": "El recién casado y los préstamos.",
+     "en": "The newlywed and loans."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 24:14-25:19",
+     "verses": 28,
+     "es": "Pagar a tiempo, dejar para el pobre; recordar a Amalek.",
+     "en": "Paying on time, leaving for the poor; remembering Amalek."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-09-11",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-09-11",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Ki Tavo",
+   "slug": "ki-tavo",
+   "index": 50,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 26:1-29:8",
+   "name": {
+    "en": "Ki Tavo",
+    "es": "Ki Tavó",
+    "he": "כִּי־תָבוֹא"
+   },
+   "meaning": {
+    "es": "Cuando llegues",
+    "en": "When you enter"
+   },
+   "summary": {
+    "es": "Los primeros frutos (bikurim), los diezmos y las bendiciones y advertencias en los montes Guerizim y Eval.",
+    "en": "The first fruits, the tithes, and the blessings and warnings on Mounts Gerizim and Ebal."
+   },
+   "verses": 122,
+   "haftara": "Isaiah 60:1-22",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 26:1-26:11",
+     "verses": 11,
+     "es": "Las primicias.",
+     "en": "The first fruits."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 26:12-26:15",
+     "verses": 4,
+     "es": "La declaración del diezmo.",
+     "en": "The declaration of the tithe."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 26:16-26:19",
+     "verses": 4,
+     "es": "Israel y Hashem se eligen.",
+     "en": "Israel and Hashem choose each other."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 27:1-27:10",
+     "verses": 10,
+     "es": "Escribir la Torá en piedras al cruzar el Iardén.",
+     "en": "Writing the Torah on stones after crossing the Jordan."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 27:11-28:6",
+     "verses": 22,
+     "es": "Las bendiciones y maldiciones en los montes Guerizim y Eival.",
+     "en": "The blessings and curses on Mounts Gerizim and Ebal."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 28:7-28:69",
+     "verses": 63,
+     "es": "Bendiciones y la tojajá.",
+     "en": "Blessings and the tochachah."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 29:1-29:8",
+     "verses": 8,
+     "es": "\"Ustedes vieron todo lo que Hashem hizo\".",
+     "en": "\"You have seen all that Hashem did\"."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-09-18",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-09-18",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Nitzavim",
+   "slug": "nitzavim",
+   "index": 51,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 29:9-30:20",
+   "name": {
+    "en": "Nitzavim",
+    "es": "Nitzavim",
+    "he": "נִצָּבִים"
+   },
+   "meaning": {
+    "es": "Están parados",
+    "en": "Standing"
+   },
+   "summary": {
+    "es": "Todo el pueblo entra al pacto, la teshuvá está cerca (\"no está en el cielo\") y la elección de la vida.",
+    "en": "The whole people enters the covenant, teshuvah is near (\"it is not in heaven\") and the choice of life."
+   },
+   "verses": 40,
+   "haftara": "Isaiah 61:10-63:9",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 29:9-29:11",
+     "verses": 3,
+     "es": "\"Están hoy todos de pie\".",
+     "en": "\"You stand here today, all of you\"."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 29:12-29:14",
+     "verses": 3,
+     "es": "El pacto con los presentes y los que vendrán.",
+     "en": "The covenant with those present and those yet to come."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 29:15-29:28",
+     "verses": 14,
+     "es": "Advertencia contra la idolatría.",
+     "en": "A warning against idolatry."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 30:1-30:6",
+     "verses": 6,
+     "es": "La teshuvá y el regreso.",
+     "en": "Teshuvah and the return."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 30:7-30:10",
+     "verses": 4,
+     "es": "Volver a Hashem con todo el corazón.",
+     "en": "Returning to Hashem with all your heart."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 30:11-30:14",
+     "verses": 4,
+     "es": "\"No está en el cielo\": la Torá está cerca.",
+     "en": "\"It is not in heaven\": the Torah is close."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 30:15-30:20",
+     "verses": 6,
+     "es": "\"Elegí la vida\".",
+     "en": "\"Choose life\"."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-09-25",
+      "with": [
+       "Vayeilech"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-09-25",
+      "with": [
+       "Vayeilech"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vayeilech",
+   "slug": "vayeilech",
+   "index": 52,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 31:1-30",
+   "name": {
+    "en": "Vayeilech",
+    "es": "Vaiélej",
+    "he": "וַיֵּלֶךְ"
+   },
+   "meaning": {
+    "es": "Y fue",
+    "en": "And he went"
+   },
+   "summary": {
+    "es": "Moshé, de ciento veinte años, nombra a Iehoshúa, ordena el hakhel y escribe la Torá.",
+    "en": "Moses, at one hundred and twenty, appoints Joshua, commands the hakhel gathering and writes the Torah."
+   },
+   "verses": 30,
+   "haftara": "Isaiah 55:6-56:8",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 31:1-31:3",
+     "verses": 3,
+     "es": "Moshé, a los ciento veinte años, se despide.",
+     "en": "Moses, at a hundred and twenty, says goodbye."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 31:4-31:6",
+     "verses": 3,
+     "es": "\"Sean fuertes y valientes\".",
+     "en": "\"Be strong and courageous\"."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 31:7-31:9",
+     "verses": 3,
+     "es": "Moshé le pasa el liderazgo a Iehoshúa.",
+     "en": "Moses hands leadership to Joshua."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 31:10-31:13",
+     "verses": 4,
+     "es": "Hakhel: leer la Torá a todo el pueblo.",
+     "en": "Hakhel: reading the Torah to the whole people."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 31:14-31:19",
+     "verses": 6,
+     "es": "Escribir el cántico como testimonio.",
+     "en": "Writing the song as a witness."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 31:20-31:24",
+     "verses": 5,
+     "es": "Moshé termina de escribir la Torá.",
+     "en": "Moses finishes writing the Torah."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 31:25-31:30",
+     "verses": 6,
+     "es": "La Torá junto al arca.",
+     "en": "The Torah beside the ark."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-09-25",
+      "with": [
+       "Nitzavim"
+      ]
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-09-25",
+      "with": [
+       "Nitzavim"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "key": "Ha'azinu",
+   "slug": "haazinu",
+   "index": 53,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 32:1-52",
+   "name": {
+    "en": "Ha'azinu",
+    "es": "Haazinu",
+    "he": "הַאֲזִינוּ"
+   },
+   "meaning": {
+    "es": "Escuchen",
+    "en": "Listen"
+   },
+   "summary": {
+    "es": "El canto de Moshé, que llama al cielo y a la tierra como testigos, y la orden de subir al monte Nebo.",
+    "en": "The song of Moses, calling heaven and earth as witnesses, and the command to climb Mount Nebo."
+   },
+   "verses": 52,
+   "haftara": "II Samuel 22:1-51",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 32:1-32:6",
+     "verses": 6,
+     "es": "\"Escuchen, cielos\": el cántico de Haazinu.",
+     "en": "\"Listen, heavens\": the song of Haazinu."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 32:7-32:12",
+     "verses": 6,
+     "es": "\"Preguntale a tu padre\": la historia de Israel.",
+     "en": "\"Ask your father\": the story of Israel."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 32:13-32:18",
+     "verses": 6,
+     "es": "La abundancia y el olvido.",
+     "en": "Abundance and forgetting."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 32:19-32:28",
+     "verses": 10,
+     "es": "Hashem esconde Su rostro.",
+     "en": "Hashem hides His face."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 32:29-32:39",
+     "verses": 11,
+     "es": "\"Si fueran sabios\".",
+     "en": "\"If they were wise\"."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 32:40-32:43",
+     "verses": 4,
+     "es": "Hashem hará justicia por Su pueblo.",
+     "en": "Hashem will bring justice for His people."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 32:44-32:52",
+     "verses": 9,
+     "es": "Moshé sube al monte Nebo para ver la tierra.",
+     "en": "Moses goes up Mount Nebo to see the land."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-10-09",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-10-09",
+      "with": []
+     }
+    ]
+   }
+  },
+  {
+   "key": "Vezot Haberakhah",
+   "slug": "vezot-haberakhah",
+   "index": 54,
+   "book": "Deuteronomy",
+   "ref": "Deuteronomy 33:1-34:12",
+   "name": {
+    "en": "Vezot Haberakhah",
+    "es": "Vezot Habrajá",
+    "he": "וְזֹאת הַבְּרָכָה"
+   },
+   "meaning": {
+    "es": "Y esta es la bendición",
+    "en": "And this is the blessing"
+   },
+   "summary": {
+    "es": "Moshé bendice a cada tribu y muere en el monte Nebo. Se lee en Simjat Torá, cuando terminamos la Torá y volvemos a empezar.",
+    "en": "Moses blesses each tribe and dies on Mount Nebo. It is read on Simchat Torah, when we finish the Torah and begin again."
+   },
+   "verses": 41,
+   "haftara": "Joshua 1:1-18",
+   "aliyot": [
+    {
+     "n": 1,
+     "ref": "Deuteronomy 33:1-33:7",
+     "verses": 7,
+     "es": "Vezot Habrajá: Moshé bendice a las tribus.",
+     "en": "Vezot Haberakhah: Moses blesses the tribes."
+    },
+    {
+     "n": 2,
+     "ref": "Deuteronomy 33:8-33:12",
+     "verses": 5,
+     "es": "La bendición de Leví y Binyamín.",
+     "en": "The blessing of Levi and Benjamin."
+    },
+    {
+     "n": 3,
+     "ref": "Deuteronomy 33:13-33:17",
+     "verses": 5,
+     "es": "La bendición de Yosef.",
+     "en": "The blessing of Joseph."
+    },
+    {
+     "n": 4,
+     "ref": "Deuteronomy 33:18-33:21",
+     "verses": 4,
+     "es": "La bendición de Zevulún, Isajar y Gad.",
+     "en": "The blessing of Zebulun, Issachar and Gad."
+    },
+    {
+     "n": 5,
+     "ref": "Deuteronomy 33:22-33:26",
+     "verses": 5,
+     "es": "La bendición de Dan, Naftalí y Asher.",
+     "en": "The blessing of Dan, Naphtali and Asher."
+    },
+    {
+     "n": 6,
+     "ref": "Deuteronomy 33:27-33:29",
+     "verses": 3,
+     "es": "\"Feliz de vos, Israel\".",
+     "en": "\"Happy are you, Israel\"."
+    },
+    {
+     "n": 7,
+     "ref": "Deuteronomy 34:1-34:12",
+     "verses": 12,
+     "es": "Muere Moshé. Fin de la Torá, y vuelta a empezar.",
+     "en": "Moses dies. The end of the Torah, and we begin again."
+    }
+   ],
+   "dates": {
+    "diaspora": [
+     {
+      "date": "2027-10-24",
+      "with": []
+     }
+    ],
+    "israel": [
+     {
+      "date": "2027-10-23",
+      "with": []
+     }
+    ]
+   }
+  }
+ ]
+}

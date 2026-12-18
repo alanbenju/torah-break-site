@@ -9,6 +9,7 @@ Landing (`/`, `/en/`, `/he/`), privacidad, términos y borrado de cuenta. Se pub
 ## Cómo editar la landing
 - La fuente es `src/landing.html` (textos en `T`, en los 3 idiomas). **No** edites `index.html`, `en/` ni `he/`: se generan.
 - Después de cada cambio: `node scripts/build.mjs`. Hornea los textos en el HTML (SEO y motores de IA que no ejecutan JS) y arma por idioma title, description, canonical, hreflang, Open Graph y JSON-LD (Organization, MobileApplication, FAQPage).
+- Páginas de parashá (SEO): `scripts/build.mjs` también genera `/parasha/<slug>/` (ES), `/en/parsha/<slug>/` (EN), los índices `/parasha/` y `/en/parsha/` y el `sitemap.xml`, desde `src/parashot.json`. Ese JSON (aliot, pesukim, fechas de lectura) se regenera con `cd scripts/parashot && npm install && node data.mjs <ruta a torah-break>`: toma los resúmenes de `src/parashot-text.json` y el contexto de cada aliá del repo de la app. Las fechas cubren ~14 meses; el navegador muestra siempre la próxima, pero hay que regenerar al menos una vez por año.
 - Imágenes para compartir (`og/*.png`) e íconos PNG: `node scripts/og.mjs` (Playwright).
 
 ## Analytics
