@@ -6,6 +6,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildParashot } from './parashot-pages.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://torahtime.app';
@@ -47,10 +48,10 @@ const price = (s) => s.replace(/[^\d.,]/g, '').replace(',', '.');
 function jsonLd(lang) {
   const d = T[lang]; const m = META[lang]; const url = SITE + PATHS[lang];
   const graph = [
-    { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'TorahTime', url: `${SITE}/`, logo: `${SITE}/icon-512.png`, email: 'hola@torahtime.app' },
-    { '@type': 'WebSite', '@id': `${SITE}/#web`, name: 'TorahTime', url: `${SITE}/`, inLanguage: ['es', 'en', 'he'], publisher: { '@id': `${SITE}/#org` } },
+    { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'TorahTime', alternateName: ['Torah Time', 'TorahTime app'], url: `${SITE}/`, logo: `${SITE}/icon-512.png`, email: 'hola@torahtime.app' },
+    { '@type': 'WebSite', '@id': `${SITE}/#web`, name: 'TorahTime', alternateName: 'Torah Time', url: `${SITE}/`, inLanguage: ['es', 'en', 'he'], publisher: { '@id': `${SITE}/#org` } },
     {
-      '@type': 'MobileApplication', '@id': `${SITE}/#app`, name: 'TorahTime', url, description: m.description,
+      '@type': 'MobileApplication', '@id': `${SITE}/#app`, name: 'TorahTime', alternateName: 'Torah Time', url, description: m.description,
       operatingSystem: 'iOS, Android', applicationCategory: 'LifestyleApplication', inLanguage: ['es', 'en', 'he'],
       image: `${SITE}/og/${lang}.png`, publisher: { '@id': `${SITE}/#org` },
       offers: [
@@ -124,6 +125,7 @@ function bake(lang) {
   markup = markup.replace(/<a class="btn btn-primary" data-cta="(short|main)"( data-live-only)?><\/a>/g, (all, kind, liveOnly) =>
     `<a class="btn btn-primary" data-cta="${kind}"${liveOnly ? ' data-live-only hidden' : ''} href="#top" data-to-form>${esc(d[kind === 'short' ? 'cta.waitShort' : 'cta.wait'])}</a>`);
   if (!d['final.tr']) markup = markup.replace('<p class="tr" data-i="final.tr">', '<p class="tr" data-i="final.tr" hidden>');
+  markup = markup.replace('<a data-parasha ', `<a href="${lang === 'es' ? '/parasha/' : '/en/parsha/'}" `);
   markup = markup.replace(/data-lang="(es|en|he)" aria-pressed="(true|false)"/g, (all, l) => `data-lang="${l}" aria-pressed="${l === lang}"`);
   return top + markup + scripts;
 }
@@ -134,3 +136,16 @@ for (const lang of Object.keys(PATHS)) {
   writeFileSync(out, bake(lang));
   console.log(`ok ${PATHS[lang]}index.html`);
 }
+
+// Páginas de parashá y sitemap (con hreflang y la fecha de este build como lastmod).
+const today = new Date().toISOString().slice(0, 10);
+const parashot = buildParashot(today);
+const link = (alt) => Object.entries(alt).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${p}"/>`).join('\n');
+const entry = (loc, alt, xdef) => `  <url>\n    <loc>${SITE}${loc}</loc><lastmod>${today}</lastmod>${alt ? `\n${link(alt)}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${xdef}"/>` : ''}\n  </url>`;
+const urls = [
+  ...Object.values(PATHS).map((p) => entry(p, PATHS, '/')),
+  ...parashot.flatMap(({ alt }) => Object.values(alt).map((p) => entry(p, alt, alt.en))),
+  entry('/privacy.html'), entry('/terms.html'), entry('/delete-account.html'),
+];
+writeFileSync(join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
+console.log(`ok sitemap.xml (${urls.length} URLs)`);

@@ -16,6 +16,26 @@
       "source": "/admin",
       "destination": "/admin/",
       "permanent": true
+    },
+    {
+      "source": "/parasha",
+      "destination": "/parasha/",
+      "permanent": true
+    },
+    {
+      "source": "/parasha/:slug([a-z0-9-]+)",
+      "destination": "/parasha/:slug/",
+      "permanent": true
+    },
+    {
+      "source": "/en/parsha",
+      "destination": "/en/parsha/",
+      "permanent": true
+    },
+    {
+      "source": "/en/parsha/:slug([a-z0-9-]+)",
+      "destination": "/en/parsha/:slug/",
+      "permanent": true
     }
   ],
   "headers": [
@@ -42,6 +62,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(parasha|en/parsha)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     },

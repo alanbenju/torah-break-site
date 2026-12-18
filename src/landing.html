@@ -402,6 +402,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <footer><div class="wrap">
   <span class="row" style="gap:10px"><svg class="mark" width="24" height="24" aria-hidden="true"><use href="#logo"/></svg>© 2026 TorahTime</span>
   <span data-i="foot.texts"></span>
+  <a data-parasha data-i="foot.parasha"></a>
   <a href="/privacy.html">Privacidad · Privacy</a>
   <a href="/terms.html">Términos · Terms</a>
   <a href="mailto:hola@torahtime.app" data-i="foot.contact"></a>
@@ -532,7 +533,7 @@ const T = {
    ['¿Cuándo sale?','Estamos terminando el lanzamiento en iPhone y Android. Anotate y te avisamos el día que salga.']],
   'final.ref':'Pirkei Avot 2:16','final.tr':'No te corresponde terminar la tarea, pero tampoco sos libre de abandonarla.',
   'final.title':'Tu próximo scroll puede ser un pasuk.',
-  'foot.texts':'Textos con fuente y licencia abierta','foot.contact':'Contacto' },
+  'foot.texts':'Textos con fuente y licencia abierta','foot.contact':'Contacto','foot.parasha':'Parashá de la semana' },
  en:{ 'nav.how':'How it works','nav.plans':'Pricing','nav.faq':'FAQ',
   'cta.short':'Try free','cta.main':'Try 7 days free','cta.wait':'Notify me at launch','cta.waitShort':'Notify me',
   'risk.1':'Nothing charged today','risk.2':'We remind you before billing','risk.3':'Cancel in two taps',
@@ -584,7 +585,7 @@ const T = {
    ['When does it launch?','We are finishing the iPhone and Android launch. Sign up and we will let you know the day it is out.']],
   'final.ref':'Pirkei Avot 2:16','final.tr':'It is not your duty to finish the work, but neither are you free to neglect it.',
   'final.title':'Your next scroll could be a verse.',
-  'foot.texts':'Texts with source and open license','foot.contact':'Contact' },
+  'foot.texts':'Texts with source and open license','foot.contact':'Contact','foot.parasha':'Parsha of the week' },
  he:{ 'nav.how':'איך זה עובד','nav.plans':'מחיר','nav.faq':'שאלות',
   'cta.short':'לנסות בחינם','cta.main':'לנסות 7 ימים בחינם','cta.wait':'עדכנו אותי בהשקה','cta.waitShort':'עדכנו אותי',
   'risk.1':'היום לא מחויבים בכלום','risk.2':'נזכיר לכם לפני החיוב','risk.3':'מבטלים בשתי נגיעות',
@@ -636,7 +637,7 @@ const T = {
    ['מתי ההשקה?','אנחנו מסיימים את ההשקה לאייפון ולאנדרואיד. הירשמו ונעדכן אתכם ביום שזה יוצא.']],
   'final.ref':'פרקי אבות ב, טז','final.tr':'',
   'final.title':'הגלילה הבאה שלכם יכולה להיות פסוק.',
-  'foot.texts':'טקסטים עם מקור ורישיון פתוח','foot.contact':'צור קשר' }
+  'foot.texts':'טקסטים עם מקור ורישיון פתוח','foot.contact':'צור קשר','foot.parasha':'פרשת השבוע (באנגלית)' }
 };
 /* El idioma lo fija la URL (/, /en/, /he/): cada versión es una página propia para buscadores. */
 const PATHS = { es: '/', en: '/en/', he: '/he/' };
