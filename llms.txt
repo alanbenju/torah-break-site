@@ -19,6 +19,9 @@
 - [Home (Hebrew)](https://torahtime.app/he/): same content in Hebrew
 - [Parsha of the week (English)](https://torahtime.app/en/parsha/): this week's Torah portion and all 54 parashiot, each with a summary, its 7 aliyot (one per day), verse ranges and reading dates in the Diaspora and Israel
 - [Parashá de la semana (Español)](https://torahtime.app/parasha/): the same 54 parashiot in Spanish
+- [Jewish app blocker](https://torahtime.app/en/jewish-app-blocker/): what TorahTime is and how the Torah break works
+- [Jewish alternative to BibleScroll, Opal and one sec](https://torahtime.app/en/jewish-alternative-to-biblescroll/): how TorahTime compares with other app blockers
+- [Read the Torah in a year](https://torahtime.app/en/read-the-torah-in-a-year/): the annual cycle, one aliyah a day (daily Chumash), two minutes at a time
 - [Privacy policy](https://torahtime.app/privacy.html): what data the app and website collect
 - [Terms](https://torahtime.app/terms.html): terms of use and subscription
 - [Delete account](https://torahtime.app/delete-account.html): how to delete an account and its data

@@ -1,693 +1,729 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://torahtime.app/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://torahtime.app/he/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://torahtime.app/he/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/he/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/he/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://torahtime.app/he/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/app-judia-para-dejar-las-redes/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/app-judia-para-dejar-las-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/jewish-app-blocker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/jewish-app-blocker/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/en/jewish-app-blocker/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/app-judia-para-dejar-las-redes/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/jewish-app-blocker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/jewish-app-blocker/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/alternativa-judia-a-biblescroll/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/alternativa-judia-a-biblescroll/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/jewish-alternative-to-biblescroll/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/jewish-alternative-to-biblescroll/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/en/jewish-alternative-to-biblescroll/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/alternativa-judia-a-biblescroll/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/jewish-alternative-to-biblescroll/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/jewish-alternative-to-biblescroll/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/leer-la-tora-en-un-ano/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/leer-la-tora-en-un-ano/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/read-the-torah-in-a-year/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/read-the-torah-in-a-year/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/en/read-the-torah-in-a-year/</loc><lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/leer-la-tora-en-un-ano/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/read-the-torah-in-a-year/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/read-the-torah-in-a-year/"/>
+  </url>
+  <url>
+    <loc>https://torahtime.app/parasha/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/bereshit/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/bereshit/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bereshit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bereshit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bereshit/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/bereshit/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/bereshit/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bereshit/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bereshit/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bereshit/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/noaj/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/noaj/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/noaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/noach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/noach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/noach/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/noach/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/noaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/noach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/noach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/lej-leja/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/lej-leja/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/lej-leja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/lech-lecha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/lech-lecha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/lech-lecha/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/lech-lecha/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/lej-leja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/lech-lecha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/lech-lecha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaiera/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaiera/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaiera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayera/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayera/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayera/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaiera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayera/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/jaiei-sara/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/jaiei-sara/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/jaiei-sara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/chayei-sara/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/chayei-sara/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/chayei-sara/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/chayei-sara/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/jaiei-sara/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/chayei-sara/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/chayei-sara/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/toldot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/toldot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/toldot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/toldot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/toldot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/toldot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/toldot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/toldot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/toldot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/toldot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaietze/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaietze/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaietze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayetzei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayetzei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayetzei/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayetzei/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaietze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayetzei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayetzei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaishlaj/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaishlaj/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaishlaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayishlach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayishlach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayishlach/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayishlach/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaishlaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayishlach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayishlach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaieshev/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaieshev/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaieshev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayeshev/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayeshev/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayeshev/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayeshev/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaieshev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayeshev/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayeshev/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/miketz/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/miketz/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/miketz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/miketz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/miketz/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/miketz/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/miketz/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/miketz/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/miketz/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/miketz/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaigash/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaigash/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaigash/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayigash/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayigash/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayigash/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayigash/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaigash/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayigash/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayigash/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaieji/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaieji/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaieji/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayechi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayechi/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayechi/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayechi/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaieji/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayechi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayechi/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/shemot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/shemot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shemot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shemot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shemot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/shemot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/shemot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shemot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shemot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shemot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaera/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaera/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vaera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vaera/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vaera/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vaera/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaera/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vaera/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vaera/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/bo/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/bo/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bo/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/bo/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/bo/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bo/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/beshalaj/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/beshalaj/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/beshalaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/beshalach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/beshalach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/beshalach/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/beshalach/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/beshalaj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/beshalach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/beshalach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/yitro/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/yitro/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/yitro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/yitro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/yitro/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/yitro/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/yitro/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/yitro/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/yitro/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/yitro/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/mishpatim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/mishpatim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/mishpatim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/mishpatim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/mishpatim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/mishpatim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/mishpatim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/mishpatim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/mishpatim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/mishpatim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/truma/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/truma/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/truma/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/terumah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/terumah/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/terumah/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/terumah/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/truma/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/terumah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/terumah/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/tetzave/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/tetzave/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tetzave/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tetzaveh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tetzaveh/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/tetzaveh/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/tetzaveh/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tetzave/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tetzaveh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tetzaveh/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ki-tisa/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ki-tisa/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tisa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-tisa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-tisa/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/ki-tisa/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/ki-tisa/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tisa/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-tisa/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-tisa/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaiakhel/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaiakhel/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaiakhel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayakhel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayakhel/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayakhel/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayakhel/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaiakhel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayakhel/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayakhel/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/pekude/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/pekude/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/pekude/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/pekudei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/pekudei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/pekudei/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/pekudei/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/pekude/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/pekudei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/pekudei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaikra/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaikra/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaikra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayikra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayikra/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayikra/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayikra/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaikra/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayikra/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayikra/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/tzav/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/tzav/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tzav/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tzav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tzav/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/tzav/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/tzav/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tzav/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tzav/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tzav/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/shemini/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/shemini/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shemini/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shmini/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shmini/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/shmini/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/shmini/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shemini/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shmini/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shmini/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/tazria/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/tazria/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tazria/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tazria/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tazria/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/tazria/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/tazria/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/tazria/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/tazria/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/tazria/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/metzora/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/metzora/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/metzora/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/metzora/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/metzora/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/metzora/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/metzora/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/metzora/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/metzora/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/metzora/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ajarei-mot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ajarei-mot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ajarei-mot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/achrei-mot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/achrei-mot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/achrei-mot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/achrei-mot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ajarei-mot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/achrei-mot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/achrei-mot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/kedoshim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/kedoshim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/kedoshim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/kedoshim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/kedoshim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/kedoshim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/kedoshim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/kedoshim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/kedoshim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/kedoshim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/emor/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/emor/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/emor/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/emor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/emor/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/emor/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/emor/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/emor/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/emor/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/emor/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/behar/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/behar/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/behar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/behar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/behar/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/behar/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/behar/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/behar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/behar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/behar/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/bejukotai/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/bejukotai/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bejukotai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bechukotai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bechukotai/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/bechukotai/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/bechukotai/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bejukotai/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bechukotai/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bechukotai/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/bamidbar/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/bamidbar/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bamidbar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bamidbar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bamidbar/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/bamidbar/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/bamidbar/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/bamidbar/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/bamidbar/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/bamidbar/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/naso/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/naso/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/naso/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/nasso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/nasso/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/nasso/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/nasso/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/naso/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/nasso/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/nasso/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/behaaloteja/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/behaaloteja/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/behaaloteja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/behaalotcha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/behaalotcha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/behaalotcha/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/behaalotcha/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/behaaloteja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/behaalotcha/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/behaalotcha/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/shelaj-leja/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/shelaj-leja/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shelaj-leja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shlach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shlach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/shlach/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/shlach/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shelaj-leja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shlach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shlach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/koraj/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/koraj/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/koraj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/korach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/korach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/korach/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/korach/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/koraj/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/korach/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/korach/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/jukat/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/jukat/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/jukat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/chukat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/chukat/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/chukat/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/chukat/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/jukat/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/chukat/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/chukat/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/balak/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/balak/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/balak/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/balak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/balak/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/balak/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/balak/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/balak/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/balak/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/balak/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/pinjas/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/pinjas/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/pinjas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/pinchas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/pinchas/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/pinchas/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/pinchas/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/pinjas/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/pinchas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/pinchas/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/matot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/matot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/matot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/matot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/matot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/matot/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/matot/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/matot/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/matot/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/matot/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/masei/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/masei/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/masei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/masei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/masei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/masei/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/masei/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/masei/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/masei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/masei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/devarim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/devarim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/devarim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/devarim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/devarim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/devarim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/devarim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/devarim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/devarim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/devarim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaetjanan/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaetjanan/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaetjanan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vaetchanan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vaetchanan/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vaetchanan/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vaetchanan/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaetjanan/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vaetchanan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vaetchanan/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ekev/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ekev/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ekev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/eikev/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/eikev/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/eikev/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/eikev/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ekev/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/eikev/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/eikev/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ree/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ree/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ree/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/reeh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/reeh/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/reeh/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/reeh/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ree/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/reeh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/reeh/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/shoftim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/shoftim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shoftim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shoftim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shoftim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/shoftim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/shoftim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/shoftim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/shoftim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/shoftim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ki-tetze/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ki-tetze/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tetze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-teitzei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-teitzei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/ki-teitzei/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/ki-teitzei/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tetze/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-teitzei/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-teitzei/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/ki-tavo/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/ki-tavo/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tavo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-tavo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-tavo/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/ki-tavo/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/ki-tavo/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/ki-tavo/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/ki-tavo/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/ki-tavo/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/nitzavim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/nitzavim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/nitzavim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/nitzavim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/nitzavim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/nitzavim/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/nitzavim/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/nitzavim/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/nitzavim/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/nitzavim/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vaielej/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vaielej/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaielej/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayeilech/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayeilech/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vayeilech/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vayeilech/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vaielej/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vayeilech/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vayeilech/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/haazinu/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/haazinu/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/haazinu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/haazinu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/haazinu/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/haazinu/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/haazinu/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/haazinu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/haazinu/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/haazinu/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/parasha/vezot-habraja/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/parasha/vezot-habraja/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vezot-habraja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vezot-haberakhah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vezot-haberakhah/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/en/parsha/vezot-haberakhah/</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/en/parsha/vezot-haberakhah/</loc><lastmod>2026-12-21</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://torahtime.app/parasha/vezot-habraja/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://torahtime.app/en/parsha/vezot-haberakhah/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://torahtime.app/en/parsha/vezot-haberakhah/"/>
   </url>
   <url>
-    <loc>https://torahtime.app/privacy.html</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/privacy.html</loc><lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://torahtime.app/terms.html</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/terms.html</loc><lastmod>2026-12-21</lastmod>
   </url>
   <url>
-    <loc>https://torahtime.app/delete-account.html</loc><lastmod>2026-12-18</lastmod>
+    <loc>https://torahtime.app/delete-account.html</loc><lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

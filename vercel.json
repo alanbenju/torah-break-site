@@ -36,6 +36,36 @@
       "source": "/en/parsha/:slug([a-z0-9-]+)",
       "destination": "/en/parsha/:slug/",
       "permanent": true
+    },
+    {
+      "source": "/app-judia-para-dejar-las-redes",
+      "destination": "/app-judia-para-dejar-las-redes/",
+      "permanent": true
+    },
+    {
+      "source": "/en/jewish-app-blocker",
+      "destination": "/en/jewish-app-blocker/",
+      "permanent": true
+    },
+    {
+      "source": "/alternativa-judia-a-biblescroll",
+      "destination": "/alternativa-judia-a-biblescroll/",
+      "permanent": true
+    },
+    {
+      "source": "/en/jewish-alternative-to-biblescroll",
+      "destination": "/en/jewish-alternative-to-biblescroll/",
+      "permanent": true
+    },
+    {
+      "source": "/leer-la-tora-en-un-ano",
+      "destination": "/leer-la-tora-en-un-ano/",
+      "permanent": true
+    },
+    {
+      "source": "/en/read-the-torah-in-a-year",
+      "destination": "/en/read-the-torah-in-a-year/",
+      "permanent": true
     }
   ],
   "headers": [

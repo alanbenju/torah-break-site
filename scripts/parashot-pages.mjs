@@ -13,7 +13,7 @@ const tpl = readFileSync(join(root, 'src/landing.html'), 'utf8');
 const LOGO = tpl.match(/<symbol id="logo"[\s\S]*?<\/symbol>/)[0];
 const POSTHOG = tpl.match(/const POSTHOG_KEY = '([^']+)'/)[1];
 
-const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/'/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const BOOKS = {
@@ -111,6 +111,7 @@ ol.aliyot{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}ol.ali
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.pn a{text-decoration:none;font-weight:600}
 .hub-list{columns:2 220px;column-gap:28px;padding:0;list-style:none;margin:0}.hub-list li{break-inside:avoid;padding:4px 0}.hub-list a{font-weight:600;text-decoration:none}.hub-list span{color:var(--muted);font-size:15px;display:block}.hub-list span.h{display:inline;margin-inline-start:6px;font-family:var(--fd);font-size:17px}
 .week{border:2px solid var(--primary)}.week .tag{font-size:14px;font-weight:700;color:var(--olive);text-transform:none}
+.prose p+p,.prose p+ul,.prose ul+p{margin-top:12px}.prose ul,.prose ol{padding-inline-start:22px;margin:8px 0 0}.prose li+li{margin-top:6px}.faq details{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 18px;margin-top:10px}.faq summary{font-weight:700;cursor:pointer}.faq details p{margin-top:8px}.related{display:grid;gap:8px;padding:0;list-style:none}.related a{font-weight:600}
 footer{margin-top:56px;border-top:1px solid var(--border);padding:24px 0;color:var(--muted);font-size:15px}footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px}`;
 
 function analytics() {
@@ -119,7 +120,7 @@ posthog.init('${POSTHOG}',{api_host:'https://us.i.posthog.com',persistence:'memo
 <script defer src="/_vercel/insights/script.js"></script><script defer src="/_vercel/speed-insights/script.js"></script>`;
 }
 
-function shell({ lang, path, altPath, title, desc, ld, body }) {
+export function shell({ lang, path, altPath, title, desc, ld, body }) {
   const t = L[lang]; const url = SITE + path;
   const es = lang === 'es' ? path : altPath; const en = lang === 'en' ? path : altPath;
   return `<!doctype html>
@@ -169,9 +170,10 @@ ${analytics()}
 `;
 }
 
-const crumbsLd = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + path })) });
-const crumbsHtml = (items) => `<nav class="crumbs" aria-label="breadcrumb"><ol>${items.map(([n, p], i) => (i === items.length - 1 ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${p}">${esc(n)}</a></li>`)).join('')}</ol></nav>`;
-const ctaHref = (lang, slug) => `${L[lang].home}?utm_source=torahtime.app&utm_medium=parasha&utm_campaign=${slug}`;
+export const crumbsLd = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + path })) });
+export const crumbsHtml = (items) => `<nav class="crumbs" aria-label="breadcrumb"><ol>${items.map(([n, p], i) => (i === items.length - 1 ? `<li aria-current="page">${esc(n)}</li>` : `<li><a href="${p}">${esc(n)}</a></li>`)).join('')}</ol></nav>`;
+export const ctaHref = (lang, slug, medium = 'parasha') => `${L[lang].home}?utm_source=torahtime.app&utm_medium=${medium}&utm_campaign=${slug}`;
+export { L, SITE };
 
 function datesHtml(p, lang) {
   const t = L[lang];
@@ -213,7 +215,7 @@ function parashaPage(p, lang, today) {
 <section><h2>${t.aliyotH}</h2><p>${esc(t.aliyotP(p))}</p>
 <ol class="aliyot">${p.aliyot.map((a) => `<li><div class="al-h"><b>${t.aliya} ${a.n} · ${t.days[a.n - 1]}</b><span>${esc(fmtRef(a.ref, lang))} · ${a.verses} ${t.verses}</span></div><p>${esc(a[lang])}</p></li>`).join('')}</ol></section>
 <script>(function(){var t=new Date(),y=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');document.querySelectorAll('[data-dates]').forEach(function(c){var l=JSON.parse(c.dataset.dates),n=l.find(function(x){return x[0]>=y});if(!n)return;var e=c.querySelector('time');if(e.getAttribute('datetime')===n[0])return;e.setAttribute('datetime',n[0]);e.textContent=new Date(n[0]+'T12:00:00Z').toLocaleDateString('${t.locale}',{weekday:'long',day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});c.querySelector('span').textContent=n[1]})})()</script>
-<section class="cta"><h2>${t.ctaH}</h2><p>${esc(t.ctaP)}</p><a class="btn" href="${ctaHref(lang, p.slugEn)}">${t.ctaBtn}</a><p class="note">${t.ctaNote}</p></section>
+<section class="cta"><h2>${t.ctaH}</h2><p>${esc(t.ctaP)}</p><a class="btn" href="${ctaHref(lang, p.slugEn)}">${t.ctaBtn}</a><p class="note">${t.ctaNote} · <a href="${lang === 'es' ? '/leer-la-tora-en-un-ano/' : '/en/read-the-torah-in-a-year/'}" style="color:inherit">${lang === 'es' ? 'Cómo leer la Torá en un año' : 'How to read the Torah in a year'}</a></p></section>
 <section class="pn">${prev ? `<a href="${t.page(prev)}" rel="prev">← ${t.prev}: ${esc(t.name(prev))}</a>` : '<span></span>'}<a href="${t.hub}">${t.all}</a>${next ? `<a href="${t.page(next)}" rel="next">${t.next}: ${esc(t.name(next))} →</a>` : '<span></span>'}</section>
 </article>`;
   return { path, html: shell({ lang, path, altPath: alt, title: t.title(p), desc: t.desc(p), ld, body }) };

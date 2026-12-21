@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildParashot } from './parashot-pages.mjs';
+import { buildGuides } from './guides.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://torahtime.app';
@@ -126,6 +127,7 @@ function bake(lang) {
     `<a class="btn btn-primary" data-cta="${kind}"${liveOnly ? ' data-live-only hidden' : ''} href="#top" data-to-form>${esc(d[kind === 'short' ? 'cta.waitShort' : 'cta.wait'])}</a>`);
   if (!d['final.tr']) markup = markup.replace('<p class="tr" data-i="final.tr">', '<p class="tr" data-i="final.tr" hidden>');
   markup = markup.replace('<a data-parasha ', `<a href="${lang === 'es' ? '/parasha/' : '/en/parsha/'}" `);
+  markup = markup.replace('<a data-guide ', `<a href="${lang === 'es' ? '/app-judia-para-dejar-las-redes/' : '/en/jewish-app-blocker/'}" `);
   markup = markup.replace(/data-lang="(es|en|he)" aria-pressed="(true|false)"/g, (all, l) => `data-lang="${l}" aria-pressed="${l === lang}"`);
   return top + markup + scripts;
 }
@@ -140,10 +142,12 @@ for (const lang of Object.keys(PATHS)) {
 // Páginas de parashá y sitemap (con hreflang y la fecha de este build como lastmod).
 const today = new Date().toISOString().slice(0, 10);
 const parashot = buildParashot(today);
+const guides = buildGuides(today);
 const link = (alt) => Object.entries(alt).map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${SITE}${p}"/>`).join('\n');
 const entry = (loc, alt, xdef) => `  <url>\n    <loc>${SITE}${loc}</loc><lastmod>${today}</lastmod>${alt ? `\n${link(alt)}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${xdef}"/>` : ''}\n  </url>`;
 const urls = [
   ...Object.values(PATHS).map((p) => entry(p, PATHS, '/')),
+  ...guides.flatMap(({ alt }) => Object.values(alt).map((p) => entry(p, alt, alt.en))),
   ...parashot.flatMap(({ alt }) => Object.values(alt).map((p) => entry(p, alt, alt.en))),
   entry('/privacy.html'), entry('/terms.html'), entry('/delete-account.html'),
 ];
