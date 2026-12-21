@@ -1,0 +1,118 @@
+{
+ "blocker": {
+  "es": {
+   "path": "/app-judia-para-dejar-las-redes/",
+   "title": "App judía para dejar las redes sociales: Torá en vez de scroll | TorahTime",
+   "desc": "TorahTime es una app judía para iPhone y Android que detecta cuándo pasaste demasiado tiempo en Instagram, TikTok o X y te propone dos minutos de Torá. Con modo Shabat.",
+   "h1": "Una app judía para scrollear menos",
+   "lead": "TorahTime detecta cuándo pasaste demasiado tiempo en las redes y, en vez de bloquearte, te propone un break de dos minutos con la Torá: cinco pesukim en hebreo con traducción. Cambiás un rato de scroll por la parashá de la semana.",
+   "sections": [
+    {"h": "Por qué una app judía y no un bloqueador común", "p": ["Los bloqueadores de apps te cortan el acceso y nada más. El espacio que queda vacío se vuelve a llenar con otra app. TorahTime llena ese momento con algo que vale la pena: el próximo tramo de la parashá que se lee esta semana en la sinagoga.", "Además entiende la vida judía. Sabe cuándo empieza Shabat según tu ubicación, distingue el calendario de la diáspora y el de Israel, y no te manda nada en Shabat ni en Iom Tov."]},
+    {"h": "Cómo funciona", "ol": ["Elegís las apps que querés usar menos (Instagram, TikTok, X, YouTube o cualquier otra) y un límite diario.", "Cuando pasás el límite, aparece un break: cinco pesukim de la aliá del día, en hebreo con traducción y con su referencia.", "Leés y seguís con tu día. Después de un break, tus apps quedan libres 15 minutos.", "Tres o cuatro breaks completan la aliá del día. Al final de la semana leíste la parashá entera."]},
+    {"h": "Nunca te obliga", "p": ["Siempre podés tocar \"Seguir igual\". Es una invitación, no un castigo: la idea es que la Torá aparezca justo en el momento en que ibas a seguir scrolleando sin pensarlo."]},
+    {"h": "Pensada para la vida judía", "ul": ["Modo Shabat y Iom Tov automático: silencio total desde el encendido de velas hasta la havdalá.", "Calendario de la diáspora o de Israel.", "Racha que nunca se rompe por Shabat.", "Recordatorios de iortzait con estudio en memoria.", "Torá, Tehilim y Pirkei Avot, también para leer cuando quieras.", "En español, inglés y hebreo."]},
+    {"h": "Privacidad", "p": ["El uso de tus apps nunca sale del teléfono. En iPhone TorahTime usa Tiempo en pantalla de Apple, así que ni siquiera nosotros podemos ver qué apps usás. Sin publicidad y sin venta de datos."]}
+   ],
+   "faq": [
+    ["¿Hay una app judía para dejar las redes sociales?", "Sí. TorahTime es una app judía para iPhone y Android que, cuando pasás demasiado tiempo en las redes, te propone dos minutos de Torá en lugar de seguir scrolleando."],
+    ["¿Bloquea Instagram o TikTok?", "No los bloquea del todo: cuando pasás tu límite, te propone un break de Torá. Siempre podés seguir igual."],
+    ["¿Funciona en Shabat?", "En Shabat y en Iom Tov no aparece nada: ni breaks ni notificaciones, según el horario de tu ubicación."],
+    ["¿Cuánto cuesta?", "Los primeros 7 días son gratis. Después, USD 59,99 por año o USD 6,99 por mes."]
+   ]
+  },
+  "en": {
+   "path": "/en/jewish-app-blocker/",
+   "title": "Jewish app blocker: swap social media scrolling for Torah | TorahTime",
+   "desc": "TorahTime is a Jewish screen time app for iPhone and Android. When you spend too long on Instagram, TikTok or X, it offers a two-minute Torah break. Shabbat mode built in.",
+   "h1": "A Jewish app blocker that gives you Torah instead",
+   "lead": "TorahTime notices when you have spent too long on social media and, instead of just locking you out, offers a two-minute Torah break: five verses in Hebrew with translation. You trade a few minutes of scrolling for this week's parsha.",
+   "sections": [
+    {"h": "Why a Jewish app instead of a generic blocker", "p": ["Generic app blockers cut you off, and the empty minute gets filled by the next app. TorahTime fills that minute with something worth it: the next part of the parsha that is read in synagogue this week.", "It also understands Jewish life. It knows when Shabbat starts where you are, follows the Diaspora or the Israel calendar, and stays completely quiet on Shabbat and Yom Tov."]},
+    {"h": "How it works", "ol": ["Pick the apps you want to use less (Instagram, TikTok, X, YouTube or anything else) and a daily limit.", "When you pass the limit, a break appears: five verses of today's aliyah, in Hebrew with translation and the reference.", "Read them and go on with your day. After a break, your apps stay free for 15 minutes.", "Three or four breaks finish the day's aliyah. By the end of the week you have read the whole parsha."]},
+    {"h": "It never forces you", "p": ["You can always tap \"Continue anyway\". It is an invitation, not a punishment: the point is for Torah to show up right when you were about to keep scrolling on autopilot."]},
+    {"h": "Built for Jewish life", "ul": ["Automatic Shabbat and Yom Tov mode: fully silent from candle lighting to havdalah.", "Diaspora or Israel calendar.", "Streaks that never break on Shabbat.", "Yahrzeit reminders with study in memory of a loved one.", "Torah, Tehillim and Pirkei Avot, also for free reading.", "In English, Spanish and Hebrew."]},
+    {"h": "Privacy", "p": ["Your app usage never leaves your phone. On iPhone, TorahTime uses Apple Screen Time, so not even we can see which apps you use. No ads, no data sales."]}
+   ],
+   "faq": [
+    ["Is there a Jewish app to limit social media?", "Yes. TorahTime is a Jewish app for iPhone and Android that offers a two-minute Torah break when you spend too long on social media."],
+    ["Does it block Instagram or TikTok?", "It does not hard-block them: when you pass your limit, it offers a Torah break. You can always continue anyway."],
+    ["Does it work on Shabbat?", "On Shabbat and Yom Tov nothing appears, no breaks and no notifications, based on the times where you are."],
+    ["How much does it cost?", "The first 7 days are free. Then USD 59.99 per year or USD 6.99 per month."]
+   ]
+  }
+ },
+ "alternative": {
+  "es": {
+   "path": "/alternativa-judia-a-biblescroll/",
+   "title": "Alternativa judía a BibleScroll, Opal y one sec | TorahTime",
+   "desc": "Si buscás una app como BibleScroll pero judía, o un Opal o one sec que respete Shabat: así se compara TorahTime con los bloqueadores de apps más conocidos.",
+   "h1": "Una alternativa judía a BibleScroll, Opal y one sec",
+   "lead": "Hay muchas apps para usar menos el celular. Algunas te hacen leer la Biblia cristiana antes de abrir Instagram; otras te frenan con una pausa o un horario. TorahTime toma la idea y la arma para la vida judía: la parashá de la semana, modo Shabat y textos en hebreo.",
+   "sections": [
+    {"h": "En qué se parecen", "p": ["Todas usan el mismo mecanismo de fondo: miden el tiempo en las apps que elegís y, en algún momento, se interponen entre vos y el scroll. En iPhone lo hacen con Tiempo en pantalla de Apple, que mantiene esos datos en el teléfono."]},
+    {"h": "En qué cambia TorahTime", "ul": ["Lectura judía: la parashá de la semana dividida en sus 7 aliot, una por día. En un año leés la Torá entera.", "Hebreo con traducción: cada pasuk viene en hebreo, con traducción al español o al inglés y su referencia.", "Shabat y fiestas: silencio total desde el encendido de velas hasta la havdalá. La racha no se corta por Shabat.", "Calendario de la diáspora o de Israel.", "Iortzait: recordatorios y estudio en memoria de un ser querido.", "No castiga: siempre podés seguir igual."]},
+    {"h": "Cuándo conviene cada una", "p": ["Si sos cristiano y querés leer la Biblia, BibleScroll y las apps parecidas están hechas para eso. Si solo querés frenar el impulso de abrir una app, one sec u Opal funcionan bien.", "Si sos judío y querés que el tiempo que hoy se va en las redes vuelva a la Torá, sin pelearte con el teléfono en Shabat, TorahTime está hecha para vos."]}
+   ],
+   "faq": [
+    ["¿Hay una versión judía de BibleScroll?", "TorahTime cumple esa función para la vida judía: cuando pasás tu límite en las redes, te propone leer cinco pesukim de la parashá de la semana."],
+    ["¿TorahTime bloquea las apps como Opal?", "No las bloquea del todo. Cuando pasás el límite aparece un break de Torá, y siempre podés seguir igual."],
+    ["¿Está en Android?", "Sí, en iPhone y en Android."]
+   ]
+  },
+  "en": {
+   "path": "/en/jewish-alternative-to-biblescroll/",
+   "title": "A Jewish alternative to BibleScroll, Opal and one sec | TorahTime",
+   "desc": "Looking for an app like BibleScroll but Jewish, or an Opal or one sec that respects Shabbat? Here is how TorahTime compares with the best-known app blockers.",
+   "h1": "A Jewish alternative to BibleScroll, Opal and one sec",
+   "lead": "There are many apps to help you use your phone less. Some ask you to read the Christian Bible before opening Instagram; others slow you down with a pause or a schedule. TorahTime takes the idea and builds it for Jewish life: the weekly parsha, Shabbat mode and Hebrew text.",
+   "sections": [
+    {"h": "What they have in common", "p": ["They all rest on the same mechanism: they measure time in the apps you choose and, at some point, step in between you and the scroll. On iPhone they do it through Apple Screen Time, which keeps that data on the phone."]},
+    {"h": "What TorahTime does differently", "ul": ["Jewish reading: the weekly parsha split into its 7 aliyot, one a day. In a year you read the whole Torah.", "Hebrew with translation: every verse in Hebrew, with an English or Spanish translation and its reference.", "Shabbat and holidays: fully silent from candle lighting to havdalah. Your streak never breaks on Shabbat.", "Diaspora or Israel calendar.", "Yahrzeit: reminders and study in memory of a loved one.", "No punishment: you can always continue anyway."]},
+    {"h": "Which one fits you", "p": ["If you are Christian and want to read the Bible, BibleScroll and similar apps are made for that. If you only want to slow down the urge to open an app, one sec or Opal work well.", "If you are Jewish and want the time you lose to social media to go back to Torah, without fighting your phone on Shabbat, TorahTime is made for you."]}
+   ],
+   "faq": [
+    ["Is there a Jewish version of BibleScroll?", "TorahTime fills that role for Jewish life: when you pass your social media limit, it offers five verses of the weekly parsha."],
+    ["Does TorahTime block apps like Opal?", "It does not hard-block them. When you pass the limit, a Torah break appears, and you can always continue anyway."],
+    ["Is it on Android?", "Yes, on iPhone and Android."]
+   ]
+  }
+ },
+ "year": {
+  "es": {
+   "path": "/leer-la-tora-en-un-ano/",
+   "title": "Cómo leer la Torá entera en un año, de a 2 minutos | TorahTime",
+   "desc": "La Torá tiene 5.845 pesukim y se lee entera cada año, una parashá por Shabat. Si leés una aliá por día, unos 16 pesukim, llegás. Así se hace en tramos de 2 minutos.",
+   "h1": "Cómo leer la Torá entera en un año",
+   "lead": "La Torá tiene 5.845 pesukim y en la sinagoga se lee entera cada año, una parashá por Shabat. Leerla al mismo ritmo en casa es más fácil de lo que parece: una aliá por día, unos 16 pesukim, y al final del año terminaste.",
+   "sections": [
+    {"h": "El ciclo anual", "p": ["Las 54 parashiot cubren los cinco libros, de Bereshit a Devarim. El ciclo empieza y termina en Simjat Torá. Algunos años dos parashiot se leen juntas el mismo Shabat para que el calendario cierre. Mirá cuál toca esta semana en [Parashá de la semana](/parasha/)."]},
+    {"h": "Una aliá por día", "p": ["Cada parashá se divide en siete aliot. Si leés la primera el domingo, la segunda el lunes y así hasta la séptima en Shabat, terminás la parashá justo cuando se lee en la sinagoga. Es la costumbre del jumash diario que muchos estudian con el comentario de Rashí."]},
+    {"h": "De a 2 minutos", "p": ["Una aliá tiene en promedio unos 16 pesukim. Leídos de a cinco, son tres o cuatro tramos de dos minutos por día. Ese es el ritmo de TorahTime: cuando pasás demasiado tiempo en las redes, te propone los próximos cinco pesukim de la aliá del día, en hebreo con traducción."]},
+    {"h": "Consejos para no abandonar", "ul": ["Atá la lectura a algo que ya hacés todos los días, como el café o el viaje.", "Si un día no llegás, no recuperes todo junto: seguí con la aliá de hoy y lo pendiente queda como opcional.", "Leé el contexto de cada aliá antes del texto: un pasuk suelto a veces no se entiende.", "Shabat no corta la racha."]}
+   ],
+   "faq": [
+    ["¿Cuántos pesukim tiene la Torá?", "5.845 según la cuenta tradicional de la Masorá."],
+    ["¿Cuánto hay que leer por día para terminar la Torá en un año?", "Una aliá por día, unos 16 pesukim en promedio. Son tres o cuatro tramos de cinco pesukim."],
+    ["¿Cuándo empieza el ciclo?", "En Simjat Torá, cuando se termina Devarim y se vuelve a empezar Bereshit."]
+   ]
+  },
+  "en": {
+   "path": "/en/read-the-torah-in-a-year/",
+   "title": "How to read the whole Torah in a year, two minutes at a time | TorahTime",
+   "desc": "The Torah has 5,845 verses and is read in full every year, one parsha each Shabbat. Read one aliyah a day, about 16 verses, and you finish. Here is how, in two-minute steps.",
+   "h1": "How to read the whole Torah in a year",
+   "lead": "The Torah has 5,845 verses, and in synagogue it is read in full every year, one parsha each Shabbat. Keeping the same pace at home is easier than it sounds: one aliyah a day, about 16 verses, and by the end of the year you are done.",
+   "sections": [
+    {"h": "The annual cycle", "p": ["The 54 parashiot cover the five books, from Genesis to Deuteronomy. The cycle begins and ends on Simchat Torah. In some years two parashiot are read together on the same Shabbat so the calendar works out. See which one is read this week in [Parsha of the week](/en/parsha/)."]},
+    {"h": "One aliyah a day: the daily Chumash", "p": ["Each parsha is divided into seven aliyot. Read the first on Sunday, the second on Monday and so on until the seventh on Shabbat, and you finish the parsha just as it is read in synagogue. This is the daily Chumash custom, which many study with Rashi's commentary."]},
+    {"h": "Two minutes at a time", "p": ["An aliyah has about 16 verses on average. Read five at a time, that is three or four two-minute sessions a day. That is the rhythm of TorahTime: when you spend too long on social media, it offers the next five verses of today's aliyah, in Hebrew with translation."]},
+    {"h": "Tips to keep going", "ul": ["Tie the reading to something you already do every day, like coffee or your commute.", "If you miss a day, do not catch up all at once: continue with today's aliyah and leave the rest as optional.", "Read the context line of each aliyah before the text: a single verse is not always clear on its own.", "Shabbat never breaks your streak."]}
+   ],
+   "faq": [
+    ["How many verses are in the Torah?", "5,845 according to the traditional Masoretic count."],
+    ["How much do I need to read a day to finish the Torah in a year?", "One aliyah a day, about 16 verses on average: three or four sessions of five verses."],
+    ["When does the cycle start?", "On Simchat Torah, when Deuteronomy is finished and Genesis begins again."]
+   ]
+  }
+ }
+}
