@@ -22,15 +22,15 @@ const PATHS = { es: '/', en: '/en/', he: '/he/' };
 const META = {
   es: {
     locale: 'es_AR',
-    title: 'TorahTime · Menos scroll. Más Torá. App de Torá para iPhone y Android',
-    description: 'Cuando pasás demasiado tiempo en Instagram, TikTok o X, TorahTime te propone una pausa de dos minutos con la Torá. Modo Shabat, parashá de la semana y racha. 7 días gratis.',
+    title: 'TorahTime · Menos scroll, más Torá · App para iPhone y Android',
+    description: 'Cuando pasás demasiado tiempo en Instagram, TikTok o X, TorahTime te propone dos minutos de Torá. Modo Shabat y parashá de la semana. 7 días gratis.',
     ogTitle: 'TorahTime · Menos scroll. Más Torá.',
     ogDescription: 'Cambiá el scroll de más por dos minutos de Torá. 7 días gratis.',
   },
   en: {
     locale: 'en_US',
-    title: 'TorahTime · Less scrolling. More Torah. Torah app for iPhone and Android',
-    description: 'When you spend too long on Instagram, TikTok or X, TorahTime offers a two-minute Torah break instead. Shabbat mode, weekly parasha and streaks. 7 days free.',
+    title: 'TorahTime · Less scrolling, more Torah · iPhone and Android app',
+    description: 'When you spend too long on Instagram, TikTok or X, TorahTime offers a two-minute Torah break. Shabbat mode and weekly parsha. 7 days free.',
     ogTitle: 'TorahTime · Less scrolling. More Torah.',
     ogDescription: 'Swap extra scrolling for two minutes of Torah. 7 days free.',
   },
