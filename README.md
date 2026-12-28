@@ -20,7 +20,7 @@ Landing (`/`, `/en/`, `/he/`), privacidad, términos y borrado de cuenta. Se pub
 
 ## SEO y GEO
 - Google Search Console y Bing Webmaster Tools: propiedad de dominio `torahtime.app` (cuenta de Alan).
-- `sitemap.xml`, `robots.txt` (bots de IA permitidos), `llms.txt` (resumen para motores de IA) y clave IndexNow (`<clave>.txt` en la raíz).
+- `sitemap.xml`, `robots.txt` (bots de IA permitidos), `llms.txt` (resumen para motores de IA) y clave IndexNow (`<clave>.txt` en la raíz). Cada día a las 12:30 UTC, `api/indexnow.js` (Vercel Cron) avisa a IndexNow las URLs del sitemap con `lastmod` de los últimos 2 días; para reenviar todo una vez: `/api/indexnow?days=30` (con `Authorization: Bearer $CRON_SECRET` si está configurado).
 - **Anti-pausa de Supabase** (plan gratis): `api/keepalive.js` + `crons` en `vercel.json`. Vercel Cron (Hobby, 1/día a las 12 UTC) lee un segmento de Torá por la API → actividad real en la base. Ver resultados en Vercel › proyecto `torahtime` › Logs (mensaje `keepalive`).
 
 ## Backoffice (`/admin`)
