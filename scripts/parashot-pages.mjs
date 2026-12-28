@@ -6,6 +6,15 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Google corta la descripción cerca de los 155 caracteres: sumamos el cierre solo si entra y, si el resumen
+// solo ya es largo, lo cortamos en la última palabra completa.
+const DESC_MAX = 155;
+function clampDesc(summary, tail) {
+  if (summary.length + 1 + tail.length <= DESC_MAX) return `${summary} ${tail}`;
+  if (summary.length <= DESC_MAX) return summary;
+  return summary.slice(0, summary.lastIndexOf(' ', DESC_MAX - 1)).replace(/[,;:.]$/, '') + '…';
+}
+
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://torahtime.app';
 const { parashot: P } = JSON.parse(readFileSync(join(root, 'src/parashot.json'), 'utf8'));
@@ -39,9 +48,9 @@ const L = {
   es: {
     lang: 'es', locale: 'es-AR', home: '/', hub: '/parasha/', page: (p) => `/parasha/${p.slugEs}/`,
     name: (p) => p.name.es,
-    title: (p) => `Parashat ${p.name.es}: resumen, las 7 aliot y cuándo se lee | TorahTime`,
-    desc: (p) => `${p.summary.es} Las 7 aliot con sus pesukim y la fecha de lectura.`,
-    hubTitle: 'Parashá de la semana: resumen y aliot de las 54 parashiot | TorahTime',
+    title: (p) => `Parashat ${p.name.es}: resumen, aliot y fecha | TorahTime`,
+    desc: (p) => clampDesc(p.summary.es, 'Las 7 aliot y la fecha de lectura.'),
+    hubTitle: 'Parashá de la semana: las 54 parashiot con sus aliot | TorahTime',
     hubDesc: 'Cuál es la parashá de esta semana, cuándo se lee cada una en la diáspora y en Israel, y el resumen de las 54 parashiot de la Torá dividido en sus 7 aliot.',
     crumbs: ['Inicio', 'Parashá de la semana'],
     meaning: 'Significa', verses: 'pesukim', haftara: 'Haftará (ashkenazí)', bookOf: 'Libro de',
@@ -63,9 +72,9 @@ const L = {
   en: {
     lang: 'en', locale: 'en-US', home: '/en/', hub: '/en/parsha/', page: (p) => `/en/parsha/${p.slugEn}/`,
     name: (p) => p.name.en,
-    title: (p) => `Parashat ${p.name.en} (${p.meaning.en}): summary, 7 aliyot & reading date | TorahTime`,
-    desc: (p) => `${p.summary.en} All 7 aliyot with verses and this year's reading date.`,
-    hubTitle: "Parsha of the week: this week's Torah portion, summaries and aliyot | TorahTime",
+    title: (p) => `Parashat ${p.name.en}: summary, aliyot & date | TorahTime`,
+    desc: (p) => clampDesc(p.summary.en, 'All 7 aliyot and the reading date.'),
+    hubTitle: "Parsha of the week: this week's Torah portion | TorahTime",
     hubDesc: "This week's Torah portion, when each parsha is read in the Diaspora and in Israel, and a summary of all 54 parashiot split into their 7 aliyot.",
     crumbs: ['Home', 'Parsha of the week'],
     meaning: 'Means', verses: 'verses', haftara: 'Haftarah (Ashkenazi)', bookOf: 'Book of',
